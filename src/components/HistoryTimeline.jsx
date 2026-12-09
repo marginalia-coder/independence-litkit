@@ -100,7 +100,7 @@ export default function HistoryTimeline() {
               {/* Timeline marker */}
 
               <div
-                className={`absolute -left-[7px] top-1
+                className={`absolute -left-1.75 top-1
                   w-3.5 h-3.5 rounded-full
                   ring-4 ring-[#f5efe3]
                   ${
