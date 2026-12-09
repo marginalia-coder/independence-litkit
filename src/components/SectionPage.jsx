@@ -1,0 +1,54 @@
+
+import { ArrowLeft } from 'lucide-react'
+
+export default function SectionPage({ section, onBack }) {
+  const Icon = section.icon
+
+  return (
+    <div className="min-h-screen bg-[#f5efe3] text-[#493526]">
+      <header className="border-b border-[#d7c8b3]">
+        <nav className="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+          <button
+            onClick={onBack}
+            className="flex items-center gap-2 hover:opacity-60 cursor-pointer"
+          >
+            <ArrowLeft size={18} />
+            <span className="font-serif text-xl">LitKit</span>
+          </button>
+
+          <span className="text-xs uppercase tracking-widest">
+            Independence
+          </span>
+        </nav>
+      </header>
+
+      <main className="max-w-5xl mx-auto px-6 py-16">
+        <div className="flex items-center gap-3 mb-5 text-[#92704b]">
+          <Icon size={24} strokeWidth={1.5} />
+          <span className="text-xs uppercase tracking-widest">
+            Section {section.number}
+          </span>
+        </div>
+
+        <h1 className="font-serif text-5xl md:text-6xl mb-5">
+          {section.title}
+        </h1>
+
+        <p className="text-[#846b50] text-lg">
+          {section.description}
+        </p>
+
+        <div className="border-t border-[#d7c8b3] my-10" />
+
+        <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
+          <p className="font-serif text-2xl mb-3">
+            A new chapter awaits.
+          </p>
+          <p className="text-sm text-[#846b50]">
+            This section is currently under development.
+          </p>
+        </div>
+      </main>
+    </div>
+  )
+}

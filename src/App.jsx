@@ -1,4 +1,7 @@
 
+import { useState } from 'react'
+import SectionPage from './components/SectionPage'
+
 import {
   BookOpen,
   Users,
@@ -49,15 +52,26 @@ const sections = [
 ]
 
 export default function App() {
+  const [activeSection, setActiveSection] = useState(null)
+
+  if (activeSection) {
+    return (
+      <SectionPage
+        section={activeSection}
+        onBack={() => setActiveSection(null)}
+      />
+    )
+  }
+
   return (
     <div className="min-h-screen bg-[#f5efe3] text-[#493526]">
       <header className="border-b border-[#d7c8b3]">
         <nav className="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
           <span className="font-serif text-2xl font-bold">
-            LitKit.
+            LitKit
           </span>
           <span className="text-xs tracking-widest uppercase">
-            The Literary Companion
+            The Digital Companion
           </span>
         </nav>
       </header>
@@ -85,9 +99,8 @@ export default function App() {
           </p>
 
           <p className="max-w-xl mx-auto mt-6 text-sm leading-relaxed text-[#846b50]">
-            An interactive literary companion exploring narrative,
-            history, identity and belonging through the lens
-            of Digital Humanities.
+            An interactive digital companion exploring narrative,
+            history, identity and belonging.
           </p>
         </section>
 
@@ -96,9 +109,11 @@ export default function App() {
             const Icon = section.icon
 
             return (
-              <article
+              <button
+                type="button"
                 key={section.number}
-                className="group bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+                onClick={() => setActiveSection(section)}
+                className="group text-left cursor-pointer bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
               >
                 <div className="flex justify-between items-center mb-8">
                   <Icon size={28} strokeWidth={1.4} />
@@ -118,7 +133,7 @@ export default function App() {
                 <div className="mt-6 flex justify-end">
                   <ArrowUpRight size={18} />
                 </div>
-              </article>
+              </button>
             )
           })}
         </section>
@@ -126,7 +141,7 @@ export default function App() {
 
       <footer className="border-t border-[#d7c8b3] py-8 text-center">
         <p className="text-sm text-[#846b50]">
-          A fun, interactive guide to reading <em>Independence</em> by Chitra Banerjee Divakaruni.
+          An interactive guide to reading Independence by Chitra Banerjee Divakaruni.
         </p>
         <p className="text-xs mt-2 text-[#92704b]">
           marginalia-coder / independence-litkit
