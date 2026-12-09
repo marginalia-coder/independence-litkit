@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "period": "1946",
+    "title": "A world before Partition",
+    "summary": "In Bengal, three sisters grow up within the same family but imagine markedly different futures. Priya dreams of medicine, Deepa desires love, and Jamini longs for recognition and affection.",
+    "significance": "The contrasting aspirations of the sisters establish independence as a personal as well as a political question.",
+    "characters": ["Priya", "Deepa", "Jamini"],
+    "themes": ["Sisterhood", "Aspiration", "Female autonomy"],
+    "spoiler": false
+  },
+  {
+    "id": 2,
+    "period": "August 1946",
+    "title": "The eruption of communal violence",
+    "summary": "Escalating communal tensions and violence disrupt everyday life in Bengal, exposing the vulnerability of ordinary families to political conflict.",
+    "significance": "The narrative connects large-scale historical transformations with the intimate experiences of individuals.",
+    "characters": ["Priya", "Deepa", "Jamini", "Nabakumar"],
+    "themes": ["Communal violence", "Nationalism", "Precarity"],
+    "spoiler": false
+  },
+  {
+    "id": 3,
+    "period": "1946–1947",
+    "title": "A family transformed",
+    "summary": "The death of the sisters' father transforms their circumstances. The family must confront grief, economic insecurity and changing responsibilities.",
+    "significance": "The loss exposes the economic and social vulnerabilities of women within a patriarchal society.",
+    "characters": ["Nabakumar", "Bina", "Priya", "Deepa", "Jamini"],
+    "themes": ["Grief", "Patriarchy", "Survival"],
+    "spoiler": true
+  },
+  {
+    "id": 4,
+    "period": "1947",
+    "title": "Independence and Partition",
+    "summary": "British colonial rule ends, and the subcontinent is partitioned. Newly established national borders reshape questions of religious identity, mobility and belonging.",
+    "significance": "Political liberation is juxtaposed with displacement, communal division and personal uncertainty.",
+    "characters": ["Priya", "Deepa", "Jamini"],
+    "themes": ["Partition", "Borders", "National identity"],
+    "spoiler": false
+  },
+  {
+    "id": 5,
+    "period": "After Partition",
+    "title": "Diverging paths",
+    "summary": "The sisters confront different challenges as professional ambition, interreligious love and familial responsibility pull their lives in different directions.",
+    "significance": "Their contrasting experiences challenge the idea that emancipation follows a single universal trajectory.",
+    "characters": ["Priya", "Deepa", "Jamini", "Amit", "Raza"],
+    "themes": ["Female agency", "Intimacy", "Sacrifice"],
+    "spoiler": true
+  },
+  {
+    "id": 6,
+    "period": "Later years",
+    "title": "Reimagining independence",
+    "summary": "The consequences of the sisters' decisions invite reflection on the relationship between freedom, responsibility, love and loss.",
+    "significance": "The novel complicates celebratory narratives of national independence by foregrounding the uneven and gendered experience of personal freedom.",
+    "characters": ["Priya", "Deepa", "Jamini"],
+    "themes": ["Freedom", "Kinship", "Belonging"],
+    "spoiler": true
+  }
+]

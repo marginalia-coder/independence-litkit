@@ -1,0 +1,99 @@
+
+[
+  {
+    "id": "priya",
+    "name": "Priya",
+    "initial": "P",
+    "role": "Protagonist",
+    "subtitle": "The pursuit of ambition",
+    "description": "Priya is an intellectually ambitious young woman who dreams of becoming a physician, challenging the expectations placed upon women in her society.",
+    "motivation": "To become a physician and achieve professional autonomy.",
+    "conflict": "Professional aspirations versus societal and familial expectations.",
+    "themes": [
+      "Female autonomy",
+      "Education",
+      "Patriarchy",
+      "Independence"
+    ],
+    "relationships": [
+      {
+        "character": "Nabakumar",
+        "relationship": "Father and professional inspiration"
+      },
+      {
+        "character": "Amit",
+        "relationship": "Childhood companion and romantic interest"
+      },
+      {
+        "character": "Deepa and Jamini",
+        "relationship": "Sisters"
+      }
+    ],
+    "analysis": "Priya's pursuit of medicine exposes the distinction between national liberation and individual emancipation. Political independence does not necessarily dismantle the institutions that restrict women's opportunities.",
+    "question": "Does national liberation guarantee professional freedom for women?"
+  },
+  {
+    "id": "deepa",
+    "name": "Deepa",
+    "initial": "D",
+    "role": "Protagonist",
+    "subtitle": "The pursuit of love",
+    "description": "Deepa's romantic relationship with a Muslim man places her at the intersection of religious identity, familial expectations and communal conflict.",
+    "motivation": "To pursue love beyond religious boundaries.",
+    "conflict": "Romantic desire versus communal and religious identity.",
+    "themes": [
+      "Religious nationalism",
+      "Intimacy",
+      "Belonging",
+      "Borders"
+    ],
+    "relationships": [
+      {
+        "character": "Raza",
+        "relationship": "Romantic partner and husband"
+      },
+      {
+        "character": "Bina",
+        "relationship": "Mother"
+      },
+      {
+        "character": "Priya and Jamini",
+        "relationship": "Sisters"
+      }
+    ],
+    "analysis": "Deepa's narrative demonstrates how nationalism penetrates intimate life. Her relationship challenges the assumption that religious identity should determine personal attachments and national belonging.",
+    "question": "How does Partition transform private relationships into political matters?"
+  },
+  {
+    "id": "jamini",
+    "name": "Jamini",
+    "initial": "J",
+    "role": "Protagonist",
+    "subtitle": "The pursuit of recognition",
+    "description": "Jamini is a talented embroiderer whose experiences of disability, domestic responsibility and romantic longing complicate conventional understandings of female agency.",
+    "motivation": "To be loved, valued and recognised.",
+    "conflict": "Personal desire versus familial responsibility.",
+    "themes": [
+      "Disability",
+      "Domestic labour",
+      "Sacrifice",
+      "Sisterhood"
+    ],
+    "relationships": [
+      {
+        "character": "Amit",
+        "relationship": "Romantic interest"
+      },
+      {
+        "character": "Bina",
+        "relationship": "Mother"
+      },
+      {
+        "character": "Priya and Deepa",
+        "relationship": "Sisters"
+      }
+    ],
+    "analysis": "Jamini's narrative invites a reconsideration of agency beyond professional achievement and romantic rebellion. Her domestic labour and sacrifices reveal the complex relationship between care, obligation and autonomy.",
+    "question": "Can sacrifice constitute a form of agency?"
+  }
+]

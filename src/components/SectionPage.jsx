@@ -1,4 +1,6 @@
 
+import CharacterExplorer from './CharacterExplorer'
+import StoryTimeline from './StoryTimeline'
 import { ArrowLeft } from 'lucide-react'
 
 export default function SectionPage({ section, onBack }) {
@@ -6,9 +8,14 @@ export default function SectionPage({ section, onBack }) {
 
   return (
     <div className="min-h-screen bg-[#f5efe3] text-[#493526]">
+
+      {/* Navigation header */}
+
       <header className="border-b border-[#d7c8b3]">
         <nav className="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+
           <button
+            type="button"
             onClick={onBack}
             className="flex items-center gap-2 hover:opacity-60 cursor-pointer"
           >
@@ -19,12 +26,17 @@ export default function SectionPage({ section, onBack }) {
           <span className="text-xs uppercase tracking-widest">
             Independence
           </span>
+
         </nav>
       </header>
 
+      {/* Main section */}
+
       <main className="max-w-5xl mx-auto px-6 py-16">
+
         <div className="flex items-center gap-3 mb-5 text-[#92704b]">
           <Icon size={24} strokeWidth={1.5} />
+
           <span className="text-xs uppercase tracking-widest">
             Section {section.number}
           </span>
@@ -40,14 +52,26 @@ export default function SectionPage({ section, onBack }) {
 
         <div className="border-t border-[#d7c8b3] my-10" />
 
-        <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
-          <p className="font-serif text-2xl mb-3">
-            A new chapter awaits.
-          </p>
-          <p className="text-sm text-[#846b50]">
-            This section is currently under development.
-          </p>
-        </div>
+        {/* Section content */}
+
+        {section.number === '01' ? (
+          <StoryTimeline />
+        ) : section.number === '02' ? (
+          <CharacterExplorer />
+        ) : (
+          <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
+
+            <p className="font-serif text-2xl mb-3">
+              A new chapter awaits.
+            </p>
+
+            <p className="text-sm text-[#846b50]">
+              This section is currently under development.
+            </p>
+
+          </div>
+        )}
+
       </main>
     </div>
   )
