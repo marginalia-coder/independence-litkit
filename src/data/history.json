@@ -1,0 +1,105 @@
+
+[
+  {
+    "id": "h1",
+    "period": "16 August 1946",
+    "type": "history",
+    "title": "Direct Action Day",
+    "description": "Following the Muslim League's call for Direct Action Day, large-scale communal violence erupts in Calcutta, intensifying tensions between Hindus and Muslims.",
+    "connection": "The violence provides a historical context for understanding the novel's depiction of communal conflict and the vulnerability of ordinary families.",
+    "source": {
+      "name": "Encyclopaedia Britannica — Partition of India",
+      "url": "https://www.britannica.com/event/Partition-of-India"
+    }
+  },
+  {
+    "id": "f1",
+    "period": "1946",
+    "type": "fiction",
+    "title": "The disruption of family life",
+    "description": "The sisters' domestic world becomes increasingly vulnerable to the communal tensions transforming Bengal.",
+    "connection": "The novel translates political conflict into intimate experiences of insecurity, grief and familial responsibility.",
+    "source": null
+  },
+  {
+    "id": "h2",
+    "period": "October 1946",
+    "type": "history",
+    "title": "Noakhali violence",
+    "description": "Communal violence breaks out in Noakhali and neighbouring areas of eastern Bengal, involving killings, displacement and attacks on Hindu communities.",
+    "connection": "These events contextualise the religious insecurity and fractured communal relationships represented in Partition literature.",
+    "source": {
+      "name": "The 1947 Partition Archive — Research resource",
+      "url": "https://www.1947partitionarchive.org/"
+    }
+  },
+  {
+    "id": "h3",
+    "period": "3 June 1947",
+    "type": "history",
+    "title": "The Partition Plan",
+    "description": "The British government announces a plan for the transfer of power and the partition of British India, including the division of Bengal and Punjab.",
+    "connection": "The prospect of territorial division makes religious identity increasingly consequential for questions of citizenship, mobility and belonging.",
+    "source": {
+      "name": "Encyclopaedia Britannica — Partition of India",
+      "url": "https://www.britannica.com/event/Partition-of-India"
+    }
+  },
+  {
+    "id": "h4",
+    "period": "18 July 1947",
+    "type": "history",
+    "title": "Indian Independence Act",
+    "description": "The British Parliament's Indian Independence Act receives royal assent, providing the legal framework for the creation of the independent dominions of India and Pakistan.",
+    "connection": "The legal establishment of independence contrasts with the novel's exploration of freedom as an uneven personal and social experience.",
+    "source": {
+      "name": "Indian Independence Act 1947 — UK Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted"
+    }
+  },
+  {
+    "id": "h5",
+    "period": "14–15 August 1947",
+    "type": "history",
+    "title": "Independence and Partition",
+    "description": "Pakistan and India celebrate independence from British colonial rule. Bengal is divided between West Bengal in India and East Bengal in Pakistan.",
+    "connection": "The novel juxtaposes the achievement of national sovereignty with the uncertainties and losses experienced by individuals and families.",
+    "source": {
+      "name": "Encyclopaedia Britannica — Partition of India",
+      "url": "https://www.britannica.com/event/Partition-of-India"
+    }
+  },
+  {
+    "id": "h6",
+    "period": "17 August 1947",
+    "type": "history",
+    "title": "Publication of the Radcliffe Award",
+    "description": "The boundary awards defining the division of Bengal and Punjab are publicly announced after independence.",
+    "connection": "The newly established borders demonstrate how political decisions can transform existing relationships, homes and communities.",
+    "source": {
+      "name": "The National Archives — Historical research resource",
+      "url": "https://www.nationalarchives.gov.uk/"
+    }
+  },
+  {
+    "id": "f2",
+    "period": "After Partition",
+    "type": "fiction",
+    "title": "Intimacy across borders",
+    "description": "Deepa's interreligious relationship illuminates the difficulties of sustaining personal attachments amid religious nationalism and territorial division.",
+    "connection": "Her narrative challenges the assumption that religious identity should determine romantic relationships or national belonging.",
+    "source": null
+  },
+  {
+    "id": "h7",
+    "period": "8 April 1950",
+    "type": "history",
+    "title": "The Nehru–Liaquat Pact",
+    "description": "India and Pakistan conclude an agreement intended to protect religious minorities and address problems arising from communal violence and displacement.",
+    "connection": "The agreement demonstrates that the political and humanitarian consequences of Partition continued long after formal independence.",
+    "source": {
+      "name": "Ministry of External Affairs, India — Research resource",
+      "url": "https://www.mea.gov.in/"
+    }
+  }
+]
