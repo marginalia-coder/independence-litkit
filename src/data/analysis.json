@@ -1,0 +1,258 @@
+
+{
+  "lenses": [
+    {
+      "id": "feminist",
+      "title": "Feminist Literary Criticism",
+      "subtitle": "Gender, agency and emancipation",
+      "framework": "Feminist literary criticism examines how literary texts represent, reproduce or challenge gendered structures of power.",
+      "application": "The contrasting experiences of Priya, Deepa and Jamini provide an opportunity to examine different forms of female agency, including professional ambition, romantic autonomy and domestic responsibility.",
+      "concepts": [
+        "Patriarchy",
+        "Female agency",
+        "Gendered labour",
+        "Emancipation"
+      ],
+      "readingStrategy": "Compare moments in which each sister makes a decision that conflicts with familial or societal expectations. Examine the consequences and narrative framing of those decisions.",
+      "question": "Does the novel privilege certain forms of female independence over others?",
+      "references": ["yuval-davis", "menon-bhasin"]
+    },
+    {
+      "id": "postcolonial",
+      "title": "Postcolonial Criticism",
+      "subtitle": "Nationhood, colonialism and identity",
+      "framework": "Postcolonial criticism investigates the cultural, political and epistemological consequences of colonialism and its continuing legacies.",
+      "application": "The novel's juxtaposition of national liberation and personal insecurity invites an examination of the contradictions embedded within narratives of decolonisation.",
+      "concepts": [
+        "Colonialism",
+        "Nationalism",
+        "Decolonisation",
+        "Nationhood"
+      ],
+      "readingStrategy": "Identify passages in which political independence is discussed alongside communal conflict, gendered restrictions or personal loss.",
+      "question": "How does the novel complicate celebratory narratives of national independence?",
+      "references": ["chatterjee", "yuval-davis"]
+    },
+    {
+      "id": "transnational",
+      "title": "Transnationalism",
+      "subtitle": "Borders, mobility and belonging",
+      "framework": "Transnational approaches examine relationships, identities and cultural practices that exceed or challenge the boundaries of nation-states.",
+      "application": "The partition of Bengal and Deepa's interreligious relationship provide an opportunity to examine tensions between national belonging and intimate attachments.",
+      "concepts": [
+        "Borders",
+        "Mobility",
+        "Belonging",
+        "Transnational identity"
+      ],
+      "readingStrategy": "Examine how the meanings of home, community and belonging change as political borders and religious divisions become increasingly consequential.",
+      "question": "To what extent can intimate relationships resist the territorial logic of nationalism?",
+      "references": ["anderson", "butalia"]
+    },
+    {
+      "id": "care",
+      "title": "Feminist Ethics of Care",
+      "subtitle": "Care, obligation and relational agency",
+      "framework": "Feminist care ethics foregrounds interdependence, responsibility and the political significance of caring practices.",
+      "application": "Jamini's and Bina's experiences offer a framework for examining the relationship between domestic labour, familial obligation and individual autonomy.",
+      "concepts": [
+        "Interdependence",
+        "Care",
+        "Relational agency",
+        "Responsibility"
+      ],
+      "readingStrategy": "Identify instances of caregiving and sacrifice. Ask who performs this labour, who benefits from it and whether the person providing care has meaningful alternatives.",
+      "question": "Under what conditions might care constitute agency rather than oppression?",
+      "references": ["tronto"]
+    },
+    {
+      "id": "memory",
+      "title": "Memory and Partition Studies",
+      "subtitle": "Historical violence and its representation",
+      "framework": "Memory studies examines how individuals and communities remember, represent and transmit experiences of the past.",
+      "application": "As a contemporary historical novel about Partition, Independence participates in the cultural representation of historical violence through imagined individual experiences.",
+      "concepts": [
+        "Cultural memory",
+        "Historical representation",
+        "Silence",
+        "Gendered violence"
+      ],
+      "readingStrategy": "Examine whose experiences receive narrative attention and whose perspectives remain marginal. Distinguish fictional representation from historical testimony.",
+      "question": "What can historical fiction contribute to the cultural remembrance of Partition?",
+      "references": ["butalia", "menon-bhasin"]
+    }
+  ],
+  "techniques": [
+    {
+      "id": "perspectives",
+      "title": "Multiple Character Perspectives",
+      "subtitle": "Different experiences of a shared history",
+      "definition": "Narrative attention distributed across multiple characters allows readers to encounter contrasting interpretations of events.",
+      "application": "The three sisters' divergent aspirations provide different perspectives on independence, familial responsibility and belonging.",
+      "effect": "This structure complicates the possibility of a single authoritative understanding of freedom.",
+      "task": "Compare how two sisters respond to the same event. Identify differences in their priorities, emotional responses and interpretations."
+    },
+    {
+      "id": "historical-fiction",
+      "title": "Historical Fiction",
+      "subtitle": "The intersection of history and imagination",
+      "definition": "Historical fiction situates imagined characters and narratives within recognisable historical circumstances.",
+      "application": "The novel places the sisters' fictional experiences within the political and social transformations surrounding Indian independence and Partition.",
+      "effect": "Large-scale historical developments become accessible through intimate and domestic experiences.",
+      "task": "Select one documented historical event and examine how the novel represents its consequences for individual characters."
+    },
+    {
+      "id": "symbolism",
+      "title": "Symbolism and Material Culture",
+      "subtitle": "Meaning through objects and practices",
+      "definition": "Literary symbolism allows objects, actions and recurring images to acquire meanings beyond their immediate narrative function.",
+      "application": "Jamini's embroidery provides a potential starting point for examining material creativity, domestic labour and recognition.",
+      "effect": "Attention to material practices can reveal forms of expression that are overlooked by exclusively political readings.",
+      "task": "Locate recurring references to embroidery or textiles. Examine whether their significance changes across the narrative."
+    },
+    {
+      "id": "juxtaposition",
+      "title": "Juxtaposition",
+      "subtitle": "National liberation and personal constraint",
+      "definition": "Juxtaposition places contrasting experiences, ideas or images alongside one another to produce meaning.",
+      "application": "The novel can be read through the contrast between national independence and the continuing constraints experienced by individual women.",
+      "effect": "The contrast challenges uncomplicated narratives of progress and liberation.",
+      "task": "Find passages in which collective political aspirations contrast with the circumstances of an individual character."
+    }
+  ],
+  "scholarship": [
+    {
+      "id": "yuval-davis",
+      "author": "Nira Yuval-Davis",
+      "title": "Gender & Nation",
+      "year": 1997,
+      "publisher": "SAGE",
+      "category": "Gender and nationalism",
+      "relevance": "Provides a theoretical framework for examining the relationship between gender, citizenship and nationalist projects."
+    },
+    {
+      "id": "butalia",
+      "author": "Urvashi Butalia",
+      "title": "The Other Side of Silence: Voices from the Partition of India",
+      "year": 1998,
+      "publisher": "Viking",
+      "category": "Partition studies",
+      "relevance": "Foregrounds personal testimony, memory, silence and experiences marginalised within dominant histories of Partition."
+    },
+    {
+      "id": "menon-bhasin",
+      "author": "Ritu Menon and Kamla Bhasin",
+      "title": "Borders & Boundaries: Women in India's Partition",
+      "year": 1998,
+      "publisher": "Kali for Women",
+      "category": "Gender and Partition",
+      "relevance": "Offers historical and analytical perspectives on women's experiences of Partition and the relationship between gender and national boundaries."
+    },
+    {
+      "id": "chatterjee",
+      "author": "Partha Chatterjee",
+      "title": "The Nation and Its Fragments: Colonial and Postcolonial Histories",
+      "year": 1993,
+      "publisher": "Princeton University Press",
+      "category": "Postcolonial nationalism",
+      "relevance": "Provides a framework for examining the relationship between nationalist ideology, gender and the distinction between domestic and public spheres."
+    },
+    {
+      "id": "anderson",
+      "author": "Benedict Anderson",
+      "title": "Imagined Communities: Reflections on the Origin and Spread of Nationalism",
+      "year": 1983,
+      "publisher": "Verso",
+      "category": "Nationalism",
+      "relevance": "Introduces a foundational account of nations as imagined political communities."
+    },
+    {
+      "id": "tronto",
+      "author": "Joan C. Tronto",
+      "title": "Moral Boundaries: A Political Argument for an Ethic of Care",
+      "year": 1993,
+      "publisher": "Routledge",
+      "category": "Care ethics",
+      "relevance": "Provides a framework for understanding care as a political and ethical practice rather than merely a private responsibility."
+    }
+  ],
+  "essays": [
+    {
+      "id": "freedom",
+      "title": "The Contradictions of Freedom",
+      "question": "How does Independence challenge the assumption that national liberation guarantees individual emancipation?",
+      "argument": "The novel presents independence as an uneven and gendered experience by contrasting national sovereignty with the personal aspirations of its three protagonists.",
+      "lens": "Feminist and postcolonial criticism",
+      "characters": ["Priya", "Deepa", "Jamini"],
+      "evidence": [
+        "Passages concerning national independence",
+        "Priya's professional aspirations",
+        "Deepa's romantic choices",
+        "Jamini's familial responsibilities"
+      ],
+      "outline": [
+        "Establish the distinction between national and individual independence.",
+        "Introduce a theoretical framework for gender and nationalism.",
+        "Compare the three sisters' experiences.",
+        "Evaluate the contradictions revealed by their different trajectories."
+      ]
+    },
+    {
+      "id": "intimacy",
+      "title": "The Politics of Intimacy",
+      "question": "How does the novel represent intimate relationships as sites of nationalist conflict?",
+      "argument": "Deepa's interreligious relationship exposes the intrusion of communal and nationalist categories into intimate life.",
+      "lens": "Transnationalism and gender studies",
+      "characters": ["Deepa", "Raza"],
+      "evidence": [
+        "Passages depicting interreligious intimacy",
+        "Familial and communal responses",
+        "References to borders and religious belonging"
+      ],
+      "outline": [
+        "Contextualise religious nationalism during Partition.",
+        "Establish intimacy as a politically consequential domain.",
+        "Closely read selected passages involving Deepa.",
+        "Evaluate the relationship between intimate autonomy and collective identity."
+      ]
+    },
+    {
+      "id": "agency",
+      "title": "Beyond Rebellion",
+      "question": "How does Jamini's narrative complicate conventional understandings of female agency?",
+      "argument": "Jamini's experiences invite a relational understanding of agency that acknowledges the ambivalent relationship between care, sacrifice and autonomy.",
+      "lens": "Feminist ethics of care",
+      "characters": ["Jamini", "Bina"],
+      "evidence": [
+        "Instances of domestic responsibility",
+        "Descriptions of embroidery",
+        "Decisions involving personal desire and familial obligation"
+      ],
+      "outline": [
+        "Define the problem of equating agency exclusively with resistance.",
+        "Introduce feminist care ethics.",
+        "Analyse Jamini's decisions and domestic practices.",
+        "Evaluate the possibilities and limitations of relational agency."
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History from the Domestic Sphere",
+      "question": "How does Divakaruni use historical fiction to represent Partition through everyday and domestic experiences?",
+      "argument": "The novel relocates historical attention from institutional politics towards the intimate and gendered consequences of political transformation.",
+      "lens": "Partition and memory studies",
+      "characters": ["Priya", "Deepa", "Jamini", "Bina"],
+      "evidence": [
+        "Representations of communal violence",
+        "Changes in family circumstances",
+        "Experiences of grief and insecurity"
+      ],
+      "outline": [
+        "Distinguish historical fiction from historical testimony.",
+        "Contextualise gendered approaches to Partition history.",
+        "Analyse the representation of historical events through domestic experiences.",
+        "Discuss the contribution and limitations of fictional remembrance."
+      ]
+    }
+  ]
+}
