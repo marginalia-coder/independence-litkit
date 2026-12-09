@@ -5,6 +5,7 @@ import StoryTimeline from './StoryTimeline'
 import HistoryTimeline from './HistoryTimeline'
 import ThemeExplorer from './ThemeExplorer'
 import LiteraryAnalysis from './LiteraryAnalysis'
+import RevisionCentre from './RevisionCentre'
 
 export default function SectionPage({ section, onBack }) {
   const Icon = section.icon
@@ -69,6 +70,8 @@ export default function SectionPage({ section, onBack }) {
           <ThemeExplorer />
         ) : section.number === '05' ? (
           <LiteraryAnalysis />
+        ) : section.number === '06' ? (
+          <RevisionCentre />
         ) : (
           <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
 

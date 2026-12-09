@@ -1,0 +1,297 @@
+
+{
+  "flashcards": [
+    {
+      "id": "f1",
+      "category": "Characters",
+      "question": "Who wrote Independence?",
+      "answer": "Chitra Banerjee Divakaruni"
+    },
+    {
+      "id": "f2",
+      "category": "Characters",
+      "question": "What are the three protagonists' names?",
+      "answer": "Priya, Deepa and Jamini"
+    },
+    {
+      "id": "f3",
+      "category": "Characters",
+      "question": "What is Priya's professional ambition?",
+      "answer": "To become a physician"
+    },
+    {
+      "id": "f4",
+      "category": "Characters",
+      "question": "What central conflict shapes Deepa's narrative?",
+      "answer": "The tension between interreligious love and communal expectations"
+    },
+    {
+      "id": "f5",
+      "category": "Characters",
+      "question": "What creative practice is associated with Jamini?",
+      "answer": "Embroidery"
+    },
+    {
+      "id": "f6",
+      "category": "History",
+      "question": "When was Direct Action Day?",
+      "answer": "16 August 1946"
+    },
+    {
+      "id": "f7",
+      "category": "History",
+      "question": "In which year did British India undergo Partition?",
+      "answer": "1947"
+    },
+    {
+      "id": "f8",
+      "category": "History",
+      "question": "How was Bengal divided during Partition?",
+      "answer": "Into West Bengal in India and East Bengal in Pakistan"
+    },
+    {
+      "id": "f9",
+      "category": "History",
+      "question": "When was the Radcliffe Award publicly announced?",
+      "answer": "17 August 1947"
+    },
+    {
+      "id": "f10",
+      "category": "History",
+      "question": "What was the purpose of the Nehru–Liaquat Pact of 1950?",
+      "answer": "To address the protection of religious minorities and related problems arising from Partition"
+    },
+    {
+      "id": "f11",
+      "category": "Themes",
+      "question": "What central tension is suggested by the novel's title?",
+      "answer": "The tension between national independence and individual emancipation"
+    },
+    {
+      "id": "f12",
+      "category": "Themes",
+      "question": "How can Deepa's narrative be read through religious nationalism?",
+      "answer": "Her interreligious relationship illustrates how communal identities become politically consequential in intimate life"
+    },
+    {
+      "id": "f13",
+      "category": "Themes",
+      "question": "How might embroidery function as a literary motif?",
+      "answer": "As an expression of creativity, material culture, identity and domestic labour"
+    },
+    {
+      "id": "f14",
+      "category": "Themes",
+      "question": "Why is sisterhood an important analytical theme?",
+      "answer": "It allows readers to examine the tensions between solidarity, rivalry, responsibility and individual autonomy"
+    },
+    {
+      "id": "f15",
+      "category": "Themes",
+      "question": "What distinction can be made between borders and belonging?",
+      "answer": "Borders are territorial and political divisions, while belonging can also arise from emotional, cultural and relational attachments"
+    },
+    {
+      "id": "f16",
+      "category": "Literary Analysis",
+      "question": "What does feminist literary criticism examine?",
+      "answer": "How literature represents, reproduces or challenges gendered structures of power"
+    },
+    {
+      "id": "f17",
+      "category": "Literary Analysis",
+      "question": "What does feminist ethics of care foreground?",
+      "answer": "Interdependence, responsibility and the ethical and political significance of caring practices"
+    },
+    {
+      "id": "f18",
+      "category": "Literary Analysis",
+      "question": "What is juxtaposition?",
+      "answer": "The placement of contrasting ideas, experiences or images alongside one another to produce meaning"
+    },
+    {
+      "id": "f19",
+      "category": "Literary Analysis",
+      "question": "Who wrote Gender & Nation?",
+      "answer": "Nira Yuval-Davis, published in 1997"
+    },
+    {
+      "id": "f20",
+      "category": "Literary Analysis",
+      "question": "Why should historical fiction be distinguished from historical testimony?",
+      "answer": "Historical fiction imaginatively reconstructs experiences, whereas historical testimony constitutes a different form of evidence about lived events"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "category": "Characters",
+      "question": "Which sister aspires to become a physician?",
+      "options": ["Deepa", "Jamini", "Priya", "Bina"],
+      "correct": 2,
+      "explanation": "Priya's medical aspirations foreground education and professional autonomy."
+    },
+    {
+      "id": "q2",
+      "category": "Characters",
+      "question": "Which sister's narrative particularly foregrounds interreligious romance?",
+      "options": ["Priya", "Deepa", "Jamini", "Bina"],
+      "correct": 1,
+      "explanation": "Deepa's relationship provides a starting point for examining intimacy and communal identity."
+    },
+    {
+      "id": "q3",
+      "category": "Characters",
+      "question": "Which creative practice is associated with Jamini?",
+      "options": ["Medicine", "Photography", "Sculpture", "Embroidery"],
+      "correct": 3,
+      "explanation": "Jamini's embroidery offers a potential entry point into material culture and domestic creativity."
+    },
+    {
+      "id": "q4",
+      "category": "History",
+      "question": "When did Direct Action Day take place?",
+      "options": [
+        "16 August 1946",
+        "15 August 1947",
+        "3 June 1947",
+        "8 April 1950"
+      ],
+      "correct": 0,
+      "explanation": "Direct Action Day took place on 16 August 1946 and was followed by communal violence in Calcutta."
+    },
+    {
+      "id": "q5",
+      "category": "History",
+      "question": "In which year did the Partition of British India occur?",
+      "options": ["1945", "1946", "1947", "1950"],
+      "correct": 2,
+      "explanation": "Partition accompanied the end of British colonial rule in 1947."
+    },
+    {
+      "id": "q6",
+      "category": "History",
+      "question": "East Bengal became part of which country in 1947?",
+      "options": ["India", "Pakistan", "Nepal", "Sri Lanka"],
+      "correct": 1,
+      "explanation": "East Bengal became part of Pakistan and later became Bangladesh in 1971."
+    },
+    {
+      "id": "q7",
+      "category": "History",
+      "question": "What did the Radcliffe Award determine?",
+      "options": [
+        "The date of Direct Action Day",
+        "The structure of the Indian Parliament",
+        "The terms of the Nehru–Liaquat Pact",
+        "The boundaries dividing Bengal and Punjab"
+      ],
+      "correct": 3,
+      "explanation": "The boundary awards defined the territorial division of Bengal and Punjab."
+    },
+    {
+      "id": "q8",
+      "category": "Themes",
+      "question": "Which interpretation best captures a central tension of the novel?",
+      "options": [
+        "National liberation does not necessarily guarantee personal freedom.",
+        "Political independence resolves all social inequalities.",
+        "Family relationships are unaffected by political change.",
+        "Professional success is the only meaningful form of agency."
+      ],
+      "correct": 0,
+      "explanation": "The sisters' contrasting experiences invite readers to distinguish national sovereignty from individual emancipation."
+    },
+    {
+      "id": "q9",
+      "category": "Themes",
+      "question": "Which theme is particularly relevant to interreligious intimacy?",
+      "options": [
+        "Industrialisation",
+        "Technological progress",
+        "Religion and nationalism",
+        "Ecological conservation"
+      ],
+      "correct": 2,
+      "explanation": "Interreligious intimacy provides a means of examining the intrusion of communal identities into personal relationships."
+    },
+    {
+      "id": "q10",
+      "category": "Themes",
+      "question": "Which reading best acknowledges the complexity of care?",
+      "options": [
+        "Care is always oppressive.",
+        "Care can sustain relationships while also restricting individual possibilities.",
+        "Care has no political significance.",
+        "Care and agency are necessarily incompatible."
+      ],
+      "correct": 1,
+      "explanation": "A relational reading recognises the potentially enabling and restrictive dimensions of care."
+    },
+    {
+      "id": "q11",
+      "category": "Literary Analysis",
+      "question": "Which framework foregrounds interdependence and responsibility?",
+      "options": [
+        "Formalism",
+        "Structuralism",
+        "Narratology",
+        "Feminist ethics of care"
+      ],
+      "correct": 3,
+      "explanation": "Feminist care ethics examines the ethical and political significance of caring practices."
+    },
+    {
+      "id": "q12",
+      "category": "Literary Analysis",
+      "question": "Which technique places contrasting ideas alongside one another?",
+      "options": [
+        "Juxtaposition",
+        "Alliteration",
+        "Onomatopoeia",
+        "Hyperbole"
+      ],
+      "correct": 0,
+      "explanation": "Juxtaposition produces meaning through the proximity of contrasting ideas, experiences or images."
+    },
+    {
+      "id": "q13",
+      "category": "Literary Analysis",
+      "question": "Who wrote Imagined Communities?",
+      "options": [
+        "Joan C. Tronto",
+        "Urvashi Butalia",
+        "Benedict Anderson",
+        "Nira Yuval-Davis"
+      ],
+      "correct": 2,
+      "explanation": "Benedict Anderson's Imagined Communities was first published in 1983."
+    },
+    {
+      "id": "q14",
+      "category": "Literary Analysis",
+      "question": "Who wrote The Other Side of Silence?",
+      "options": [
+        "Partha Chatterjee",
+        "Urvashi Butalia",
+        "Benedict Anderson",
+        "Joan C. Tronto"
+      ],
+      "correct": 1,
+      "explanation": "Urvashi Butalia's work foregrounds personal testimony, memory and marginalised experiences of Partition."
+    },
+    {
+      "id": "q15",
+      "category": "Literary Analysis",
+      "question": "What is the strongest way to substantiate a literary interpretation?",
+      "options": [
+        "Rely exclusively on plot summaries.",
+        "Treat fictional events as historical evidence.",
+        "Assume every interpretation is established scholarly consensus.",
+        "Combine close reading with relevant scholarship and contextual evidence."
+      ],
+      "correct": 3,
+      "explanation": "Strong literary arguments require textual evidence, careful interpretation and appropriate scholarly contextualisation."
+    }
+  ]
+}
