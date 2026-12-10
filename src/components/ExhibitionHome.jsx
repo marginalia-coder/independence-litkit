@@ -120,7 +120,7 @@ export default function ExhibitionHome({
         </span>
 
         <span className="exhibition-label">
-          A digital companion
+          A Digital Companion
         </span>
       </header>
 

@@ -111,7 +111,7 @@
   font-family: var(--font-mono, monospace);
   font-size: clamp(9px, .85vw, 11px);
   letter-spacing: .22em;
-  text-transform: uppercase;
+  text-transform: none;
 }
 
 /* Spacious exhibition stage */

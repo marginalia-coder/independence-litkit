@@ -13,6 +13,39 @@ import {
 
 const WALK_SPEED = 45
 
+const TURN_PENALTY = 180
+
+function scoreRoute(start, route) {
+  let totalDistance = 0
+  let turns = 0
+  let previousDirection = null
+  let current = start
+
+  for (const point of route) {
+    const dx =
+      (point.x - current.x) * window.innerWidth / 100
+
+    const dy =
+      (point.y - current.y) * window.innerHeight / 100
+
+    totalDistance += Math.hypot(dx, dy)
+
+    const direction = dx < 0 ? 'left' : 'right'
+
+    if (
+      previousDirection !== null &&
+      direction !== previousDirection
+    ) {
+      turns++
+    }
+
+    previousDirection = direction
+    current = point
+  }
+
+  return totalDistance + turns * TURN_PENALTY
+}
+
 const destinations = []
 
 for (const y of [10, 20, 35, 50, 65, 80, 90]) {
@@ -28,7 +61,8 @@ export default function useMascotMovement(paused) {
   })
 
   const [direction, setDirection] = useState('right')
-  const [action, setAction] = useState('idle')
+  const [action, setAction] = useState('sleep')
+  const hasStarted = useRef(false)
 
   const positionRef = useRef(position)
   const previousDestination = useRef(null)
@@ -38,59 +72,97 @@ export default function useMascotMovement(paused) {
       '(prefers-reduced-motion: reduce)'
     ).matches
 
-    setAction('idle')
+    if (paused) {
+      hasStarted.current = true
+      setAction('sit')
+      return
+    }
 
-    if (paused || reducedMotion) return
+    if (reducedMotion) return
+
+    if (hasStarted.current) {
+      setAction('idle')
+    } else {
+      setAction('sleep')
+    }
 
     let frameId
     let restTimer
 
     function rest(delay = 5000 + Math.random() * 6000) {
-      setAction('idle')
-      restTimer = setTimeout(walk, delay)
+      const random = Math.random()
+
+      let restingAction = 'idle'
+      let restingDuration = delay
+
+      if (random < 0.15) {
+        restingAction = 'sleep'
+        restingDuration = 10000 + Math.random() * 10000
+      } else if (random < 0.65) {
+        restingAction = 'sit'
+        restingDuration = 7000 + Math.random() * 5000
+      }
+
+      setAction(restingAction)
+
+      restTimer = setTimeout(walk, restingDuration)
     }
 
     function walk() {
       const start = { ...positionRef.current }
       const obstacles = getObstacles()
 
-      const candidates = destinations
-        .filter(point => {
-          const distance = Math.hypot(
-            (point.x - start.x) *
-              window.innerWidth / 100,
-            (point.y - start.y) *
-              window.innerHeight / 100
-          )
+      const candidates = destinations.filter(point => {
+        const distance = Math.hypot(
+          (point.x - start.x) * window.innerWidth / 100,
+          (point.y - start.y) * window.innerHeight / 100
+        )
 
-          return (
-            distance >= 100 &&
-            point !== previousDestination.current
-          )
-        })
+        return (
+          distance >= 100 &&
+          point !== previousDestination.current
+        )
+      })
         .map(point => ({
           point,
           priority:
-            Math.random() +
-            Math.abs(point.y - start.y) / 100,
+            Math.random() + Math.abs(point.y - start.y) / 100,
         }))
         .sort((a, b) => b.priority - a.priority)
         .map(item => item.point)
 
       let route = null
       let destination = null
-
-      // Try several destinations until a
-      // navigable route is discovered.
+      let bestScore = Infinity
+      let validRoutes = 0
       for (const candidate of candidates.slice(0, 12)) {
-        route = findPath(
+        const rawRoute = findPath(
           start,
           candidate,
           obstacles
         )
 
-        if (route && route.length > 0) {
+        if (!rawRoute || rawRoute.length === 0) {
+          continue
+        }
+
+        const smoothedRoute = smoothPath(
+          start,
+          rawRoute,
+          obstacles
+        )
+
+        const score = scoreRoute(start, smoothedRoute)
+
+        if (score < bestScore) {
+          bestScore = score
+          route = smoothedRoute
           destination = candidate
+        }
+
+        validRoutes++
+
+        if (validRoutes >= 4) {
           break
         }
       }
@@ -99,8 +171,6 @@ export default function useMascotMovement(paused) {
         rest(2500)
         return
       }
-
-      route = smoothPath(start, route, obstacles)
       previousDestination.current = destination
       let waypointIndex = 0
 
@@ -176,7 +246,12 @@ export default function useMascotMovement(paused) {
       moveToNextWaypoint()
     }
 
-    restTimer = setTimeout(walk, 5000)
+    restTimer = setTimeout(() => {
+      hasStarted.current = true
+      setAction('idle')
+
+      restTimer = setTimeout(walk, 1000)
+    }, hasStarted.current ? 5000 : 3000)
 
     return () => {
       cancelAnimationFrame(frameId)
@@ -187,6 +262,6 @@ export default function useMascotMovement(paused) {
   return {
     position,
     direction,
-    action: paused ? 'idle' : action,
+    action: paused ? 'sit' : action,
   }
 }

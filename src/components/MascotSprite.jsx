@@ -1,6 +1,7 @@
 
 import './MascotSprite.css'
 
+
 const animations = {
   idle: {
     file: 'idle.png',
@@ -12,6 +13,16 @@ const animations = {
     frames: 8,
     duration: 0.9,
   },
+  sit: {
+    file: 'sit.png',
+    frames: 1,
+    duration: 1,
+  },
+  sleep: {
+    file: 'sleep.png',
+    frames: 1,
+    duration: 1,
+  },
 }
 
 export default function MascotSprite({
@@ -22,7 +33,9 @@ export default function MascotSprite({
 
   return (
     <span
-      className="mascot-sprite"
+     className={`mascot-sprite mascot-${action} ${
+  animation.frames === 1 ? 'mascot-static' : ''
+}`}
       role="img"
       aria-label="Little white kitten"
       style={{

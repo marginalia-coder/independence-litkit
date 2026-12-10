@@ -39,3 +39,17 @@
     animation: none;
   }
 }
+
+/* Preserve the proportions of static poses */
+
+.mascot-sprite.mascot-static {
+  background-size: contain;
+  background-position: center bottom;
+}
+
+/* Compensate for the smaller sleeping pose */
+
+.mascot-sprite.mascot-sleep {
+  scale: 1.75;
+  transform-origin: center bottom;
+}
