@@ -1,10 +1,21 @@
 
 import { useState, useEffect, useRef } from 'react'
 
-const WALK_SPEED = 45 // Pixels per second
+import {
+  getObstacles,
+  isPathClear,
+} from './mascotCollision'
+
+import {
+  findPath,
+  smoothPath,
+} from './mascotPathfinding'
+
+const WALK_SPEED = 45
 
 const destinations = []
-for (const y of [15, 30, 45, 60, 75, 90]) {
+
+for (const y of [10, 20, 35, 50, 65, 80, 90]) {
   for (const x of [8, 22, 38, 50, 62, 78, 92]) {
     destinations.push({ x, y })
   }
@@ -20,6 +31,7 @@ export default function useMascotMovement(paused) {
   const [action, setAction] = useState('idle')
 
   const positionRef = useRef(position)
+  const previousDestination = useRef(null)
 
   useEffect(() => {
     const reducedMotion = window.matchMedia(
@@ -33,74 +45,135 @@ export default function useMascotMovement(paused) {
     let frameId
     let restTimer
 
+    function rest(delay = 5000 + Math.random() * 6000) {
+      setAction('idle')
+      restTimer = setTimeout(walk, delay)
+    }
+
     function walk() {
       const start = { ...positionRef.current }
+      const obstacles = getObstacles()
 
-      const validDestinations = destinations.filter(point => {
-        const dx = Math.abs(point.x - start.x) * window.innerWidth / 100
-        const dy = Math.abs(point.y - start.y) * window.innerHeight / 100
-        return dx >= 80 && dy <= dx * 1.5
-    })
+      const candidates = destinations
+        .filter(point => {
+          const distance = Math.hypot(
+            (point.x - start.x) *
+              window.innerWidth / 100,
+            (point.y - start.y) *
+              window.innerHeight / 100
+          )
 
-if (validDestinations.length === 0) {
-  restTimer = setTimeout(walk, 2000)
-  return
-}
+          return (
+            distance >= 100 &&
+            point !== previousDestination.current
+          )
+        })
+        .map(point => ({
+          point,
+          priority:
+            Math.random() +
+            Math.abs(point.y - start.y) / 100,
+        }))
+        .sort((a, b) => b.priority - a.priority)
+        .map(item => item.point)
 
-const destination =
-  validDestinations[
-    Math.floor(Math.random() * validDestinations.length)
-  ]
+      let route = null
+      let destination = null
 
-      const dx = destination.x - start.x
-      const dy = destination.y - start.y
-
-      const distance = Math.hypot(
-        dx * window.innerWidth / 100,
-        dy * window.innerHeight / 100
-      )
-
-      const duration = Math.max(
-        (distance / WALK_SPEED) * 1000,
-        100
-      )
-
-      let startTime = null
-
-      setDirection(dx < 0 ? 'left' : 'right')
-      setAction('walk')
-
-      function animate(timestamp) {
-        if (startTime === null) {
-          startTime = timestamp
-        }
-
-        const progress = Math.min(
-          (timestamp - startTime) / duration,
-          1
+      // Try several destinations until a
+      // navigable route is discovered.
+      for (const candidate of candidates.slice(0, 12)) {
+        route = findPath(
+          start,
+          candidate,
+          obstacles
         )
 
-        const nextPosition = {
-          x: start.x + dx * progress,
-          y: start.y + dy * progress,
-        }
-
-        positionRef.current = nextPosition
-        setPosition(nextPosition)
-
-        if (progress < 1) {
-          frameId = requestAnimationFrame(animate)
-        } else {
-          setAction('idle')
-
-          restTimer = setTimeout(
-            walk,
-            5000 + Math.random() * 6000
-          )
+        if (route && route.length > 0) {
+          destination = candidate
+          break
         }
       }
 
-      frameId = requestAnimationFrame(animate)
+      if (!route || route.length === 0) {
+        rest(2500)
+        return
+      }
+
+      route = smoothPath(start, route, obstacles)
+      previousDestination.current = destination
+      let waypointIndex = 0
+
+      setAction('walk')
+
+      function moveToNextWaypoint() {
+        if (waypointIndex >= route.length) {
+          rest()
+          return
+        }
+
+        const from = { ...positionRef.current }
+        const target = route[waypointIndex]
+
+        const dx = target.x - from.x
+        const dy = target.y - from.y
+
+        const distance = Math.hypot(
+          dx * window.innerWidth / 100,
+          dy * window.innerHeight / 100
+        )
+
+        const duration =
+          Math.max(distance / WALK_SPEED * 1000, 1)
+
+        setDirection(dx < 0 ? 'left' : 'right')
+
+        let startTime = null
+        let lastCollisionCheck = 0
+
+        function animate(timestamp) {
+          if (startTime === null) {
+            startTime = timestamp
+          }
+
+          if (timestamp - lastCollisionCheck > 250) {
+            lastCollisionCheck = timestamp
+
+            if (!isPathClear(
+              positionRef.current,
+              target,
+              getObstacles()
+            )) {
+              rest(1000)
+              return
+            }
+          }
+
+          const progress = Math.min(
+            (timestamp - startTime) / duration,
+            1
+          )
+
+          const nextPosition = {
+            x: from.x + dx * progress,
+            y: from.y + dy * progress,
+          }
+
+          positionRef.current = nextPosition
+          setPosition(nextPosition)
+
+          if (progress < 1) {
+            frameId = requestAnimationFrame(animate)
+          } else {
+            waypointIndex++
+            moveToNextWaypoint()
+          }
+        }
+
+        frameId = requestAnimationFrame(animate)
+      }
+
+      moveToNextWaypoint()
     }
 
     restTimer = setTimeout(walk, 5000)
