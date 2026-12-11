@@ -1,0 +1,618 @@
+{
+  "id": "part3",
+  "title": "Part Three — October–December 1946",
+  "chapters": "11–16",
+  "locations": "Ranipur and Calcutta, Bengal",
+  "description": "Against the backdrop of escalating communal violence and negotiations over India's political future, the sisters confront increasingly difficult choices concerning marriage, education, family obligations and religious identity. Priya's medical ambitions, Deepa's relationship with Raza and Jamini's feelings for Amit begin to take their lives in fundamentally different directions.",
+  "events": [
+    {
+      "id": "p3-01",
+      "chapter": 11,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Negotiating the engagement ceremony",
+      "summary": "Bina and Manorama disagree over the arrangements for Priya and Amit's engagement. Bina wants a modest ceremony at the Ganguly home in memory of Nabakumar, whereas Manorama favours a larger celebration at the Chowdhury mansion. Amit negotiates a compromise: the ceremony will take place at the Ganguly home without additional guests, but Kesto, the Chowdhurys' cook, will prepare the meal.",
+      "spoiler": false,
+      "characters": [
+        "Bina",
+        "Manorama",
+        "Amit",
+        "Priya",
+        "Jamini",
+        "Kesto",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Marriage",
+        "family",
+        "class"
+      ]
+    },
+    {
+      "id": "p3-02",
+      "chapter": 11,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Jamini secretly damages Priya's sari",
+      "summary": "Amit presents Jamini with a yellow silk sari and Priya with an elaborately embroidered pink sari for the engagement. Although initially delighted by his gift, Jamini becomes jealous when she witnesses his tenderness towards Priya. Later, she secretly punctures Priya's sari with Bina's embroidery scissors in a place where the damage will remain concealed.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "jealousy",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p3-03",
+      "chapter": 11,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya and Amit become formally engaged",
+      "summary": "The families gather at the Ganguly home during a thunderstorm for the engagement ceremony. Amit presents Priya with the gold bangles he previously gave her in secret, while Priya gives him a ruby ring purchased with money from selling her chain. Manorama and Somnath also present jewellery to Priya. Amit gives Jamini bird-shaped gold earrings and asks her to sing for the couple, intensifying her private distress. The ceremony is narrated retrospectively during Jamini's subsequent journey to Calcutta.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Amit",
+        "Jamini",
+        "Bina",
+        "Somnath",
+        "Manorama"
+      ],
+      "threads": [
+        "Marriage",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p3-04",
+      "chapter": 11,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Jamini takes charge of the family's commercial dealings",
+      "summary": "Having asked Amit to accompany her on her first business trip without her sisters, Jamini travels with him to Calcutta. At New Market, she discovers her own ability to negotiate successfully with shopkeepers. When a shopkeeper asks about Amit, Jamini describes him as her friend, while Amit identifies himself as her future brother-in-law.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Bina",
+        "Deepa",
+        "Priya",
+        "Munshiji",
+        "Shefali"
+      ],
+      "threads": [
+        "Livelihood",
+        "mobility",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p3-05",
+      "chapter": 11,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "GLOBE CINEMA, CALCUTTA",
+      "title": "Jamini's outing with Amit",
+      "summary": "After completing their business, Amit takes Jamini to the cinema. The film's depiction of romantic jealousy and rivalry deeply distresses her because she recognises similarities with her own feelings towards Priya. Amit interprets her tears as evidence of her gentleness and innocence, remaining unaware of her romantic attachment to him.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Priya"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p3-06",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Preparing for life in the Chowdhury household",
+      "summary": "Following her engagement and the closure of the village clinic at Bina's insistence, Priya spends her mornings at the Chowdhury mansion. Manorama introduces her to the expectations of her future household, while Amit increasingly assumes responsibility for managing the family's estates. Priya privately resolves not to have children until she has completed her medical education and established a practice.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Amit",
+        "Manorama",
+        "Somnath",
+        "Bina",
+        "Kesto"
+      ],
+      "threads": [
+        "Marriage",
+        "education",
+        "family"
+      ]
+    },
+    {
+      "id": "p3-07",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya and Somnath debate India's future",
+      "summary": "Priya follows political developments through newspapers that Somnath regularly obtains from Calcutta. Their discussions reveal differing political sympathies: Somnath supports the pragmatic approaches of Nehru and Vallabhbhai Patel, while Priya remains committed to Gandhi's vision of a united India. Reports of communal violence and population movements increasingly concern her.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Gandhi",
+        "Nehru",
+        "Patel"
+      ],
+      "threads": [
+        "Nationalism",
+        "communal divisions"
+      ]
+    },
+    {
+      "id": "p3-08",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya receives her examination results",
+      "summary": "Kashiram, the village postman, delivers the results of Priya's medical entrance examination. Somnath opens the letter and discovers that she has been unsuccessful. Both believe that she has been treated unfairly, and Somnath offers to challenge the result legally. Priya doubts that an appeal would overcome the discrimination she anticipates during the subsequent oral examination. Amit comforts her and informs her family, who respond with unexpected sympathy.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Kashiram",
+        "Amit",
+        "Bina",
+        "Jamini"
+      ],
+      "threads": [
+        "Education",
+        "gender discrimination"
+      ]
+    },
+    {
+      "id": "p3-09",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Somnath prevents an accelerated wedding",
+      "summary": "Following Priya's unsuccessful examination, Bina, Manorama and Amit propose that the wedding take place as soon as possible. Amit suggests that Priya reopen the village clinic and attempt the entrance examination again after independence. Priya fears that marriage and motherhood may permanently obstruct her medical training. Recognising her distress, Somnath insists that the families observe the full mourning period for Nabakumar before holding the wedding.",
+      "spoiler": true,
+      "characters": [
+        "Somnath",
+        "Priya",
+        "Amit",
+        "Bina",
+        "Manorama",
+        "Jamini"
+      ],
+      "threads": [
+        "Marriage",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "p3-10",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Somnath proposes medical education abroad",
+      "summary": "During a private conversation, Somnath encourages Priya to apply to medical colleges outside India and offers to finance her education. They decide that America would be a suitable destination. Somnath reassures Priya that she could marry Amit before leaving and expresses confidence that Amit will support her ambitions.",
+      "spoiler": true,
+      "characters": [
+        "Somnath",
+        "Priya",
+        "Amit",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "mobility"
+      ]
+    },
+    {
+      "id": "p3-11",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "AMERICAN LIBRARY, CALCUTTA",
+      "title": "Mrs. Avery introduces Priya to an alternative route",
+      "summary": "Under the pretext of purchasing a Kashmiri shawl for Somnath, Priya accompanies Jamini to Calcutta. Munshiji helps her reach the American Library on Chowringhee Road, where the librarian, Mrs. Avery, recommends the Woman's Medical College of Pennsylvania. Learning about Anandibai Joshee, an Indian woman who graduated from the institution in 1886, encourages Priya to pursue this possibility. Mrs. Avery advises her on preparing an application explaining her experience and motivation.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Mrs. Avery",
+        "Munshiji",
+        "Somnath",
+        "Anandibai Joshee"
+      ],
+      "threads": [
+        "Education",
+        "medical ambition"
+      ]
+    },
+    {
+      "id": "p3-12",
+      "chapter": 12,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "CALCUTTA",
+      "title": "Priya prepares her American application",
+      "summary": "Priya writes an application describing her medical experience alongside Nabakumar, his influence on her ambitions and her desire to treat women who cannot or will not consult male doctors. When Jamini discovers that Priya has concealed the real purpose of her visit, Priya explains her plans. Jamini wishes her success and promises to keep the application secret.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Mrs. Avery",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Education",
+        "kinship",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p3-13",
+      "chapter": 13,
+      "perspective": "Deepa",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Deepa conceals the difficulties of her new life",
+      "summary": "The three sisters meet secretly at their usual New Market eatery. Priya discusses her unsuccessful examination and American application, while Jamini describes her growing involvement in the quilt business. Deepa tells them that Raza has secured employment for her at the Muslim League office but conceals her financial difficulties, uncomfortable living arrangements and the extent of her assumed religious identity.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Jamini",
+        "Raza",
+        "Salima"
+      ],
+      "threads": [
+        "Estrangement",
+        "livelihood",
+        "religious identity"
+      ]
+    },
+    {
+      "id": "p3-14",
+      "chapter": 13,
+      "perspective": "Deepa",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "PARK CIRCUS, CALCUTTA",
+      "title": "Deepa assumes the identity of Aliya",
+      "summary": "Deepa works at the Muslim League office under the name Aliya, presenting herself as Salima's Muslim cousin from Burdwan. Her responsibilities include writing political speeches and slogans. Salima teaches her how to participate in Muslim prayers, enabling her to maintain her assumed identity. Deepa and Raza initially conceal their romantic relationship from their colleagues.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Salima"
+      ],
+      "threads": [
+        "Religious identity",
+        "secrecy",
+        "politics"
+      ]
+    },
+    {
+      "id": "p3-15",
+      "chapter": 13,
+      "perspective": "Deepa",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "PARK CIRCUS, CALCUTTA",
+      "title": "Deepa encounters hostility towards Hindu traditions",
+      "summary": "At the Muslim League office, Deepa hears colleagues ridicule preparations for Durga Puja. Aminul Miah, for whom she is writing a speech, expresses support for establishing a country where Hindu religious practices would be prohibited. Deepa struggles to conceal her distress and recalls the Durga celebrations of her childhood. Her colleague Zaahira helps her obtain permission to leave work early.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Aminul Miah",
+        "Zaahira"
+      ],
+      "threads": [
+        "Religious divisions",
+        "cultural belonging"
+      ]
+    },
+    {
+      "id": "p3-16",
+      "chapter": 13,
+      "perspective": "Deepa",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "SALIMA'S FLAT, CALCUTTA",
+      "title": "Abdullah demands a decision about Deepa's future",
+      "summary": "Abdullah visits Deepa with Raza and warns that discovery of her Hindu identity could endanger all three of them, including Salima. Concerned for her children's safety, Salima expresses her unwillingness to continue taking this risk. Abdullah insists that Deepa either return to her family or convert to Islam. Raza supports conversion as a means of enabling their marriage. Deepa asks for time to consider the decision.",
+      "spoiler": true,
+      "characters": [
+        "Abdullah",
+        "Deepa",
+        "Raza",
+        "Salima"
+      ],
+      "threads": [
+        "Religious identity",
+        "marriage",
+        "survival"
+      ]
+    },
+    {
+      "id": "p3-17",
+      "chapter": 14,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya's medical ambitions become a reality",
+      "summary": "Priya receives an opportunity to pursue medical education in America. Somnath's promised financial support makes the prospect of studying abroad possible. However, the opportunity forces Priya to confront the unresolved question of her engagement to Amit and whether their relationship can accommodate her absence.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Amit"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "mobility"
+      ]
+    },
+    {
+      "id": "p3-18",
+      "chapter": 14,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya and Amit's engagement breaks down",
+      "summary": "Priya's determination to pursue her medical education abroad brings her into conflict with Amit over their shared future. Unable to reconcile her plans with his expectations of marriage, the couple breaks their engagement. Priya remains committed to becoming a doctor despite the emotional consequences of their separation.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Marriage",
+        "education",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p3-19",
+      "chapter": 15,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "News of the Noakhali atrocities reaches Ranipur",
+      "summary": "Accounts of communal violence in Noakhali reach Ranipur through people affected by the attacks. Mahendra's relatives have suffered severely, and their experiences provoke anger among the villagers. At a village gathering attended by Jamini and Bela, several men demand retaliation against Ranipur's Muslim inhabitants.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Bela",
+        "Mahendra",
+        "Mahendra's relatives"
+      ],
+      "threads": [
+        "Communal violence",
+        "displacement"
+      ]
+    },
+    {
+      "id": "p3-20",
+      "chapter": 15,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Amit intervenes against communal retaliation",
+      "summary": "Acting with Somnath's support, Amit challenges the proposed attacks on Ranipur's Muslim community. He argues that local Muslims should not be punished for atrocities committed elsewhere. Despite Mahendra's objections and the hostility of several villagers, Amit persuades the gathering to postpone retaliatory action. Mahendra agrees out of respect for Somnath, although he insists that preparations for possible violence should continue.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Somnath",
+        "Mahendra",
+        "Jamini"
+      ],
+      "threads": [
+        "Communal violence",
+        "political responsibility"
+      ]
+    },
+    {
+      "id": "p3-21",
+      "chapter": 15,
+      "perspective": "Jamini",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Jamini renews contact with Amit",
+      "summary": "Following the gathering, Jamini waits for Amit and praises his courage and restraint. It is their first encounter since the termination of his engagement to Priya. Jamini hopes that her recognition of his achievement will make her memorable to him. She chooses not to tell Priya about their conversation.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Priya"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p3-22",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Somnath prepares Priya for her departure",
+      "summary": "Somnath helps Priya prepare for her journey to America, providing clothing, travel necessities and American currency. He remains deeply distressed by the broken engagement and has unsuccessfully attempted to persuade Amit to reconsider. Manorama resents Priya's treatment of Amit and expresses concern about Somnath's financial circumstances.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Manorama",
+        "Amit",
+        "Mrs. Avery"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p3-23",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Amit refuses to wait for Priya",
+      "summary": "Before leaving Ranipur, Priya visits Amit and asks him to wait for her during the three years of her medical training. Amit refuses, believing that her professional ambitions take precedence over their relationship. He tells her that he will now allow Manorama to seek another marriage partner for him. When Priya attempts to return his gold bangles, he refuses to accept them.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Priya",
+        "Manorama"
+      ],
+      "threads": [
+        "Marriage",
+        "estrangement",
+        "education"
+      ]
+    },
+    {
+      "id": "p3-24",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya bids farewell to her family",
+      "summary": "On the morning of her departure, Priya attempts to obtain Bina's blessing. When Bina initially refuses to respond, Jamini intervenes, urging their mother to consider the possibility that she might never see Priya again. Somnath also blesses Priya on his own behalf and on behalf of Nabakumar. Unable to accompany her because of an attack of gout, he remains in Ranipur while Jamini travels with Priya to Calcutta.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Bina",
+        "Jamini",
+        "Somnath",
+        "Nabakumar",
+        "Munshiji"
+      ],
+      "threads": [
+        "Kinship",
+        "migration",
+        "grief"
+      ]
+    },
+    {
+      "id": "p3-25",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Priya offers her bangles to her sisters",
+      "summary": "During their final meeting before Priya's departure, the sisters gather at their usual New Market eatery. Priya offers each sister one of the gold bangles Amit gave her. Deepa initially refuses, fearing that such valuable jewellery would raise questions about her background and financial circumstances. Jamini shows considerable interest in the gifts, but Priya insists that each sister should receive one.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Deepa",
+        "Jamini",
+        "Amit"
+      ],
+      "threads": [
+        "Kinship",
+        "economic security",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p3-26",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Deepa announces her plans to move to East Bengal",
+      "summary": "Deepa reveals that she and Raza intend to relocate to Dacca, where Muslim League members have invited Raza to help establish the government of the anticipated new nation. Priya and Jamini fear for Deepa's safety, particularly because she is concealing her Hindu identity. Deepa nevertheless supports Raza's political ambitions. She asks Jamini to arrange a farewell meeting with Bina before her departure.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Priya",
+        "Jamini",
+        "Bina"
+      ],
+      "threads": [
+        "Migration",
+        "nationalism",
+        "religious identity"
+      ]
+    },
+    {
+      "id": "p3-27",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "CALCUTTA",
+      "title": "Priya and Jamini discuss Sarojini Naidu",
+      "summary": "On Priya's final evening in Calcutta, the sisters hear a radio broadcast of Sarojini Naidu's address to women at Bethune College. Priya interprets Naidu's defence of women's education as encouragement for her decision to study abroad. Jamini points out that the speech also emphasises balancing personal aspirations with other responsibilities. Priya reveals that she had wanted to marry Amit before leaving but that he refused.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Sarojini Naidu",
+        "Amit"
+      ],
+      "threads": [
+        "Education",
+        "nationalism",
+        "marriage"
+      ]
+    },
+    {
+      "id": "p3-28",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "CALCUTTA",
+      "title": "Jamini comforts Priya before her departure",
+      "summary": "Unable to sleep because of her impending journey and separation from Amit, Priya remains distressed throughout the night. Jamini comes to her room, embraces her and sings Rabindranath Tagore's Ekla Cholo Re. The sisters briefly recover the intimacy of their childhood despite the tensions that have developed between them.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Priya"
+      ],
+      "threads": [
+        "Sisterhood",
+        "care",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p3-29",
+      "chapter": 16,
+      "perspective": "Priya",
+      "period": "OCTOBER–DECEMBER 1946",
+      "location": "CALCUTTA, HOOGHLY RIVER",
+      "title": "Priya departs for America",
+      "summary": "Priya boards the SS Mauritania for her journey to America. Having initially sent Jamini and Munshiji away because of the crowded pier, she feels isolated among the departing passengers. Jamini unexpectedly returns to wave goodbye. As the ship travels down the Hooghly towards the ocean, Priya's sorrow gradually gives way to anticipation of her new life.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Munshiji"
+      ],
+      "threads": [
+        "Migration",
+        "education",
+        "separation"
+      ]
+    }
+  ]
+}

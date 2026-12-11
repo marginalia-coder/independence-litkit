@@ -1,7 +1,7 @@
 
 import { ArrowLeft } from 'lucide-react'
 import CharacterExplorer from './CharacterExplorer'
-import StoryTimeline from './StoryTimeline'
+import PlotExplorer from './PlotExplorer'
 import HistoryTimeline from './HistoryTimeline'
 import ThemeExplorer from './ThemeExplorer'
 import LiteraryAnalysis from './LiteraryAnalysis'
@@ -38,16 +38,6 @@ export default function SectionPage({ section, onBack }) {
 
       <main className="max-w-5xl mx-auto px-6 py-16">
 
-        {/* Section heading */}
-
-        <div className="flex items-center gap-3 mb-5 text-[#92704b]">
-          <Icon size={24} strokeWidth={1.5} />
-
-          <span className="text-xs uppercase tracking-widest">
-            Section {section.number}
-          </span>
-        </div>
-
         <h1 className="font-serif text-5xl md:text-6xl mb-5">
           {section.title}
         </h1>
@@ -61,7 +51,7 @@ export default function SectionPage({ section, onBack }) {
         {/* Section modules */}
 
         {section.number === '01' ? (
-          <StoryTimeline />
+          <PlotExplorer />
         ) : section.number === '02' ? (
           <CharacterExplorer />
         ) : section.number === '03' ? (

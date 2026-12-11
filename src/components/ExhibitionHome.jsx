@@ -6,7 +6,7 @@ import './ExhibitionHome.css'
 const fragments = [
   {
     number: '01',
-    title: 'The Story',
+    title: 'Plot',
     subtitle: 'A world interrupted',
   },
   {

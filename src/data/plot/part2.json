@@ -1,0 +1,565 @@
+{
+  "id": "part2",
+  "title": "Part Two — August–October 1946",
+  "chapters": "5–10",
+  "locations": "Ranipur and Calcutta, Bengal",
+  "description": "Following Nabakumar's death, the Ganguly family struggles with bereavement, financial hardship and social isolation. As the sisters attempt to rebuild their lives, new opportunities emerge alongside romantic attachments, familial conflicts and growing religious divisions.",
+  "events": [
+    {
+      "id": "p2-01",
+      "chapter": 5,
+      "perspective": "Deepa",
+      "period": "AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "Defying funerary convention",
+      "summary": "Nabakumar's funeral takes place at the village cremation ground beside the Sarasi. Bina refuses a large funeral gathering. When the priest insists that a man must light the funeral pyre, Priya challenges the convention. Supported by Somnath and Amit, the three sisters light their father's pyre with Amit's assistance. Deepa privately blames herself for Nabakumar's death because she persuaded him to take the family to Calcutta.",
+      "spoiler": true,
+      "characters": [
+        "Nabakumar",
+        "Priya",
+        "Deepa",
+        "Jamini",
+        "Bina",
+        "Amit",
+        "Somnath",
+        "priest"
+      ],
+      "threads": [
+        "Grief",
+        "family",
+        "religious conventions"
+      ]
+    },
+    {
+      "id": "p2-02",
+      "chapter": 5,
+      "perspective": "Deepa",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA AND RANIPUR",
+      "title": "Bina severs longstanding relationships",
+      "summary": "Deepa recalls how Bina refused to admit Abdullah and Raza into the Calcutta house when they came to offer condolences, holding their religious community responsible for Nabakumar's death. Deepa secretly apologises to Raza, who gives her his contact details. Following the funeral, Bina also rejects Somnath's assistance, blaming his financial support of the clinic for her husband's fate. She forbids Amit from visiting, fearing gossip about her unmarried daughters.",
+      "spoiler": true,
+      "characters": [
+        "Bina",
+        "Abdullah",
+        "Raza",
+        "Somnath",
+        "Amit",
+        "Priya",
+        "Deepa",
+        "Jamini"
+      ],
+      "threads": [
+        "Grief",
+        "religious divisions",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p2-03",
+      "chapter": 5,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Deepa and Raza's secret correspondence",
+      "summary": "With Bina incapacitated by grief, the sisters divide household responsibilities. Jamini manages domestic work, Priya attempts to maintain their father's village clinic, and Deepa cares for their mother. Unable to share her own distress with her family, Deepa begins secretly corresponding with Raza through her friend Malini. Their exchanges develop from consolation and friendship into declarations of love.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Malini",
+        "Bina",
+        "Priya",
+        "Jamini"
+      ],
+      "threads": [
+        "Interreligious intimacy",
+        "grief"
+      ]
+    },
+    {
+      "id": "p2-04",
+      "chapter": 5,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "The collapse of Bina's quilt business",
+      "summary": "Shibani Talukdar cancels her order for a bridal quilt and demands the return of her advance. Despite Deepa's objections and Jamini's defence of the family, Bina insists on returning the money. The sisters discover that their savings are dangerously low because Nabakumar had withdrawn money for his clinic. Their remaining jewellery becomes one of their few financial reserves.",
+      "spoiler": true,
+      "characters": [
+        "Shibani",
+        "Bina",
+        "Deepa",
+        "Jamini",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Economic survival",
+        "social exclusion"
+      ]
+    },
+    {
+      "id": "p2-05",
+      "chapter": 6,
+      "perspective": "Jamini",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Keeping the household afloat",
+      "summary": "Following further cancellations of quilt orders, Jamini struggles to feed the family with dwindling supplies and money. Priya's clinic has attracted no patients, and Bina remains debilitated by grief. Their neighbour, known as Leela's Ma, quietly helps by bringing food and occasionally leaving her young daughter with the family, offering Bina a temporary distraction from her sorrow.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Priya",
+        "Deepa",
+        "Leela's Ma",
+        "Leela"
+      ],
+      "threads": [
+        "Livelihood",
+        "care",
+        "grief"
+      ]
+    },
+    {
+      "id": "p2-06",
+      "chapter": 6,
+      "perspective": "Jamini",
+      "period": "RECOLLECTION OF AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "Jamini discovers Priya's secret",
+      "summary": "Jamini recalls discovering gold bangles hidden behind a loose brick in the family's storeroom shortly before their journey to Calcutta. Recognising that Amit gave them to Priya, she struggles with her feelings for him and her jealousy of her sister. Nevertheless, she returns the bangles to their hiding place and keeps Priya's secret.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p2-07",
+      "chapter": 6,
+      "perspective": "Jamini",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Bina's nocturnal journey to the Sarasi",
+      "summary": "Jamini discovers Bina leaving the house while sleepwalking and alerts her sisters. They follow their mother to the river, fearing that she intends to drown herself. Instead, Bina reenacts the scattering of Nabakumar's ashes using an imaginary vessel. The sisters accompany her home unharmed. Alarmed by the incident, Jamini resolves to secure the house at night.",
+      "spoiler": true,
+      "characters": [
+        "Bina",
+        "Jamini",
+        "Priya",
+        "Deepa",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Grief",
+        "care",
+        "family"
+      ]
+    },
+    {
+      "id": "p2-08",
+      "chapter": 7,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Amit's marriage proposal",
+      "summary": "Unable to attract patients or pay the rent, Priya faces losing her father's village clinic and medical books. Amit visits despite Bina's prohibition and proposes marriage after hearing about her difficulties. Although Priya reciprocates his affection, she remembers her promise to care for her family and her desire for financial independence. She asks Amit for time, which he agrees to give her.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Priya",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Marriage",
+        "education",
+        "independence"
+      ]
+    },
+    {
+      "id": "p2-09",
+      "chapter": 7,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Deepa devises a plan to save the family business",
+      "summary": "More customers demand refunds for their quilt orders, accusing Bina's work of bringing misfortune. An enraged Bina throws her valuable wedding necklace before them. Deepa retrieves it, promises repayment within two weeks and threatens to involve the authorities if the harassment continues. Rather than selling the family's remaining jewellery, she proposes returning to Calcutta with Priya to find buyers for their quilts. Jamini volunteers to remain at home and care for Bina.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Jamini",
+        "Bina"
+      ],
+      "threads": [
+        "Economic survival",
+        "family"
+      ]
+    },
+    {
+      "id": "p2-10",
+      "chapter": 7,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Somnath renews his support",
+      "summary": "At Amit's request, Priya visits Somnath, who has become withdrawn following Nabakumar's death. They resume their familiar chess games, and Somnath offers accommodation and transport for the sisters' business trip to Calcutta. He also shares newspaper reports documenting the communal violence. Recognising that Priya cannot sustain the clinic without formal qualifications, he offers to finance her medical education if she passes the entrance examination.",
+      "spoiler": false,
+      "characters": [
+        "Somnath",
+        "Priya",
+        "Amit",
+        "Manorama",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Patronage",
+        "education",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "p2-11",
+      "chapter": 7,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya receives her first medical fee",
+      "summary": "Priya examines Somnath and discovers an irregular heartbeat and elevated blood pressure. She recommends medication, exercise and dietary changes. Somnath rewards her with a substantial payment for the consultation, providing both financial assistance and encouragement for her medical ambitions.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Somnath"
+      ],
+      "threads": [
+        "Medicine",
+        "economic independence"
+      ]
+    },
+    {
+      "id": "p2-12",
+      "chapter": 8,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "JOURNEY TO CALCUTTA",
+      "title": "Returning to a divided city",
+      "summary": "Deepa and Priya travel to Calcutta carrying Bina's quilts. Priya reveals her intention to sit for the medical college entrance examination, and Deepa promises her support. When their train unexpectedly stops, Hindu passengers direct communal accusations towards a Muslim woman. Deepa resists the impulse to intervene, recognising the vulnerability of two young women travelling alone.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "fellow passengers"
+      ],
+      "threads": [
+        "Religious divisions",
+        "mobility",
+        "education"
+      ]
+    },
+    {
+      "id": "p2-13",
+      "chapter": 8,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "CALCUTTA",
+      "title": "Priya discovers Deepa's relationship",
+      "summary": "While staying at Somnath's Calcutta residence, Deepa secretly telephones Raza and is discovered by Priya. Concerned about the consequences of their relationship, Priya initially opposes Raza accompanying them to New Market. Raza nevertheless visits, bringing medical textbooks, previous examination questions and notes to help Priya prepare. She reluctantly accepts his assistance. Shefali, the housekeeper, responds coldly to his presence.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Deepa",
+        "Raza",
+        "Shefali"
+      ],
+      "threads": [
+        "Intimacy",
+        "secrecy",
+        "education"
+      ]
+    },
+    {
+      "id": "p2-14",
+      "chapter": 8,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Agarwal rejects the sisters' quilts",
+      "summary": "Agarwal admires Bina's embroidery and initially offers twice the price she would receive in Ranipur. However, upon discovering that Raza is Muslim, he refuses to conduct business with the sisters, citing the destruction of his brother's shop during the riots. Deepa angrily defends Raza's medical service to victims of the violence, but Agarwal orders them to leave.",
+      "spoiler": false,
+      "characters": [
+        "Agarwal",
+        "Deepa",
+        "Priya",
+        "Raza",
+        "Bina"
+      ],
+      "threads": [
+        "Religious discrimination",
+        "livelihood"
+      ]
+    },
+    {
+      "id": "p2-15",
+      "chapter": 8,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Finding an alternative buyer",
+      "summary": "Raza directs the sisters to another shop. Having experienced Agarwal's hostility, they conceal their association with Raza while negotiating with the shopkeeper. He purchases several items at prices exceeding those available in Ranipur and agrees to retain the bridal quilt for a possible sale. The sisters secure a new commercial opportunity for Bina's embroidery.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Raza",
+        "shopkeeper"
+      ],
+      "threads": [
+        "Livelihood",
+        "religious divisions"
+      ]
+    },
+    {
+      "id": "p2-16",
+      "chapter": 8,
+      "perspective": "Deepa",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "CALCUTTA",
+      "title": "Deepa and Raza's first kiss",
+      "summary": "Despite Priya's reservations and Shefali's disapproval, Deepa invites Raza to lunch at Somnath's residence. Afterwards, the couple retreats into the garden, where they exchange their first kiss beneath a kadam tree. Raza reveals that he now occupies Nabakumar's former quarters above the clinic and has preserved his belongings. Their relationship deepens despite Priya's growing concerns.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Priya",
+        "Shefali"
+      ],
+      "threads": [
+        "Interreligious intimacy"
+      ]
+    },
+    {
+      "id": "p2-17",
+      "chapter": 9,
+      "perspective": "Jamini",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "The sisters return with renewed hope",
+      "summary": "Deepa and Priya return from Calcutta with money earned from the quilts. Bina responds enthusiastically to Deepa's commercial success and reluctantly permits Priya to sit for the medical entrance examination. Jamini, who has devoted herself to caring for Bina during their absence, feels overlooked when her mother celebrates her sisters' achievements without acknowledging her efforts.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Jamini",
+        "Bina"
+      ],
+      "threads": [
+        "Livelihood",
+        "education",
+        "familial rivalry"
+      ]
+    },
+    {
+      "id": "p2-18",
+      "chapter": 9,
+      "perspective": "Jamini",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Jamini becomes a quilt designer",
+      "summary": "Bina invites Jamini to collaborate on designing a new quilt for the Calcutta market. Previously restricted to understitching, Jamini proposes a harvest scene featuring dancers, animals and crops, incorporating unconventional colours from their existing embroidery supplies. Bina approves her ideas and praises her creative abilities. Jamini experiences a long-desired sense of recognition from her mother.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Priya",
+        "Deepa"
+      ],
+      "threads": [
+        "Creative ambition",
+        "recognition",
+        "livelihood"
+      ]
+    },
+    {
+      "id": "p2-19",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Hamid restores Priya's confidence",
+      "summary": "While preparing for her entrance examination, Priya receives an unexpected patient at the village clinic. Hamid has injured his hand in a boating accident. Priya treats the wound without demanding payment, and Hamid offers vegetables grown by Fatima. He expresses gratitude for the earlier assistance Priya and Nabakumar provided during Fatima's childbirth. More patients subsequently begin visiting the clinic, many paying in kind rather than money.",
+      "spoiler": false,
+      "characters": [
+        "Hamid",
+        "Priya",
+        "Fatima",
+        "Bashir",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Medicine",
+        "religious coexistence"
+      ]
+    },
+    {
+      "id": "p2-20",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR AND CALCUTTA",
+      "title": "The family's growing economic independence",
+      "summary": "The sisters establish commercial relationships with four Calcutta shops supplying quilts and embroidered bedcovers. Deepa negotiates prices, manages accounts and repays the advances owed to their former village customers. Meanwhile, Priya balances her medical studies with clinic work and regular journeys to Calcutta. Amit helps her revise, while Raza assists her with difficult examination material.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Jamini",
+        "Bina",
+        "Amit",
+        "Raza"
+      ],
+      "threads": [
+        "Livelihood",
+        "education",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p2-21",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "AUGUST–OCTOBER 1946",
+      "location": "RANIPUR AND CALCUTTA",
+      "title": "Deepa travels to Calcutta alone",
+      "summary": "Bina and Jamini complete their elaborate harvest quilt. With Priya's examination approaching, Deepa proposes travelling alone to Calcutta to sell their work and explore further commercial opportunities in Gariahat. Despite her concerns about Deepa's relationship with Raza, Priya agrees so that she can concentrate on studying. Deepa promises that Raza will not visit her at Somnath's residence.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Bina",
+        "Jamini",
+        "Raza"
+      ],
+      "threads": [
+        "Mobility",
+        "livelihood",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p2-22",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Manorama exposes Deepa's relationship",
+      "summary": "Acting on information provided by Shefali, Manorama informs Bina that Deepa has been secretly meeting a Muslim man in Calcutta. Jamini alerts Priya, and the two attempt unsuccessfully to find Deepa before she returns home. When confronted by Bina, Deepa refuses to deny her relationship, defending Raza's character and declaring their mutual love.",
+      "spoiler": true,
+      "characters": [
+        "Manorama",
+        "Shefali",
+        "Bina",
+        "Deepa",
+        "Raza",
+        "Priya",
+        "Jamini"
+      ],
+      "threads": [
+        "Religious divisions",
+        "social reputation"
+      ]
+    },
+    {
+      "id": "p2-23",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Deepa is banished from the family home",
+      "summary": "Enraged by Deepa's relationship and Priya's concealment of it, Bina physically assaults Deepa and orders her to leave. Priya pleads for forgiveness, while Jamini persuades Bina to let Deepa remain until morning by appealing to her concerns about the family's reputation. During the night, Priya secretly gives Deepa money from Somnath's medical fee. Deepa leaves before the household awakens.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Bina",
+        "Priya",
+        "Jamini",
+        "Raza"
+      ],
+      "threads": [
+        "Estrangement",
+        "violence",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p2-24",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "OCTOBER 1946",
+      "location": "RANIPUR",
+      "title": "Priya accepts Amit's proposal",
+      "summary": "Having lost trust in Priya, Bina forbids her from taking the medical entrance examination and announces plans to arrange her marriage. Priya reveals Amit's proposal and claims to have accepted it. Amit confirms their agreement and persuades Bina to permit Priya to take the examination. Bina consents on the condition that their engagement takes place immediately after Priya returns. She also transfers responsibility for the family's business dealings to Jamini.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Amit",
+        "Bina",
+        "Jamini",
+        "Somnath"
+      ],
+      "threads": [
+        "Marriage",
+        "education",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p2-25",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "OCTOBER 1946",
+      "location": "CALCUTTA",
+      "title": "Priya sits for the medical entrance examination",
+      "summary": "Priya takes the examination surrounded by male candidates, some of whom openly question her presence. Overcoming her anxiety by recalling her father's dedication to medicine, she completes the examination with a sense of satisfaction. Afterwards, she contacts Raza to arrange a secret meeting with Deepa before returning to Ranipur.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Nabakumar",
+        "Raza"
+      ],
+      "threads": [
+        "Medicine",
+        "education",
+        "independence"
+      ]
+    },
+    {
+      "id": "p2-26",
+      "chapter": 10,
+      "perspective": "Priya",
+      "period": "OCTOBER 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "The sisters reunite in secret",
+      "summary": "Priya meets Deepa at a small eatery near New Market. Deepa reveals that Raza has arranged for her to stay with Salima, the clinic nurse, and is attempting to find her employment. To conceal her Hindu identity and protect their relationship, Deepa wears a borrowed burkha in public. Priya shares the news of her impending engagement to Amit. The sisters promise to remain in contact before parting, uncertain when they will meet again.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Deepa",
+        "Raza",
+        "Salima",
+        "Amit",
+        "Bina"
+      ],
+      "threads": [
+        "Migration",
+        "religious identity",
+        "estrangement"
+      ]
+    }
+  ]
+}

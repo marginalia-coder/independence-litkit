@@ -1,0 +1,510 @@
+
+/* =========================================
+   PLOT EXPLORER
+   ========================================= */
+
+.plot-explorer {
+  --plot-ink: #3d342a;
+  --plot-muted: #817567;
+  --plot-border: #d9cdb9;
+  --plot-paper: #faf6ed;
+  --plot-accent: #806344;
+  --plot-hover: #eee5d5;
+
+  width: 100%;
+  color: var(--plot-ink);
+}
+
+/* Exploration modes */
+
+.plot-modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.plot-mode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  border: 1px solid var(--plot-border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--plot-muted);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 180ms, border-color 180ms;
+}
+
+.plot-mode:hover {
+  background: var(--plot-hover);
+}
+
+.plot-mode.active {
+  background: #e8ddc9;
+  border-color: var(--plot-accent);
+  color: var(--plot-ink);
+}
+
+.plot-mode svg {
+  flex-shrink: 0;
+}
+
+.plot-mode-description {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--plot-muted);
+  line-height: 1.6;
+}
+
+/* Search and filters */
+
+.plot-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid var(--plot-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 16px;
+}
+
+.plot-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 180px;
+  padding: 12px 14px;
+  background: var(--plot-paper);
+  border: 1px solid var(--plot-border);
+  border-radius: 6px;
+  color: var(--plot-muted);
+}
+
+.plot-search input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  color: var(--plot-ink);
+}
+
+.plot-search input::placeholder {
+  color: var(--plot-muted);
+}
+
+.plot-search:focus-within {
+  border-color: var(--plot-accent);
+}
+
+.plot-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.plot-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+  min-width: 160px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--plot-muted);
+}
+
+.plot-filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--plot-border);
+  border-radius: 6px;
+  background: var(--plot-paper);
+  color: var(--plot-ink);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.plot-clear {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: var(--plot-accent);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.plot-clear:hover {
+  text-decoration: underline;
+}
+
+/* Spoiler protection */
+
+.plot-spoiler-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid #c9a69a;
+  border-radius: 6px;
+  background: #f0dfd7;
+  color: #854b3e;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.plot-spoiler-toggle.protected {
+  border-color: #b7c0a6;
+  background: #e6eadc;
+  color: #536447;
+}
+
+.plot-spoiler-notice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 16px 0 24px;
+  color: #657354;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.plot-spoiler-notice svg {
+  flex-shrink: 0;
+}
+
+/* Results heading */
+
+.plot-results-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 30px 0 18px;
+}
+
+.plot-results-heading h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.plot-results-heading > span {
+  font-size: 12px;
+  color: var(--plot-muted);
+}
+
+/* Shared accordion behaviour */
+
+.plot-explorer summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.plot-explorer summary::-webkit-details-marker {
+  display: none;
+}
+
+.plot-chevron {
+  flex-shrink: 0;
+  color: var(--plot-muted);
+  transition: transform 180ms ease;
+}
+
+.plot-explorer details[open] > summary > .plot-chevron {
+  transform: rotate(180deg);
+}
+
+.plot-explorer button:focus-visible,
+.plot-explorer summary:focus-visible,
+.plot-explorer select:focus-visible {
+  outline: 2px solid var(--plot-accent);
+  outline-offset: 3px;
+}
+
+/* Part-level containers */
+
+.plot-parts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plot-part {
+  border: 1px solid var(--plot-border);
+  border-radius: 10px;
+  background: var(--plot-paper);
+  overflow: hidden;
+}
+
+.plot-part-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px;
+  transition: background 180ms;
+}
+
+.plot-part-heading:hover {
+  background: var(--plot-hover);
+}
+
+.plot-part-heading > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.plot-part-heading h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.plot-part-meta {
+  margin: 6px 0 0;
+  color: var(--plot-muted);
+  font-size: 12px;
+}
+
+.plot-count {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: var(--plot-muted);
+  background: #eee7da;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.plot-part-content {
+  padding: 0 24px 24px;
+  border-top: 1px solid var(--plot-border);
+}
+
+.plot-part-locations {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0 10px;
+  font-size: 13px;
+  color: var(--plot-muted);
+}
+
+.plot-part-locations svg {
+  flex-shrink: 0;
+}
+
+.plot-part-description {
+  margin: 16px 0 24px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: #65584a;
+}
+
+/* Chapter-level containers */
+
+.plot-chapter {
+  margin-top: 14px;
+  border: 1px solid var(--plot-border);
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.plot-chapter-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  background: #f0e9dc;
+}
+
+.plot-chapter-heading:hover {
+  background: #eae0cf;
+}
+
+.plot-chapter-heading > span:first-child {
+  flex: 1;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.plot-chapter-events {
+  padding: 8px 16px 16px;
+}
+
+/* Individual plot events */
+
+.plot-event {
+  border-bottom: 1px solid var(--plot-border);
+}
+
+.plot-event:last-child {
+  border-bottom: none;
+}
+
+.plot-event-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 4px;
+}
+
+.plot-event-heading-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.plot-event-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 9px;
+  color: var(--plot-muted);
+}
+
+.plot-event-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.plot-event-meta svg {
+  flex-shrink: 0;
+}
+
+.plot-event-heading h4 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.plot-event-heading:hover h4 {
+  color: var(--plot-accent);
+}
+
+.plot-event-perspective {
+  margin: 7px 0 0;
+  color: var(--plot-muted);
+  font-size: 12px;
+  font-style: italic;
+}
+
+.plot-event-body {
+  padding: 0 4px 24px;
+  max-width: 75ch;
+  font-size: 15px;
+  line-height: 1.9;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* Empty states */
+
+.plot-empty {
+  padding: 40px 24px;
+  margin-top: 20px;
+  border: 1px dashed var(--plot-border);
+  border-radius: 8px;
+  text-align: center;
+  color: var(--plot-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 640px) {
+  .plot-modes {
+    gap: 6px;
+  }
+
+  .plot-mode {
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 6px;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .plot-toolbar {
+    padding: 12px;
+  }
+
+  .plot-search,
+  .plot-spoiler-toggle {
+    width: 100%;
+  }
+
+  .plot-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .plot-part-heading {
+    padding: 16px;
+    gap: 8px;
+  }
+
+  .plot-part-heading h3 {
+    font-size: 19px;
+  }
+
+  .plot-part-content {
+    padding: 0 12px 16px;
+  }
+
+  .plot-chapter-heading {
+    padding: 12px;
+  }
+
+  .plot-chapter-events {
+    padding: 4px 12px 12px;
+  }
+
+  .plot-event-heading h4 {
+    font-size: 17px;
+  }
+
+  .plot-event-body {
+    font-size: 14px;
+  }
+
+  .plot-count {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+}
+
+.plot-explorer .plot-spoiler-toggle {
+    margin-left: auto;
+    justify-self: end;
+    grid-column: 2;
+}

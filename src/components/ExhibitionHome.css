@@ -112,7 +112,7 @@
   font-size: clamp(19px, 1vw, 15px);
   letter-spacing: .22em;
   text-transform: none;
-  transform: translateX(55px);
+  transform: translateX(50px);
 }
 
 /* Spacious exhibition stage */

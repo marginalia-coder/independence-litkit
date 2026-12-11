@@ -1,0 +1,232 @@
+{
+  "id": "epilogue",
+  "title": "Epilogue — 1954",
+  "chapters": "Epilogue",
+  "locations": "Chowdhury mansion, Ranipur",
+  "description": "",
+  "events": [
+    {
+      "id": "ep-01",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Sameera continues the tradition of playing chess",
+      "summary": "Returning from the clinic, Priya finds Somnath playing chess with seven-year-old Sameera. Watching him deliberately allow Sameera to win reminds Priya of her own childhood chess games with Somnath. Deepa considers the village school sufficient for her daughter, whereas Priya advocates an education that will enable Sameera to pursue a professional career.",
+      "spoiler": true,
+      "characters": [
+        "Sameera",
+        "Somnath",
+        "Priya",
+        "Deepa"
+      ],
+      "threads": [
+        "Education",
+        "childhood",
+        "intergenerational kinship"
+      ]
+    },
+    {
+      "id": "ep-02",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Tapan preserves Priya's connection to Amit",
+      "summary": "Jamini's five-year-old son, Tapan, enthusiastically greets Priya upon her return. Both children affectionately call her Pia-Ma. Tapan resembles Amit in his smile and temperament. Although Priya loves Jamini and no longer bears her ill will, seeing Amit's features in Tapan occasionally awakens her longing for the life she might have shared with him.",
+      "spoiler": true,
+      "characters": [
+        "Tapan",
+        "Priya",
+        "Jamini",
+        "Amit",
+        "Sameera"
+      ],
+      "threads": [
+        "Motherhood",
+        "memory",
+        "grief",
+        "kinship"
+      ]
+    },
+    {
+      "id": "ep-03",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Deepa restores the Chowdhury estate",
+      "summary": "Following Amit's death, the estate deteriorated, agricultural land remained uncultivated and a grieving Somnath sold the Calcutta businesses at a loss. Deepa eventually offered to assume responsibility for the estate. Under her management, its financial condition has improved. She oversees household expenditure, personally collects overdue rents with Ganesh's assistance and coordinates business matters with Munshiji in Calcutta.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Somnath",
+        "Amit",
+        "Manorama",
+        "Ganesh",
+        "Munshiji",
+        "Priya"
+      ],
+      "threads": [
+        "Economic survival",
+        "financial independence",
+        "estate management"
+      ]
+    },
+    {
+      "id": "ep-04",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "RANIPUR",
+      "title": "Sameera maintains her relationships with both families",
+      "summary": "Sameera asks to accompany Priya to Calcutta so that she can visit Abdullah at the clinic. Deepa refuses, explaining that Sameera cannot sleep without Bina. Although Sameera appeals to Priya, Priya recognises that decisions concerning the children ultimately belong to their mothers.",
+      "spoiler": true,
+      "characters": [
+        "Sameera",
+        "Abdullah",
+        "Bina",
+        "Deepa",
+        "Priya"
+      ],
+      "threads": [
+        "Kinship",
+        "belonging",
+        "motherhood"
+      ]
+    },
+    {
+      "id": "ep-05",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "RANIPUR AND CALCUTTA",
+      "title": "Priya fulfils her ambition of becoming a doctor",
+      "summary": "Priya has completed her medical education and established a successful medical practice. She treats patients in both Calcutta and Ranipur and has developed a reputation for managing difficult childbirths. Unlike Nabakumar, she insists that patients who can afford treatment should pay, while continuing to provide free healthcare to those who cannot. Her earnings help finance the village clinic, which she has named Nabakumar Chikitsalaya. An assistant manages it during her absence.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Nabakumar",
+        "Somnath"
+      ],
+      "threads": [
+        "Medicine",
+        "professional ambition",
+        "economic independence"
+      ]
+    },
+    {
+      "id": "ep-06",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Bina and Jamini rebuild their quilt business",
+      "summary": "Bina has recovered her health and cheerfulness, largely through her relationship with her grandchildren. Making a quilt for Sameera encouraged her to resume embroidery. She and Jamini now produce intricate quilts that sell at profitable prices in New Market. Bina insists on contributing to the Chowdhury household's expenses, and Priya persuades Somnath to accept her contribution.",
+      "spoiler": true,
+      "characters": [
+        "Bina",
+        "Jamini",
+        "Sameera",
+        "Priya",
+        "Somnath",
+        "Tapan"
+      ],
+      "threads": [
+        "Livelihood",
+        "embroidery",
+        "recovery",
+        "kinship"
+      ]
+    },
+    {
+      "id": "ep-07",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Manorama presents another marriage proposal to Priya",
+      "summary": "During afternoon tea, Manorama announces that a doctor in Calcutta has expressed interest in marrying Priya and would permit her to continue working after marriage. Concerned about Priya's age and future marriage prospects, Manorama encourages her to consider the proposal carefully. Priya responds with a smile rather than entering into an argument.",
+      "spoiler": true,
+      "characters": [
+        "Manorama",
+        "Priya",
+        "Somnath"
+      ],
+      "threads": [
+        "Marriage",
+        "gender expectations",
+        "independence"
+      ]
+    },
+    {
+      "id": "ep-08",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "The household settles into a shared routine",
+      "summary": "After tea, Sameera and Tapan leave to play under Pari's supervision. Bina and Jamini return to their embroidery, while Deepa and Manorama retire to the office to calculate household expenses. Priya and Somnath remain together on the veranda.",
+      "spoiler": true,
+      "characters": [
+        "Sameera",
+        "Tapan",
+        "Pari",
+        "Bina",
+        "Jamini",
+        "Deepa",
+        "Manorama",
+        "Priya",
+        "Somnath"
+      ],
+      "threads": [
+        "Care",
+        "kinship",
+        "domestic responsibilities"
+      ]
+    },
+    {
+      "id": "ep-09",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Jamini sings one of Nabakumar's favourite songs",
+      "summary": "While working on the quilt, Jamini sings Ei Korecho Bhalo, a song that Nabakumar particularly loved. Somnath expresses his dislike of its sorrowful character. Priya, although not particularly fond of the song herself, now recognises the truth of its words about suffering and transformation.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Nabakumar",
+        "Somnath",
+        "Priya"
+      ],
+      "threads": [
+        "Music",
+        "memory",
+        "grief"
+      ]
+    },
+    {
+      "id": "ep-10",
+      "chapter": null,
+      "perspective": "Priya",
+      "period": "1954",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Priya affirms her happiness",
+      "summary": "Somnath challenges Priya to a game of chess. During the game, he raises Manorama's marriage proposal again, explaining that he simply wants Priya to be happy. Looking towards the mansion's gate, Priya experiences a vivid mental image of Amit returning on horseback and calling to her. With his memory still present in her life, she assures Somnath that she is happy.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Amit",
+        "Manorama"
+      ],
+      "threads": [
+        "Independence",
+        "memory",
+        "love",
+        "happiness"
+      ]
+    }
+  ]
+}
