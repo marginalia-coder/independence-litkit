@@ -1,139 +1,251 @@
-
 [
   {
     "id": "independence",
-    "title": "Independence and Freedom",
-    "category": "Political",
-    "icon": "flag",
-    "description": "The tension between national sovereignty and individual emancipation.",
-    "analysis": "The novel juxtaposes India's political independence with the different forms of freedom pursued by its three protagonists. Their experiences complicate the assumption that national liberation automatically produces individual autonomy.",
-    "characters": ["Priya", "Deepa", "Jamini"],
-    "narrativeConnections": [
-      "Priya's pursuit of professional independence",
-      "Deepa's pursuit of romantic autonomy",
-      "Jamini's desire for recognition"
+    "title": "Freedom and Independence",
+    "overview": "The novel explores independence on both national and personal levels. As India approaches freedom from British rule, Priya, Deepa and Jamini pursue different visions of independence. Their experiences reveal that political freedom does not necessarily remove social, economic or familial restrictions.",
+    "characterIds": [
+      "priya",
+      "deepa",
+      "jamini",
+      "nabakumar",
+      "abdullah",
+      "somnath"
     ],
-    "relatedThemes": ["gender", "education", "care"],
-    "argument": "The novel presents independence not as a singular historical achievement but as an uneven and contested personal experience.",
-    "question": "Who actually becomes free when a nation achieves independence?"
+    "plotEventIds": [
+      "p1-06",
+      "p2-20",
+      "p4-12",
+      "p4-30",
+      "ep-10"
+    ],
+    "motifs": [
+      "Medicine and education",
+      "Economic independence",
+      "National borders"
+    ],
+    "discussionQuestions": [
+      "What does independence mean to each of the three sisters?",
+      "Does national independence necessarily lead to individual freedom?",
+      "Can independence coexist with dependence on other people?"
+    ]
   },
   {
     "id": "gender",
-    "title": "Gender and Patriarchy",
-    "category": "Social",
-    "icon": "users",
-    "description": "The gendered distribution of opportunities, responsibilities and power.",
-    "analysis": "The sisters encounter different constraints arising from gendered expectations surrounding marriage, education, domestic responsibility and respectability. Their contrasting experiences reveal that patriarchal structures cannot be understood through a single model of oppression.",
-    "characters": ["Priya", "Jamini", "Bina", "Deepa"],
-    "narrativeConnections": [
-      "Restrictions on women's professional aspirations",
-      "Expectations surrounding marriage",
-      "The distribution of domestic responsibilities"
+    "title": "Gender and Agency",
+    "overview": "The women in the novel navigate expectations surrounding marriage, education, work and family responsibilities. While Priya seeks professional independence, Jamini and Deepa discover other ways of exercising agency through creativity, employment and personal choices.",
+    "characterIds": [
+      "priya",
+      "deepa",
+      "jamini",
+      "bina",
+      "manorama",
+      "sarojini-naidu"
     ],
-    "relatedThemes": ["independence", "education", "care"],
-    "argument": "Political independence exposes rather than necessarily resolves the contradictions of gendered social structures.",
-    "question": "Does political transformation necessarily produce social transformation?"
+    "plotEventIds": [
+      "p1-04",
+      "p2-18",
+      "p3-18",
+      "p4-43",
+      "ep-05"
+    ],
+    "motifs": [
+      "Medicine",
+      "Embroidery",
+      "Music",
+      "Marriage"
+    ],
+    "discussionQuestions": [
+      "How do the sisters challenge conventional expectations of women?",
+      "Is Jamini’s agency less visible than Priya’s?",
+      "How do financial resources influence the choices available to women?"
+    ]
+  },
+  {
+    "id": "sisterhood",
+    "title": "Sisterhood and Family",
+    "overview": "The relationship between the three sisters is shaped by affection, jealousy, loyalty and competing desires. Their shared responsibilities bring them together, while their individual aspirations sometimes drive them apart. The novel presents family as both a source of support and a source of conflict.",
+    "characterIds": [
+      "priya",
+      "deepa",
+      "jamini",
+      "bina",
+      "nabakumar"
+    ],
+    "plotEventIds": [
+      "p1-09",
+      "p2-05",
+      "p2-26",
+      "p5-37",
+      "p5-47"
+    ],
+    "motifs": [
+      "Kanthas",
+      "Jewellery",
+      "Shared songs",
+      "The family home"
+    ],
+    "discussionQuestions": [
+      "What causes the greatest conflicts between the sisters?",
+      "When does familial responsibility become a burden?",
+      "Does reconciliation require forgiveness or simply renewed understanding?"
+    ]
+  },
+  {
+    "id": "love",
+    "title": "Love and Desire",
+    "overview": "Love in the novel is complicated by social expectations, religious divisions, professional aspirations and unequal affection. The characters frequently confront difficult choices between romantic fulfilment and other commitments.",
+    "characterIds": [
+      "priya",
+      "deepa",
+      "jamini",
+      "amit",
+      "raza",
+      "arthur-manchester"
+    ],
+    "plotEventIds": [
+      "p2-16",
+      "p3-18",
+      "p4-40",
+      "p5-20",
+      "ep-10"
+    ],
+    "motifs": [
+      "Letters",
+      "Jewellery",
+      "Marriage",
+      "The kadam tree"
+    ],
+    "discussionQuestions": [
+      "When does love become possessiveness?",
+      "Can romantic love coexist with conflicting personal ambitions?",
+      "How does the novel challenge conventional ideas of romantic fulfilment?"
+    ]
   },
   {
     "id": "religion",
-    "title": "Religion and Nationalism",
-    "category": "Political",
-    "icon": "landmark",
-    "description": "The intrusion of communal identities into intimate relationships.",
-    "analysis": "Through interreligious intimacy, the novel explores how religious identity becomes politically consequential during Partition. Personal attachments are increasingly interpreted through collective categories of community and nation.",
-    "characters": ["Deepa", "Raza"],
-    "narrativeConnections": [
-      "Interreligious romance",
-      "Communal tensions in Bengal",
-      "The political consequences of religious identity"
+    "title": "Religion and Communal Identity",
+    "overview": "Against the background of Partition, religious identities increasingly influence relationships, political loyalties and everyday life. The novel contrasts experiences of communal hostility with acts of solidarity that cross religious boundaries.",
+    "characterIds": [
+      "deepa",
+      "raza",
+      "abdullah",
+      "nabakumar",
+      "amit",
+      "hamid",
+      "mamoon"
     ],
-    "relatedThemes": ["borders", "independence", "kinship"],
-    "argument": "The novel shows how religious nationalism can harm personal relationships by placing religious identity above intimacy.",
-    "question": "How does religious nationalism politicise love?"
+    "plotEventIds": [
+      "p1-08",
+      "p3-15",
+      "p3-20",
+      "p4-42",
+      "p4-47"
+    ],
+    "motifs": [
+      "Religious clothing",
+      "Rituals",
+      "Language",
+      "Communal healthcare"
+    ],
+    "discussionQuestions": [
+      "How does political conflict transform personal religious identities?",
+      "Which characters challenge communal divisions, and how?",
+      "Does the novel distinguish religious faith from communal hostility?"
+    ]
   },
   {
-    "id": "kinship",
-    "title": "Sisterhood and Kinship",
-    "category": "Relational",
-    "icon": "heart-handshake",
-    "description": "The tension between familial solidarity, rivalry and obligation.",
-    "analysis": "The relationship between the sisters offers a framework for examining kinship as both a source of support and a site of conflict. Their divergent aspirations complicate idealised representations of familial unity.",
-    "characters": ["Priya", "Deepa", "Jamini", "Bina"],
-    "narrativeConnections": [
-      "Shared experiences of family loss",
-      "Competing personal aspirations",
-      "Responsibilities towards family members"
+    "id": "partition",
+    "title": "Partition, Home and Belonging",
+    "overview": "Partition transforms familiar landscapes into territories separated by national and religious boundaries. Through migration, displacement and the destruction of homes, the novel questions whether belonging is determined by geography, community or personal relationships.",
+    "characterIds": [
+      "deepa",
+      "priya",
+      "jamini",
+      "raza",
+      "hamid",
+      "bina",
+      "amit"
     ],
-    "relatedThemes": ["care", "gender", "independence"],
-    "argument": "Sisterhood functions as a negotiated relationship in which solidarity and individual autonomy do not always go hand in hand.",
-    "question": "When does familial responsibility become a constraint?"
-  },
-  {
-    "id": "borders",
-    "title": "Borders and Belonging",
-    "category": "Political",
-    "icon": "map",
-    "description": "The transformation of geographical boundaries into social divisions.",
-    "analysis": "Partition transforms geographical space into a politically regulated landscape. The novel invites readers to consider how national borders affect existing relationships, mobility and understandings of home.",
-    "characters": ["Deepa", "Raza", "Priya", "Jamini"],
-    "narrativeConnections": [
-      "The partition of Bengal",
-      "Changing meanings of home",
-      "Relationships across religious and national divisions"
+    "plotEventIds": [
+      "p4-02",
+      "p4-19",
+      "p4-38",
+      "p5-24",
+      "p5-40"
     ],
-    "relatedThemes": ["religion", "kinship", "independence"],
-    "argument": "The novel challenges the assumption that territorial boundaries can adequately contain personal and cultural belonging.",
-    "question": "Can belonging transcend national borders?"
+    "motifs": [
+      "Rivers",
+      "Borders",
+      "The childhood home",
+      "Journeys"
+    ],
+    "discussionQuestions": [
+      "What makes a place feel like home?",
+      "How does Partition alter relationships between people and places?",
+      "Can someone belong to more than one nation or community?"
+    ]
   },
   {
     "id": "care",
     "title": "Care and Sacrifice",
-    "category": "Relational",
-    "icon": "heart",
-    "description": "The often invisible labour that sustains families.",
-    "analysis": "Emotional labour and domestic responsibility can be forms of agency, even when they are not expressed through public achievement or open resistance. However, while care strengthens relationships, it can also restrict individual freedom.",
-    "characters": ["Jamini", "Bina"],
-    "narrativeConnections": [
-      "Domestic responsibilities",
-      "Familial obligations following loss",
-      "The tension between personal desire and collective welfare"
+    "overview": "Care takes many forms in the novel, from medical treatment and domestic labour to financial assistance and emotional support. These acts sustain relationships but can also demand considerable personal sacrifice. The novel invites readers to question the relationship between caring for others and pursuing individual freedom.",
+    "characterIds": [
+      "priya",
+      "nabakumar",
+      "abdullah",
+      "jamini",
+      "bina",
+      "deepa",
+      "hamid"
     ],
-    "relatedThemes": ["gender", "kinship", "embroidery"],
-    "argument": "The novel challenges the idea that freedom is purely individual by showing how caring for others and making sacrifices can both enable and limit personal freedom.",
-    "question": "Can sacrifice be understood as a form of agency?"
+    "plotEventIds": [
+      "p1-03",
+      "p2-05",
+      "p4-27",
+      "p5-47",
+      "p5-57"
+    ],
+    "motifs": [
+      "Medicine",
+      "Childbirth",
+      "Food",
+      "Embroidery",
+      "Jewellery"
+    ],
+    "discussionQuestions": [
+      "When is sacrifice an expression of agency, and when is it an obligation?",
+      "Why are some forms of care more readily recognized than others?",
+      "Can caring for others become a form of independence?"
+    ]
   },
   {
-    "id": "education",
-    "title": "Education and Ambition",
-    "category": "Social",
-    "icon": "graduation-cap",
-    "description": "Education as a means of challenging gendered expectations.",
-    "analysis": "Priya's medical aspirations foreground education as a potential route towards professional autonomy. Her ambitions invite an examination of the social and institutional conditions that determine women's access to professional life.",
-    "characters": ["Priya", "Nabakumar"],
-    "narrativeConnections": [
-      "Priya's ambition to practise medicine",
-      "The influence of her father",
-      "Gendered barriers to professional achievement"
+    "id": "resilience",
+    "title": "Loss, Survival and Resilience",
+    "overview": "Personal loss, communal violence and economic hardship repeatedly disrupt the characters’ lives. Their responses reveal different ways of surviving grief and rebuilding a meaningful existence. Resilience emerges through work, creativity, relationships and the preservation of memories.",
+    "characterIds": [
+      "priya",
+      "deepa",
+      "jamini",
+      "bina",
+      "somnath"
     ],
-    "relatedThemes": ["gender", "independence"],
-    "argument": "Education emerges as a means of negotiating independence, while access to education remains shaped by structural inequalities.",
-    "question": "Who has access to professional independence?"
-  },
-  {
-    "id": "embroidery",
-    "title": "Embroidery and Kantha",
-    "category": "Motifs",
-    "icon": "scissors",
-    "description": "Textile work as a possible expression of creativity, identity and domestic labour.",
-    "analysis": "Jamini's embroidery highlights the relationship between material culture, women's creativity and domestic labour. Textile work can be understood as a way of expressing personal experiences and identities.",
-    "characters": ["Jamini"],
-    "narrativeConnections": [
-      "Jamini's embroidery",
-      "Domestic artistic production",
-      "The relationship between creativity and recognition"
+    "plotEventIds": [
+      "p2-04",
+      "p2-20",
+      "p4-19",
+      "p5-43",
+      "ep-06"
     ],
-    "relatedThemes": ["care", "gender", "kinship"],
-    "argument": "Textile work can be a way for women to express their creativity and independence within the home.",
-    "question": "How can material objects communicate experiences that remain unspoken?"
+    "motifs": [
+      "Kanthas",
+      "Music",
+      "Chess",
+      "Personal possessions"
+    ],
+    "discussionQuestions": [
+      "How do different characters respond to grief and hardship?",
+      "What role does creative work play in recovery?",
+      "Does rebuilding one’s life necessarily mean leaving the past behind?"
+    ]
   }
 ]

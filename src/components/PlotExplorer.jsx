@@ -1,3 +1,5 @@
+import { getThemesForEvent } from '../utils/themeNavigation.js'
+import './ThemeLinks.css'
 import FilterDropdown from './FilterDropdown'
 
 import { useMemo, useState } from 'react'
@@ -72,6 +74,7 @@ function formatValue(value) {
 
 function PlotEvent({ event, showSpoilers, targetEventId }) {
     const profiles = getPlotEventProfiles(event, showSpoilers)
+    const associatedThemes = getThemesForEvent(event.id)
     return (
         <details className="plot-event" open={event.id === targetEventId || undefined}>
             <summary className="plot-event-heading">
@@ -117,6 +120,14 @@ function PlotEvent({ event, showSpoilers, targetEventId }) {
                                 {person.label}
                             </a>
                         ))}
+                    </div>
+                </div>
+            )}
+            {associatedThemes.length > 0 && (
+                <div className="plot-event-profiles">
+                    <h5>Associated themes</h5>
+                    <div className="litkit-theme-links">
+                        {associatedThemes.map(theme => <a key={theme.id} href={`#/themes?theme=${encodeURIComponent(theme.id)}`}>{theme.title}</a>)}
                     </div>
                 </div>
             )}

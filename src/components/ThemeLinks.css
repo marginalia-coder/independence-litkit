@@ -1,0 +1,20 @@
+.litkit-theme-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.litkit-theme-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid #31414f;
+  border-radius: 6px;
+  background: #192531;
+  color: #83c9c4;
+  font-size: 13px;
+  text-decoration: none;
+}
+.litkit-theme-links a::after { content: '↗'; }
+.litkit-theme-links a:hover { background: #233c43; border-color: #83c9c4; }
+.litkit-theme-links a:focus-visible { outline: 2px solid #83c9c4; outline-offset: 3px; }

@@ -1,3 +1,5 @@
+import { getThemesForCharacter } from '../utils/themeNavigation.js'
+import './ThemeLinks.css'
 import FilterDropdown from './FilterDropdown'
 import { useEffect, useState } from 'react'
 import { Users, Network, BookOpen, Search, Eye, EyeOff } from 'lucide-react'
@@ -51,6 +53,7 @@ export default function CharacterExplorer() {
     if (mode === 'profiles' && selected?.id) rememberCharacterProfile(selected.id)
   }, [mode, selected?.id])
 
+  const associatedThemes = selected ? getThemesForCharacter(selected.id) : []
   const trajectory = selected ? getCharacterTrajectory(selected.id, showSpoilers) : null
 
   function openProfile(id) {
@@ -143,7 +146,15 @@ export default function CharacterExplorer() {
                   </section>
                 ))}
                 {!selected.sections.length && <p className="ce-notice">This profile's narrative details are hidden by the current spoiler settings.</p>}
-                {!!selected.themes?.length && <section className="ce-profile-section"><h3>Associated themes</h3><div className="ce-tags">{selected.themes.map((theme, i) => <span key={i}>{theme}</span>)}</div></section>}
+                {associatedThemes.length > 0 && (
+                  <section className="ce-profile-section">
+                    <h3>Associated themes</h3>
+                    <div className="litkit-theme-links">
+                      {associatedThemes.map(theme => <a key={theme.id} href={`#/themes?theme=${encodeURIComponent(theme.id)}`}>{theme.title}</a>)}
+                    </div>
+                  </section>
+                )}
+                {showSpoilers && !!selected.themes?.length && <section className="ce-profile-section"><h3>Additional thematic notes</h3><div className="ce-tags">{selected.themes.map((theme, i) => <span key={i}>{theme}</span>)}</div></section>}
                 <section className="ce-profile-section">
                   <h3>Structured relationships</h3>
                   {!connections.length && <p>No connections available under the current spoiler settings.</p>}
