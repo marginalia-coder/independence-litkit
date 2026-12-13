@@ -1,0 +1,1322 @@
+{
+  "id": "part5",
+  "title": "Part Five — November 1947–February 1948",
+  "chapters": "23–28",
+  "locations": "",
+  "description": "The final part brings the sisters' previously separated journeys together. Jamini's marriage to Amit, Priya's interrupted return to America and Deepa's confinement in East Bengal set in motion a collective attempt to reunite the family.",
+  "events": [
+    {
+      "id": "p5-01",
+      "chapter": 23,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini refuses to surrender her future with Amit",
+      "summary": "Recalling her confrontation with Priya, Jamini reveals that she threatened to take her own life if Amit withdrew his promise to marry her. Before sunrise, Priya informs Bina and Jamini that she has decided to return to America. She leaves for Calcutta before the rest of the household awakens.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit",
+        "Bina"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "marriage",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p5-02",
+      "chapter": 23,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Amit asks Jamini to release him from his promise",
+      "summary": "Amit confronts Jamini about Priya's departure and asks her to release him from their marriage agreement. Jamini refuses, although she tells him that he is free to break the promise himself. Amit considers his commitment inseparable from the promise he made to the dying Nabakumar. He warns Jamini that marrying him under these circumstances will result in resentment rather than affection.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Jamini",
+        "Priya",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Marriage",
+        "obligation",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p5-03",
+      "chapter": 23,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Amit accelerates the wedding arrangements",
+      "summary": "Amit instructs Manorama to arrange the wedding immediately, disregarding her objections concerning auspicious dates. Manorama appeals to Somnath to intervene, but he insists that Amit must make his own decisions. Jamini understands that Amit's haste is connected to his desire to prevent himself from pursuing Priya.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Manorama",
+        "Somnath",
+        "Jamini",
+        "Priya"
+      ],
+      "threads": [
+        "Marriage",
+        "family",
+        "obligation"
+      ]
+    },
+    {
+      "id": "p5-04",
+      "chapter": 23,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Jamini and Amit marry",
+      "summary": "Bina helps Jamini dress in a red Benarasi sari and jewellery belonging to the Chowdhury family. The wedding takes place in the courtyard without guests, songs, decorations or customary celebrations. Bina, Manorama and Somnath witness the ceremony. Jamini deliberately avoids wearing the gold bangle Priya gave her.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Bina",
+        "Manorama",
+        "Somnath",
+        "priest"
+      ],
+      "threads": [
+        "Marriage",
+        "religious conventions"
+      ]
+    },
+    {
+      "id": "p5-05",
+      "chapter": 23,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini negotiates the terms of her marriage",
+      "summary": "Jamini asks Amit for three nights of marital intimacy, promising afterwards to release him from further personal obligations. She offers to occupy a separate bedroom, live in Calcutta or care for his family if he decides to leave. Amit agrees. Privately, Jamini hopes to conceive a child who might transform their relationship.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Amit"
+      ],
+      "threads": [
+        "Marriage",
+        "intimacy",
+        "motherhood"
+      ]
+    },
+    {
+      "id": "p5-06",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947",
+      "location": "CALCUTTA",
+      "title": "Priya learns about Banno's experiences",
+      "summary": "While awaiting her departure for America at the Chowdhurys' Calcutta residence, Priya learns from Shefali about Banno, a young girl traumatised by communal violence. Somnath had authorised Shefali to employ and shelter her. Shefali describes the care she provided during Banno's recovery, prompting Priya to reconsider her own circumstances and the protections she has enjoyed.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Banno",
+        "Shefali",
+        "Somnath"
+      ],
+      "threads": [
+        "Communal violence",
+        "displacement",
+        "care"
+      ]
+    },
+    {
+      "id": "p5-07",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947",
+      "location": "CALCUTTA",
+      "title": "Priya returns to her father's clinic",
+      "summary": "Priya visits Abdullah's clinic and discovers that its condition has deteriorated considerably since Nabakumar's death. Abdullah appears physically diminished, and Salima struggles to manage the patients. Priya immediately assists with their treatment. Abdullah subsequently explains that he withdrew from the Muslim League after its leaders attempted to prevent him from treating Hindu patients, resulting in the loss of financial sponsorship.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Abdullah",
+        "Salima",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Medicine",
+        "religious coexistence",
+        "livelihood"
+      ]
+    },
+    {
+      "id": "p5-08",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947",
+      "location": "CALCUTTA",
+      "title": "Deepa's appeal reaches Priya",
+      "summary": "Abdullah gives Priya the letter from Deepa that a truck driver brought from East Bengal. Overwhelmed by the situation and his declining health, Abdullah had intended to forward the letter to Somnath. Priya initially considers leaving the matter to Amit but ultimately promises to do everything she can to help Deepa and Sameera.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Abdullah",
+        "Sameera",
+        "Somnath"
+      ],
+      "threads": [
+        "Kinship",
+        "confinement",
+        "survival"
+      ]
+    },
+    {
+      "id": "p5-09",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947",
+      "location": "CALCUTTA",
+      "title": "Priya postpones her return to America",
+      "summary": "Priya cancels her travel arrangements and sends telegrams to Arthur and the medical college committee requesting additional leave. Although she fears losing both her place at the college and Arthur's affection, she decides that Deepa and Sameera's safety must take precedence.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Deepa",
+        "Sameera"
+      ],
+      "threads": [
+        "Education",
+        "family obligations"
+      ]
+    },
+    {
+      "id": "p5-10",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Priya reunites the family around Deepa's predicament",
+      "summary": "Priya unexpectedly returns to the Chowdhury mansion and informs Jamini that Deepa and her daughter are in danger. The family gathers to read and discuss Deepa's letter. Bina is devastated by the news of Raza's death and Deepa's confinement. Despite the difficulties surrounding his recent marriage, Amit immediately promises to help.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Bina",
+        "Amit",
+        "Somnath",
+        "Manorama",
+        "Deepa"
+      ],
+      "threads": [
+        "Family",
+        "reconciliation",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p5-11",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER–DECEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini identifies Hamid as a possible intermediary",
+      "summary": "The family concludes that establishing communication with Sharif is essential. However, the trusted Hindu associates of the Chowdhurys would risk detection when crossing into East Bengal. Jamini suggests approaching Hamid, the Muslim fisherman whose family Nabakumar and Priya previously helped. Amit recognises the value of her suggestion.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Hamid",
+        "Amit",
+        "Priya",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Religious coexistence",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p5-12",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER–DECEMBER 1947",
+      "location": "RANIPUR AND EAST BENGAL",
+      "title": "Hamid establishes a cross-border communication route",
+      "summary": "Hamid explains that fishermen on both sides of the border continue to share information and navigate interconnected rivers. Drawing on these relationships, he offers to arrange the delivery of a message to Dacca. The family establishes contact with Sharif, who confirms that Deepa is under surveillance and that a powerful army captain intends to marry her after her mourning period.",
+      "spoiler": true,
+      "characters": [
+        "Hamid",
+        "Amit",
+        "Sharif",
+        "Deepa",
+        "Sameera",
+        "Mamoon"
+      ],
+      "threads": [
+        "Borders",
+        "communication",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p5-13",
+      "chapter": 24,
+      "perspective": "Priya",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "RANIPUR",
+      "title": "The family anxiously awaits further news",
+      "summary": "Weeks pass without another message from Sharif. Priya becomes increasingly frustrated by her inability to help Deepa, her accumulating missed classes and her uncomfortable position in the Chowdhury household. She attempts to assist at the village clinic, but the new doctor is uneasy about her presence. She deliberately avoids Amit and increasingly spends her evenings with Somnath.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Jamini",
+        "Amit",
+        "Arthur Manchester",
+        "Deepa"
+      ],
+      "threads": [
+        "Separation",
+        "education",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p5-14",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Deepa's radio career becomes a means of survival",
+      "summary": "Communication with Sharif is interrupted when his maidservant disappears. Deepa fears that their secret correspondence may have been discovered. She continues performing at Radio Dacca, using her earnings to maintain the household. Her popularity also offers a degree of protection, since her disappearance would attract public attention.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Sameera",
+        "Sharif",
+        "Mamoon",
+        "Pari",
+        "Sharif's maidservant"
+      ],
+      "threads": [
+        "Livelihood",
+        "confinement",
+        "creative ambition"
+      ]
+    },
+    {
+      "id": "p5-15",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Deepa receives a message from her family",
+      "summary": "Sharif's maidservant returns after an unsuccessful romantic affair, allowing the communication network to resume. Pari brings Deepa a letter containing Amit's promise to bring her home, messages of affection from her sisters and Bina's assurance that she wishes to see Deepa and her granddaughter. Overjoyed, Deepa expresses her gratitude through an Eid song during her radio performance.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Pari",
+        "Sharif",
+        "Amit",
+        "Priya",
+        "Jamini",
+        "Bina",
+        "Sameera"
+      ],
+      "threads": [
+        "Kinship",
+        "reconciliation",
+        "hope"
+      ]
+    },
+    {
+      "id": "p5-16",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Deepa persuades Mamoon to arrange military concerts",
+      "summary": "Hoping to gain greater freedom of movement, Deepa proposes performing without payment for soldiers stationed around East Bengal. She deliberately adopts a charming and deferential manner towards Mamoon, who agrees to arrange a concert at Kurmitola Cantonment. Deepa conceals the underlying purpose of her proposal.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Mamoon",
+        "Pari"
+      ],
+      "threads": [
+        "Coercion",
+        "agency",
+        "mobility"
+      ]
+    },
+    {
+      "id": "p5-17",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "KURMITOLA CANTONMENT",
+      "title": "Deepa's first military concert succeeds",
+      "summary": "Deepa performs Bengali and Urdu songs for an audience of soldiers from different regions of Pakistan. Her repertoire includes patriotic compositions, Tagore songs, Nazrul Geeti and ghazals. The enthusiastic reception leads to further invitations, enabling her to travel beyond Dacca.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Mamoon",
+        "Rabindranath Tagore",
+        "Kazi Nazrul Islam"
+      ],
+      "threads": [
+        "Music",
+        "nationalism",
+        "mobility"
+      ]
+    },
+    {
+      "id": "p5-18",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "EAST BENGAL",
+      "title": "Deepa establishes a routine of visiting religious sites",
+      "summary": "Deepa's concerts take her to Narayanganj, Mymensingh and Comilla. During the overnight visit to Comilla, she takes Pari and Sameera with her, but Mamoon also accompanies them. Deepa requests permission to visit a historic mosque, ostensibly to seek blessings for her daughter. Mamoon agrees, allowing her to make the visit without him, although she remains under armed escort.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Mamoon",
+        "Pari",
+        "Sameera"
+      ],
+      "threads": [
+        "Religious identity",
+        "confinement",
+        "mobility"
+      ]
+    },
+    {
+      "id": "p5-19",
+      "chapter": 25,
+      "perspective": "Deepa",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Deepa and Sharif develop an escape plan",
+      "summary": "Deepa and Sharif plan to use her concert engagements and visits to religious sites to create an opportunity to reach the Indian border. Amit and Hamid have obtained a motorboat, while Sharif contacts Arshad, Deepa's former chauffeur. Despite the risk to his employment, Arshad agrees to help transport Deepa and her companions to safety.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Sharif",
+        "Arshad",
+        "Amit",
+        "Hamid",
+        "Sameera"
+      ],
+      "threads": [
+        "Solidarity",
+        "borders",
+        "escape"
+      ]
+    },
+    {
+      "id": "p5-20",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "NOVEMBER 1947–FEBRUARY 1948",
+      "location": "RANIPUR",
+      "title": "Jamini confronts the unhappiness of her marriage",
+      "summary": "Jamini observes Amit's continuing longing for Priya despite Priya's deliberate efforts to avoid him. Amit allows Jamini to remain in their marital bedroom to prevent her humiliation in front of her sister. Unable to reasonably blame either of them for her unhappiness, Jamini acknowledges her own responsibility for the situation.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Priya",
+        "Bina",
+        "Manorama",
+        "Somnath"
+      ],
+      "threads": [
+        "Marriage",
+        "jealousy",
+        "estrangement"
+      ]
+    },
+    {
+      "id": "p5-21",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "RANIPUR",
+      "title": "Deepa's letter announces an opportunity for escape",
+      "summary": "A letter transported by three fishermen finally reaches the Chowdhury household. Somnath reads aloud Deepa's plans to perform for soldiers in Satkhira, close to the Indian border. Mamoon, recently promoted to major, is occupied with preparations for Jinnah's forthcoming visit. Deepa hopes that this will allow her to travel without him and meet Sharif and Arshad during a visit to the Tetulia Shahi Masjid.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Somnath",
+        "Amit",
+        "Sharif",
+        "Arshad",
+        "Mamoon",
+        "Pari",
+        "Sameera"
+      ],
+      "threads": [
+        "Communication",
+        "escape",
+        "political power"
+      ]
+    },
+    {
+      "id": "p5-22",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "RANIPUR",
+      "title": "Amit and Hamid prepare the rescue expedition",
+      "summary": "Amit consults a map of undivided Bengal and prepares to travel with Hamid along the interconnected rivers towards East Bengal. Hamid has already agreed to undertake the dangerous journey, asking Somnath to care for Fatima and their child if anything happens to him. Manorama prepares provisions for the expedition.",
+      "spoiler": false,
+      "characters": [
+        "Amit",
+        "Hamid",
+        "Somnath",
+        "Fatima",
+        "Manorama"
+      ],
+      "threads": [
+        "Solidarity",
+        "borders",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "p5-23",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "RANIPUR",
+      "title": "Priya and Jamini insist on joining the expedition",
+      "summary": "Priya insists that her medical training could prove essential during the rescue. Jamini also demands to accompany them, rejecting the assumption that her impaired leg makes her incapable of contributing. Amit reluctantly agrees to take both sisters. Jamini privately develops a contingency plan and asks Hamid to obtain something she may need.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Amit",
+        "Hamid",
+        "Manorama"
+      ],
+      "threads": [
+        "Disability",
+        "agency",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p5-24",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "SARASI AND ICHAMATI RIVERS",
+      "title": "The expedition crosses into East Bengal",
+      "summary": "Amit, Hamid, Priya and Jamini depart at dawn. Although Jamini cannot swim and initially fears the journey, she becomes fascinated by the river and its wildlife. By evening, they reach the East Bengal side of the Ichamati, where they wait for news from Sharif and Arshad.",
+      "spoiler": false,
+      "characters": [
+        "Amit",
+        "Hamid",
+        "Priya",
+        "Jamini"
+      ],
+      "threads": [
+        "Borders",
+        "mobility",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p5-25",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "NEAR SATKHIRA, EAST BENGAL",
+      "title": "The original rescue plan fails",
+      "summary": "Sharif and Arshad arrive without Deepa, Pari or Sameera. They explain that Mamoon unexpectedly accompanied Deepa to the mosque, preventing them from approaching her. The group considers alternative possibilities but concludes that rescuing Deepa from another military cantonment would be considerably more difficult. Amit reluctantly suggests returning to Ranipur.",
+      "spoiler": true,
+      "characters": [
+        "Sharif",
+        "Arshad",
+        "Amit",
+        "Hamid",
+        "Priya",
+        "Jamini",
+        "Deepa",
+        "Mamoon"
+      ],
+      "threads": [
+        "Confinement",
+        "escape",
+        "political power"
+      ]
+    },
+    {
+      "id": "p5-26",
+      "chapter": 26,
+      "perspective": "Jamini",
+      "period": "FEBRUARY 1948",
+      "location": "NEAR SATKHIRA, EAST BENGAL",
+      "title": "Jamini proposes an alternative rescue plan",
+      "summary": "Distressed by the prospect of abandoning Deepa and by the continuing intimacy between Amit and Priya, Jamini decides to act on her contingency plan. She privately explains it to Sharif and Arshad, who agree to assist her. Without revealing her intentions to Amit or Priya, Jamini leaves with the two men.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Sharif",
+        "Arshad",
+        "Amit",
+        "Priya",
+        "Hamid"
+      ],
+      "threads": [
+        "Sacrifice",
+        "agency",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p5-27",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Deepa prepares to abandon her life in Dacca",
+      "summary": "In preparation for her escape, Deepa sells her remaining jewellery, including the gold bangle Priya gave her. She gives some of the proceeds to Nadia and reserves money for Arshad and Pari. Her preparations are narrated retrospectively while she awaits her performance at the Satkhira military camp.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Nadia",
+        "Pari",
+        "Arshad",
+        "Sameera",
+        "Priya"
+      ],
+      "threads": [
+        "Migration",
+        "material possessions",
+        "livelihood"
+      ]
+    },
+    {
+      "id": "p5-28",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Pari chooses to remain with Deepa",
+      "summary": "Pari refuses Deepa's offer of money and insists on accompanying her wherever she goes. Deepa reveals that her family in India is Hindu. Unconcerned by their religious differences, Pari maintains her decision and helps Deepa pack a small suitcase for their departure.",
+      "spoiler": true,
+      "characters": [
+        "Pari",
+        "Deepa",
+        "Sameera"
+      ],
+      "threads": [
+        "Loyalty",
+        "religious coexistence",
+        "care"
+      ]
+    },
+    {
+      "id": "p5-29",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "DACCA",
+      "title": "Mamoon announces plans to marry Deepa and relocate to Karachi",
+      "summary": "Mamoon informs Deepa that Jinnah intends to promote him to lieutenant colonel and take him to Pakistan following his forthcoming visit. He proposes marrying Deepa and moving with her and Sameera to Karachi. Having obtained special permission from an imam, he intends to hold their nikah in two weeks, before her customary mourning period has ended.",
+      "spoiler": true,
+      "characters": [
+        "Mamoon",
+        "Deepa",
+        "Sameera",
+        "Jinnah"
+      ],
+      "threads": [
+        "Coercion",
+        "marriage",
+        "political power"
+      ]
+    },
+    {
+      "id": "p5-30",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "DACCA AND SATKHIRA",
+      "title": "Mamoon unexpectedly accompanies Deepa",
+      "summary": "Apparently noticing Deepa's apprehension during their conversation, Mamoon announces that he will accompany her to Satkhira. Deepa is unable to warn Sharif and Arshad, who have already departed. When she sees them waiting helplessly near the mosque, she realises that the original escape plan cannot proceed.",
+      "spoiler": true,
+      "characters": [
+        "Mamoon",
+        "Deepa",
+        "Sharif",
+        "Arshad"
+      ],
+      "threads": [
+        "Confinement",
+        "surveillance",
+        "escape"
+      ]
+    },
+    {
+      "id": "p5-31",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "SATKHIRA MILITARY CAMP",
+      "title": "Deepa performs despite her despair",
+      "summary": "Believing that her opportunity to escape has disappeared, Deepa begins her scheduled concert. Her opening patriotic song evokes conflicting feelings about homeland and belonging. She subsequently sings a song associated with her memories of Raza. Mamoon mistakenly interprets the romantic performance as an expression of affection towards him.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Mamoon",
+        "Raza"
+      ],
+      "threads": [
+        "Music",
+        "memory",
+        "belonging"
+      ]
+    },
+    {
+      "id": "p5-32",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "SATKHIRA MILITARY CAMP",
+      "title": "Jamini unexpectedly appears backstage",
+      "summary": "During the concert, Pari urgently summons Deepa to the greenroom, where she discovers Jamini holding Sameera. Jamini has entered wearing a burkha borrowed from Fatima. She proposes exchanging clothing with Deepa and continuing the concert in her place, allowing Deepa, Pari and Sameera to leave with Sharif and Arshad.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Deepa",
+        "Pari",
+        "Sameera",
+        "Fatima"
+      ],
+      "threads": [
+        "Sisterhood",
+        "solidarity",
+        "rescue"
+      ]
+    },
+    {
+      "id": "p5-33",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "SATKHIRA MILITARY CAMP",
+      "title": "Jamini takes Deepa's place onstage",
+      "summary": "Despite Deepa's fears about the plan, Jamini insists that their similar appearance and singing voices will make the substitution possible. She reassures Deepa that arrangements have been made for her own escape. Wearing Deepa's blue silk burkha, Jamini returns to the stage and continues the performance.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Deepa",
+        "Mamoon",
+        "Pari",
+        "Sameera"
+      ],
+      "threads": [
+        "Sacrifice",
+        "music",
+        "agency"
+      ]
+    },
+    {
+      "id": "p5-34",
+      "chapter": 27,
+      "perspective": "Deepa",
+      "period": "FEBRUARY 1948",
+      "location": "SATKHIRA, EAST BENGAL",
+      "title": "Deepa, Pari and Sameera escape",
+      "summary": "While Jamini performs, Deepa and Pari leave the military camp with Sameera and reach Sharif and Arshad. As their vehicle carries them away, Deepa hears Jamini singing a familiar composition whose lines she has deliberately rearranged. Deepa understands that Jamini intends to sacrifice herself for her sisters and for Amit's happiness.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Pari",
+        "Sameera",
+        "Jamini",
+        "Sharif",
+        "Arshad",
+        "Amit"
+      ],
+      "threads": [
+        "Escape",
+        "sisterhood",
+        "sacrifice"
+      ]
+    },
+    {
+      "id": "p5-35",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "ICHAMATI RIVER, EAST BENGAL",
+      "title": "Deepa reunites with Priya and Amit",
+      "summary": "Priya welcomes Deepa, Pari and Sameera when Sharif and Arshad reach the waiting rescue party. Amit congratulates their rescuers, and Hamid affectionately greets Sameera. Amid the celebrations, Priya notices Jamini's absence. Deepa explains the sacrifice her sister has made to secure their escape.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Priya",
+        "Amit",
+        "Pari",
+        "Sameera",
+        "Hamid",
+        "Sharif",
+        "Arshad",
+        "Jamini"
+      ],
+      "threads": [
+        "Reconciliation",
+        "kinship",
+        "rescue"
+      ]
+    },
+    {
+      "id": "p5-36",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "EAST BENGAL",
+      "title": "Amit resolves to rescue Jamini",
+      "summary": "Despite the approaching storm, Amit insists on returning to the military camp to rescue Jamini. Arshad and Sharif volunteer to accompany him despite the considerable personal risks. Priya also insists on joining them, recognising that her participation could help them retrieve Jamini without attracting immediate attention.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Priya",
+        "Jamini",
+        "Sharif",
+        "Arshad"
+      ],
+      "threads": [
+        "Solidarity",
+        "responsibility",
+        "sacrifice"
+      ]
+    },
+    {
+      "id": "p5-37",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "SATKHIRA MILITARY CAMP",
+      "title": "Priya persuades Jamini to abandon her sacrifice",
+      "summary": "Priya reaches Jamini during the concert and persuades her to leave the stage. Jamini initially resists, explaining that she intended her sacrifice to allow Amit and Priya to be together. Priya tells her that Amit himself has returned to rescue her and that refusing to leave would endanger everyone. Jamini finally cooperates.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Amit"
+      ],
+      "threads": [
+        "Sisterhood",
+        "romantic rivalry",
+        "survival"
+      ]
+    },
+    {
+      "id": "p5-38",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "SATKHIRA MILITARY CAMP",
+      "title": "Amit saves Jamini during the escape",
+      "summary": "The alarm is raised before the sisters can safely leave the camp. Jamini stumbles and falls while attempting to escape. Amit rushes forward, lifts her and carries her to the waiting vehicle. Sharif helps them aboard, and Arshad drives them away from their pursuers.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Jamini",
+        "Priya",
+        "Sharif",
+        "Arshad"
+      ],
+      "threads": [
+        "Marriage",
+        "sacrifice",
+        "survival"
+      ]
+    },
+    {
+      "id": "p5-39",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "EAST BENGAL",
+      "title": "Priya discovers Amit's critical injury",
+      "summary": "During their journey back to the river, Priya treats a bullet wound on Jamini's arm. Amit subsequently collapses, revealing that he has sustained a much more serious gunshot wound. Priya attempts to control the bleeding with her limited medical supplies and strips of her sari. Despite her training, she fears that she cannot save him.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Amit",
+        "Jamini",
+        "Arshad",
+        "Sharif"
+      ],
+      "threads": [
+        "Medicine",
+        "violence",
+        "care"
+      ]
+    },
+    {
+      "id": "p5-40",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "ICHAMATI RIVER",
+      "title": "Deepa bids farewell to Sharif and Arshad",
+      "summary": "Before boarding the boat, Deepa embraces Sharif and Arshad and gives them all her remaining money. She recognises that both men have endangered their lives to rescue her and will now need to conceal themselves from Mamoon. Overcome with guilt about Amit's injuries, she blames herself for the suffering of those who have helped her.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Sharif",
+        "Arshad",
+        "Amit",
+        "Sameera"
+      ],
+      "threads": [
+        "Loyalty",
+        "displacement",
+        "guilt"
+      ]
+    },
+    {
+      "id": "p5-41",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "ICHAMATI RIVER",
+      "title": "Hamid navigates the storm while the sisters care for Amit",
+      "summary": "Hamid struggles to navigate the river against the wind and tide while Pari protects Sameera. Priya discovers that Amit's injury is more severe than she initially realised. Jamini contributes her sari to provide additional bandaging material and attempts to comfort Amit. Priya continues treating him with the limited resources available.",
+      "spoiler": true,
+      "characters": [
+        "Hamid",
+        "Priya",
+        "Jamini",
+        "Deepa",
+        "Amit",
+        "Pari",
+        "Sameera"
+      ],
+      "threads": [
+        "Survival",
+        "care",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p5-42",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "ICHAMATI RIVER",
+      "title": "Amit reinterprets Nabakumar's final words",
+      "summary": "As his condition deteriorates, Amit recalls Nabakumar's unfinished final request. Both he and Priya had understood it as an instruction to assume responsibility for the Ganguly family. Amit now suggests that Nabakumar intended them to care for one another. Priya recognises the significance of this alternative understanding.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Priya",
+        "Nabakumar",
+        "Jamini",
+        "Deepa",
+        "Hamid",
+        "Pari",
+        "Sameera"
+      ],
+      "threads": [
+        "Responsibility",
+        "kinship",
+        "memory"
+      ]
+    },
+    {
+      "id": "p5-43",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "RETURN JOURNEY TO RANIPUR",
+      "title": "The death of Amit",
+      "summary": "Realising that Amit is dying, Priya attempts to alleviate his suffering. She embraces him and reassures him that he is home because they are together. Amit dies before the rescue party reaches Ranipur.",
+      "spoiler": true,
+      "characters": [
+        "Amit",
+        "Priya",
+        "Jamini",
+        "Deepa"
+      ],
+      "threads": [
+        "Death",
+        "grief",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p5-44",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "RANIPUR",
+      "title": "The rescue party returns to a grieving household",
+      "summary": "Somnath, Manorama and Bina meet the returning boat. Devastated by Amit's death, Manorama blames the Ganguly sisters for his fate. Somnath rejects her accusations, arguing that ignoring Deepa's appeal would have contradicted Amit's principles. He welcomes the sisters home despite his overwhelming grief.",
+      "spoiler": true,
+      "characters": [
+        "Somnath",
+        "Manorama",
+        "Bina",
+        "Priya",
+        "Jamini",
+        "Deepa",
+        "Amit",
+        "Hamid"
+      ],
+      "threads": [
+        "Grief",
+        "family",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "p5-45",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "SARASI RIVER, RANIPUR",
+      "title": "Somnath and the sisters light Amit's funeral pyre",
+      "summary": "Hindu and Muslim mourners gather beside the Sarasi for Amit's funeral. When the priest turns to Somnath to perform the final rites, Somnath asks the Ganguly sisters to join him, recognising them as both sons and daughters to him. Together, they light Amit's funeral pyre.",
+      "spoiler": true,
+      "characters": [
+        "Somnath",
+        "Priya",
+        "Jamini",
+        "Deepa",
+        "Amit",
+        "priest"
+      ],
+      "threads": [
+        "Mourning",
+        "kinship",
+        "religious conventions"
+      ]
+    },
+    {
+      "id": "p5-46",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "RANIPUR",
+      "title": "Priya considers returning to America",
+      "summary": "Following Amit's death, Priya and Somnath discuss resuming her medical education in America. Somnath proposes selling the Calcutta residence to finance her journey. Priya objects and suggests obtaining a loan instead, which she hopes to repay through medical employment after graduation.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Amit",
+        "Munshiji"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "grief"
+      ]
+    },
+    {
+      "id": "p5-47",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "RANIPUR",
+      "title": "Jamini offers her jewellery to support Priya",
+      "summary": "When Somnath and Priya announce their plans, Jamini offers her wedding jewellery to finance Priya's education. Despite Manorama's initial discomfort, Jamini insists that the jewellery belongs to her and that Amit would have supported her decision. Later, she gives Priya several valuable ornaments and returns the gold bangle originally given to Priya by Amit. The sisters embrace without revisiting their previous conflicts.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Somnath",
+        "Manorama",
+        "Amit"
+      ],
+      "threads": [
+        "Sisterhood",
+        "reconciliation",
+        "education"
+      ]
+    },
+    {
+      "id": "p5-48",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Priya loses her place at the American medical college",
+      "summary": "At the Calcutta residence, Priya discovers telegrams and letters awaiting her. The medical college committee has refused to extend her leave because of her prolonged absence and missed classes. Another student has been admitted in her place. Arthur explains that he unsuccessfully attempted to persuade the committee to reconsider.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "faculty committee"
+      ],
+      "threads": [
+        "Education",
+        "institutional exclusion"
+      ]
+    },
+    {
+      "id": "p5-49",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Priya declines Arthur's marriage proposal",
+      "summary": "Despite Priya's dismissal from the college, Arthur asks her to return to America and marry him. He promises to help her obtain admission to another medical institution. Although grateful for his generosity, Priya recognises that she cannot reciprocate his affection after Amit's death. She writes to Arthur declining his proposal and posts the letter herself.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Amit"
+      ],
+      "threads": [
+        "Marriage",
+        "grief",
+        "independence"
+      ]
+    },
+    {
+      "id": "p5-50",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Priya resumes medical work with Abdullah",
+      "summary": "Priya asks Abdullah to allow her to work at the clinic. Her presence attracts more female patients who feel comfortable discussing their medical concerns with a woman, as well as additional Hindu patients. Immersing herself in medical work helps Priya endure her grief.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Abdullah",
+        "Salima",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Medicine",
+        "livelihood",
+        "recovery"
+      ]
+    },
+    {
+      "id": "p5-51",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA AND RANIPUR",
+      "title": "Abdullah visits Sameera in Ranipur",
+      "summary": "Priya tells Abdullah about Sameera's development and her growing affection for Somnath. Because Deepa cannot safely visit Abdullah in Calcutta, he decides to travel to Ranipur himself. Priya agrees to manage the clinic with Salima during his absence. Abdullah subsequently extends his stay, delighted by his grandniece's resemblance to Raza.",
+      "spoiler": true,
+      "characters": [
+        "Abdullah",
+        "Sameera",
+        "Priya",
+        "Somnath",
+        "Deepa",
+        "Raza",
+        "Bina",
+        "Salima"
+      ],
+      "threads": [
+        "Kinship",
+        "memory",
+        "reconciliation"
+      ]
+    },
+    {
+      "id": "p5-52",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Priya recognises the limitations of her medical training",
+      "summary": "While managing the clinic, Priya sells jewellery to purchase medicines, vaccines and other supplies. Although she successfully treats many patients, she encounters illnesses beyond her existing knowledge. She recognises that practical experience and Abdullah's instruction cannot substitute for comprehensive medical education.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Abdullah",
+        "Salima"
+      ],
+      "threads": [
+        "Medicine",
+        "education",
+        "professional ambition"
+      ]
+    },
+    {
+      "id": "p5-53",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Jamini reveals that she is pregnant",
+      "summary": "Priya receives a letter from Jamini announcing that she is carrying Amit's child. Jamini explains the circumstances of the three nights of intimacy she requested after their marriage and acknowledges that the news may cause Priya considerable distress. She nevertheless asks Priya to consider that their child will preserve something of Amit after his death.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Motherhood",
+        "grief",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p5-54",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Priya chooses not to condemn Jamini",
+      "summary": "Overwhelmed by jealousy, grief and resentment, Priya writes a deeply hostile response to Jamini's letter. Before sending it, she recalls Nabakumar's moral teachings and reconsiders Jamini's final observation about Amit living on through his child. Priya ultimately crumples the letter rather than sending it.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Nabakumar",
+        "Amit"
+      ],
+      "threads": [
+        "Sisterhood",
+        "forgiveness",
+        "memory"
+      ]
+    },
+    {
+      "id": "p5-55",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "30 JANUARY 1948",
+      "location": "CALCUTTA",
+      "title": "News of Gandhi's assassination reaches Priya",
+      "summary": "Priya, Shefali and Banno hear the radio announcement of Mahatma Gandhi's assassination and Nehru's subsequent address. They mourn together. During the following days, Priya continues working at the clinic while following broadcasts about the nation's grief, Gandhi's funeral and the responses to his death.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Shefali",
+        "Banno",
+        "Gandhi",
+        "Nehru"
+      ],
+      "threads": [
+        "Nationalism",
+        "political violence",
+        "collective grief"
+      ]
+    },
+    {
+      "id": "p5-56",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "1948",
+      "location": "CALCUTTA",
+      "title": "Sarojini Naidu's broadcast renews Priya's determination",
+      "summary": "While treating an injured labourer, Priya hears Sarojini Naidu's radio address commemorating Gandhi and urging Indians to continue his work. The announcer reveals that Naidu will speak at the Calcutta Maidan in three days and collect donations for women displaced by communal violence. Priya resolves to attend the event and finally meet the woman her father admired.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Sarojini Naidu",
+        "Gandhi",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Nationalism",
+        "education",
+        "public service"
+      ]
+    },
+    {
+      "id": "p5-57",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "FEBRUARY 1948",
+      "location": "CALCUTTA",
+      "title": "Priya sacrifices another opportunity to assist a patient",
+      "summary": "Priya prepares to close the clinic early to attend Sarojini Naidu's speech. However, a mother arrives carrying her son, who has suffered a serious leg fracture. Priya provides emergency treatment and accompanies them to a better-equipped clinic, paying for the child's operation with money she had intended to donate. By the time she reaches the Maidan, the speech has ended.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "injured child",
+        "child's mother",
+        "Sarojini Naidu",
+        "Shefali"
+      ],
+      "threads": [
+        "Medicine",
+        "care",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "p5-58",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "FEBRUARY 1948",
+      "location": "HYDERI MANZIL, BELIAGHATA, CALCUTTA",
+      "title": "Priya finally meets Sarojini Naidu",
+      "summary": "Following information provided by a stranger at the Maidan, Priya travels to Hyderi Manzil, where Gandhi previously stayed. Believing that she has missed another opportunity, she prepares to sit outside the building. However, Sarojini Naidu emerges with her companions. Priya introduces herself as Nabakumar Ganguly's daughter, and Naidu remembers her father. Priya recounts his death, her medical ambitions and the circumstances that interrupted her education.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Sarojini Naidu",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Education",
+        "mentorship",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "p5-59",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "FEBRUARY 1948",
+      "location": "HYDERI MANZIL, CALCUTTA",
+      "title": "Sarojini Naidu offers Priya a renewed path to medical education",
+      "summary": "Impressed by Priya's determination, Sarojini Naidu writes a recommendation addressed to Bidhan Chandra Roy, the newly appointed chief minister of Bengal. She asks that Priya receive a fair opportunity to enter Calcutta Medical College. Priya will still need to take the entrance examination. Naidu also offers to help her obtain a place at the medical college in Agra if the Calcutta application is unsuccessful.",
+      "spoiler": true,
+      "characters": [
+        "Sarojini Naidu",
+        "Priya",
+        "Bidhan Chandra Roy"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "women's independence"
+      ]
+    },
+    {
+      "id": "p5-60",
+      "chapter": 28,
+      "perspective": "Priya",
+      "period": "FEBRUARY 1948",
+      "location": "CALCUTTA",
+      "title": "Priya embraces the possibility of a new beginning",
+      "summary": "After Sarojini Naidu departs, Priya discovers that her taxi driver has waited for her out of concern for her safety. During the journey home, she reflects on the kindness of ordinary people and Naidu's encouragement to continue pursuing her ambitions. The chapter concludes with Priya carrying a renewed sense of possibility for her future in independent India.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "taxi driver",
+        "Sarojini Naidu"
+      ],
+      "threads": [
+        "Independence",
+        "hope",
+        "solidarity"
+      ]
+    }
+  ]
+}

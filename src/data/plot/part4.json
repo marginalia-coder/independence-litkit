@@ -1,0 +1,1081 @@
+{
+  "id": "part4",
+  "title": "Part Four — March–November 1947",
+  "chapters": "17–22",
+  "locations": "Ranipur, Calcutta, Dacca and Philadelphia.",
+  "description": "As India approaches independence and Partition, the sisters' lives become increasingly geographically separated. Priya pursues her medical education in America, Jamini confronts the consequences of communal violence in Ranipur, and Deepa establishes a new life in Dacca. Their relationships, ambitions and responsibilities undergo profound changes.",
+  "events": [
+    {
+      "id": "p4-01",
+      "chapter": 17,
+      "perspective": "Deepa",
+      "period": "MARCH 1947",
+      "location": "CALCUTTA",
+      "title": "Deepa prepares to leave for Dacca",
+      "summary": "On the night before her departure, Deepa rereads letters from Priya and Jamini. Priya describes her journey to America, the assistance she received from Marianne and her experiences at medical college. Jamini reports the family's commercial progress but has been unable to persuade Bina to meet Deepa. Fearing that correspondence with her Hindu sisters could compromise Raza's position, Deepa prepares farewell letters for Abdullah to send under a false sender's name.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Priya",
+        "Jamini",
+        "Bina",
+        "Abdullah",
+        "Marianne",
+        "Zaahira"
+      ],
+      "threads": [
+        "Migration",
+        "kinship",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p4-02",
+      "chapter": 17,
+      "perspective": "Deepa",
+      "period": "MARCH 1947",
+      "location": "CALCUTTA TO DACCA",
+      "title": "The journey to East Bengal",
+      "summary": "Deepa and Raza travel overnight to Dacca, accompanied by Sharif, a recent recruit to the Muslim League, and Mamoon, who has been sent to escort them. Deepa becomes uncomfortable with Mamoon's intimidating behaviour towards other passengers and his attention towards her. Looking through the train window, she finds herself unable to distinguish East Bengal from West Bengal.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Mamoon",
+        "Sharif"
+      ],
+      "threads": [
+        "Migration",
+        "political power"
+      ]
+    },
+    {
+      "id": "p4-03",
+      "chapter": 17,
+      "perspective": "Deepa",
+      "period": "MARCH 1947",
+      "location": "DACCA",
+      "title": "A new home in Dacca",
+      "summary": "The Muslim League provides Raza and Deepa with a furnished mansion previously occupied by a Hindu family that fled to Calcutta. Raza considers the accommodation excessively luxurious. Deepa briefly reflects on the displaced family's distress before turning her attention to her new surroundings.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Mamoon",
+        "Sharif"
+      ],
+      "threads": [
+        "Displacement",
+        "political privilege"
+      ]
+    },
+    {
+      "id": "p4-04",
+      "chapter": 17,
+      "perspective": "Deepa",
+      "period": "MARCH 1947",
+      "location": "DACCA",
+      "title": "Adjusting to unfamiliar social expectations",
+      "summary": "During their first meal in Dacca, Deepa becomes uncomfortable dining with Mamoon and Sharif. She withdraws and returns wearing her burkha. Raza explains her behaviour through her supposedly conservative upbringing, which Mamoon approves of. Deepa begins negotiating the expectations attached to her public identity as Aliya Begum.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Mamoon",
+        "Sharif",
+        "Nadia"
+      ],
+      "threads": [
+        "Religious identity",
+        "gender"
+      ]
+    },
+    {
+      "id": "p4-05",
+      "chapter": 17,
+      "perspective": "Deepa",
+      "period": "MARCH 1947",
+      "location": "DACCA",
+      "title": "Deepa discovers she is pregnant",
+      "summary": "Deepa becomes nauseated when Nadia serves beef curry. Recognising her symptoms, Nadia suggests that Deepa is pregnant. The discovery introduces another significant change in Deepa's life shortly after her arrival in Dacca.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Nadia"
+      ],
+      "threads": [
+        "Motherhood",
+        "family"
+      ]
+    },
+    {
+      "id": "p4-06",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "PHILADELPHIA",
+      "title": "Adjusting to life in America",
+      "summary": "Priya struggles with the cost of living, homesickness and social isolation while studying at the Woman's Medical College. She lives in an inexpensive boardinghouse run by Mrs. Kelly and devotes most of her time to her studies. Marianne, who lives in New York, telephones her every Saturday. Despite writing regularly to Amit, Priya has received no reply for six months.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Marianne",
+        "Mrs. Kelly",
+        "Amit",
+        "Somnath"
+      ],
+      "threads": [
+        "Education",
+        "migration",
+        "isolation"
+      ]
+    },
+    {
+      "id": "p4-07",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "WOMAN'S MEDICAL COLLEGE, PHILADELPHIA",
+      "title": "Dr. Manchester becomes Priya's mentor",
+      "summary": "Dr. Manchester helps Priya overcome her initial difficulties in the anatomy laboratory and takes an interest in her welfare. During her obstetrics training, Priya develops a particular enthusiasm for childbirth and maternal healthcare.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Arthur Manchester"
+      ],
+      "threads": [
+        "Medicine",
+        "education",
+        "mentorship"
+      ]
+    },
+    {
+      "id": "p4-08",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "WOMAN'S HOSPITAL, PHILADELPHIA",
+      "title": "Priya assists in a caesarean delivery",
+      "summary": "When Dr. Manchester asks for a volunteer to assist during a caesarean delivery, Priya steps forward. Drawing on her experience assisting Nabakumar in Ranipur, she successfully participates in the procedure and earns the respect of her classmates. Afterwards, she tells Dr. Manchester about her father's medical work and death.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Medicine",
+        "professional ambition"
+      ]
+    },
+    {
+      "id": "p4-09",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "PHILADELPHIA",
+      "title": "Letters reveal growing difficulties in Bengal",
+      "summary": "Priya receives letters and newspapers from Somnath and Jamini. Somnath reports that Amit has assumed greater responsibility for the family's estates and Calcutta businesses while attempting to prevent communal conflict in Ranipur. The departure of Muslim tenant farmers has damaged the estate's agricultural productivity. Priya becomes increasingly concerned about the approaching Partition.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Amit",
+        "Jamini",
+        "Munshiji",
+        "Manorama"
+      ],
+      "threads": [
+        "Nationalism",
+        "livelihood",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p4-10",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya grows resentful of Jamini",
+      "summary": "Somnath's correspondence reveals Jamini's continuing proximity to Amit. Meanwhile, Jamini writes that communal unrest has forced her to suspend business trips to Calcutta and that she and Bina are surviving on their savings. Overcome by jealousy and resentment, Priya dismisses Jamini's concerns and discards her letter.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Amit",
+        "Somnath",
+        "Bina"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "jealousy"
+      ]
+    },
+    {
+      "id": "p4-11",
+      "chapter": 18,
+      "perspective": "Priya",
+      "period": "JUNE 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya learns of Deepa's pregnancy",
+      "summary": "Among the correspondence, Priya discovers a letter from Deepa informing her of her pregnancy. Delighted at the prospect of becoming an aunt, Priya nevertheless worries about Deepa's safety, particularly because Deepa is neither formally married to Raza nor converted to Islam.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Abdullah",
+        "Deepa",
+        "Raza",
+        "Bina"
+      ],
+      "threads": [
+        "Motherhood",
+        "kinship",
+        "religious identity"
+      ]
+    },
+    {
+      "id": "p4-12",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "14–15 AUGUST 1947",
+      "location": "RANIPUR",
+      "title": "Celebrating Indian independence",
+      "summary": "Somnath and Manorama organise a gathering at the Chowdhury mansion to celebrate India's independence. Jamini attends wearing one of the gold bangles Priya gave her before leaving for America. Amit notices the jewellery, recognising it as his former gift to Priya. The guests listen to Nehru's independence address and its Bengali translation.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Somnath",
+        "Manorama",
+        "Amit",
+        "Priya",
+        "Rabindranath Tagore"
+      ],
+      "threads": [
+        "Nationalism",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p4-13",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST 1947",
+      "location": "RANIPUR",
+      "title": "Communal hostility disrupts the celebrations",
+      "summary": "The independence gathering is disrupted by a disturbance outside the mansion. Some guests express hostility towards Muslims and question their continued presence in India. Amit challenges their arguments and defends Somnath's Muslim tenants against collective accusations.",
+      "spoiler": false,
+      "characters": [
+        "Amit",
+        "Somnath",
+        "Jamini",
+        "Manorama"
+      ],
+      "threads": [
+        "Religious divisions",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "p4-14",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST 1947",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Jamini's unfulfilled hopes of intimacy",
+      "summary": "Staying overnight at the Chowdhury mansion after the celebrations, Jamini hopes that Amit will visit her privately. She leaves her bedroom door unlocked and waits throughout the night, but he does not come. Returning home disappointed, she puts away the gold bangle and withdraws from her usual activities.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Amit",
+        "Priya"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "intimacy"
+      ]
+    },
+    {
+      "id": "p4-15",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Communal violence reaches the village",
+      "summary": "Ranipur becomes engulfed in communal violence. Jamini witnesses a mob threatening a woman and child seeking refuge. Leela's Ma opens her door to help them. The violence spreads to the Ganguly household, placing Jamini and Bina in immediate danger.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Leela's Ma"
+      ],
+      "threads": [
+        "Communal violence",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p4-16",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini and Bina are attacked",
+      "summary": "Jamini is assaulted during the attack on the Ganguly household. Both she and Bina suffer injuries, and their home is set on fire. Amit intervenes and rescues them, taking both women to the Chowdhury mansion.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Amit"
+      ],
+      "threads": [
+        "Gendered violence",
+        "survival"
+      ]
+    },
+    {
+      "id": "p4-17",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "CHOWDHURY MANSION, RANIPUR",
+      "title": "Recovering under the Chowdhurys' protection",
+      "summary": "Jamini and Bina remain at the Chowdhury mansion following the attack. While Jamini gradually resumes her activities, Bina remains deeply affected by the violence. The Chowdhurys support their recovery, and Jamini continues caring for her mother.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Amit",
+        "Somnath",
+        "Manorama"
+      ],
+      "threads": [
+        "Trauma",
+        "care",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p4-18",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini learns to care for the injured",
+      "summary": "During her recovery, Jamini asks the attending doctor to teach her how to dress wounds. She treats her own injuries, cares for Bina and assists other patients sheltering at the Chowdhury mansion. Through this experience, she begins to understand Priya's enthusiasm for medicine.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "attending doctor",
+        "Priya"
+      ],
+      "threads": [
+        "Medicine",
+        "care",
+        "recovery"
+      ]
+    },
+    {
+      "id": "p4-19",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Salvaging possessions from the destroyed home",
+      "summary": "Jamini returns to the damaged Ganguly house and discovers that many of their possessions, including their quilts and Nabakumar's photograph, have been destroyed. However, the family's hidden jewellery and Bina's embroidery threads have survived. Jamini retrieves them and attempts unsuccessfully to persuade Bina to resume stitching.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Bina",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Material loss",
+        "memory",
+        "livelihood"
+      ]
+    },
+    {
+      "id": "p4-20",
+      "chapter": 19,
+      "perspective": "Jamini",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "RANIPUR",
+      "title": "Jamini resumes creative activities",
+      "summary": "Following her traumatic experience, Jamini returns to singing and creative work. She also writes to Priya about the violence and subsequent developments in Ranipur, while keeping her private feelings concerning Amit to herself.",
+      "spoiler": false,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit",
+        "Bina"
+      ],
+      "threads": [
+        "Creative expression",
+        "trauma",
+        "sisterhood"
+      ]
+    },
+    {
+      "id": "p4-21",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "MARCH–NOVEMBER 1947",
+      "location": "DACCA",
+      "title": "Deepa grows accustomed to life in East Bengal",
+      "summary": "As her pregnancy progresses, Deepa develops affectionate relationships with her maid Pari, the cook Nadia and the chauffeur Arshad. Accompanied by members of her household, she explores Dacca and discovers that she enjoys its quieter atmosphere. Although concerned about reports of Partition violence, she attempts to concentrate on her pregnancy and domestic life.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Pari",
+        "Nadia",
+        "Arshad"
+      ],
+      "threads": [
+        "Migration",
+        "belonging",
+        "motherhood"
+      ]
+    },
+    {
+      "id": "p4-22",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "MARCH–NOVEMBER 1947",
+      "location": "DACCA",
+      "title": "Deepa discovers her singing abilities",
+      "summary": "Away from the restrictions she experienced while living with Jamini, Deepa begins singing regularly and develops an appreciation for the compositions of Kazi Nazrul Islam. Raza is impressed by her voice and suggests that she consider performing on the radio. Although Deepa initially dismisses the idea because of her pregnancy, his encouragement increases her confidence.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Jamini",
+        "Kazi Nazrul Islam"
+      ],
+      "threads": [
+        "Creative ambition",
+        "independence"
+      ]
+    },
+    {
+      "id": "p4-23",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "EAST BENGAL",
+      "title": "Raza assumes governmental responsibilities",
+      "summary": "Raza becomes involved with the East Bengal Legislative Assembly and receives a senior position in the Health Ministry under Chief Minister Khwaja Nazimuddin. His responsibilities include inspecting hospitals and enforcing healthcare regulations. Sharif becomes his assistant, accompanying him on official journeys. Deepa grows concerned that Raza's opposition to corruption may create political enemies.",
+      "spoiler": false,
+      "characters": [
+        "Raza",
+        "Sharif",
+        "Deepa",
+        "Khwaja Nazimuddin"
+      ],
+      "threads": [
+        "Medicine",
+        "governance",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "p4-24",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Mamoon's growing political influence",
+      "summary": "Mamoon rises through the military ranks and becomes a captain, gaining recognition for suppressing unrest and providing security for the chief minister. Sharif informs Deepa that Raza has publicly questioned parts of Mamoon's report to the Legislative Assembly. Deepa worries about the consequences of their disagreement, particularly given her existing distrust of Mamoon.",
+      "spoiler": false,
+      "characters": [
+        "Mamoon",
+        "Raza",
+        "Sharif",
+        "Deepa"
+      ],
+      "threads": [
+        "Political rivalry",
+        "corruption"
+      ]
+    },
+    {
+      "id": "p4-25",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "OUTSIDE DACCA",
+      "title": "Deepa contributes to Raza's vaccination campaign",
+      "summary": "During a riverside picnic, Raza discusses the difficulties of persuading poorer communities to seek vaccination against diseases such as cholera and typhoid. Deepa suggests taking healthcare campaigns directly to workplaces, markets, mosques and impoverished neighbourhoods. She also proposes accompanying him to speak with women who might otherwise be reluctant to seek medical assistance. Raza eventually agrees to let her participate locally.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Arshad"
+      ],
+      "threads": [
+        "Public health",
+        "social responsibility"
+      ]
+    },
+    {
+      "id": "p4-26",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Deepa performs for Mujibur Rahman",
+      "summary": "Raza invites the young student leader Mujibur Rahman to an official dinner, admiring his commitment to improving the lives of poorer citizens. At Mujib's request, Deepa performs Tagore's Amar Sonar Bangla from behind a curtain. Her participation brings her musical abilities into contact with Raza's political and professional circle.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Mujibur Rahman",
+        "Mamoon",
+        "Rabindranath Tagore"
+      ],
+      "threads": [
+        "Music",
+        "cultural identity",
+        "politics"
+      ]
+    },
+    {
+      "id": "p4-27",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "KORAIL BASTI, DACCA",
+      "title": "Deepa participates in community healthcare",
+      "summary": "Accompanied by Pari, Deepa visits an impoverished neighbourhood to encourage women to have themselves and their children vaccinated. Her pregnancy helps establish a connection with the women, who discuss their own experiences and concerns. Deepa attempts to overcome their reluctance by explaining the importance of preventive healthcare.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Pari",
+        "Pari's aunt",
+        "Raza",
+        "Sharif"
+      ],
+      "threads": [
+        "Medicine",
+        "poverty",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "p4-28",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "KORAIL BASTI, DACCA",
+      "title": "The vaccination campaign succeeds",
+      "summary": "Pari and her aunt volunteer to receive vaccinations, encouraging other residents to participate. The campaign attracts enough people to exhaust its medical supplies. Deepa promises to return but subsequently experiences pregnancy-related pain and is placed on strict bed rest. Raza continues the campaign without her.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Pari",
+        "Pari's aunt",
+        "Sharif"
+      ],
+      "threads": [
+        "Public health",
+        "care",
+        "motherhood"
+      ]
+    },
+    {
+      "id": "p4-29",
+      "chapter": 20,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "The birth of Sameera",
+      "summary": "Deepa gives birth to a daughter four weeks prematurely. Although born early, the baby is healthy. Deepa and Raza name her Sameera, having deliberately considered names shared by Hindu and Muslim communities. Pari, Nadia and other members of the household enthusiastically participate in caring for her.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Sameera",
+        "Pari",
+        "Nadia",
+        "Arshad"
+      ],
+      "threads": [
+        "Motherhood",
+        "religious identity",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p4-30",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya experiences independence from abroad",
+      "summary": "As India becomes independent, Priya reflects on her own pursuit of independence. Her medical education offers opportunities unavailable to her in Ranipur, but her emotional attachment to India and Amit continues to influence her life in America.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Nationalism",
+        "migration",
+        "independence"
+      ]
+    },
+    {
+      "id": "p4-31",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya grows closer to Arthur Manchester",
+      "summary": "Dr. Manchester invites Priya to dinner at a local restaurant run by Charley, whose daughter's life he previously saved. During their conversation, he asks Priya to call him Arthur and shares how his own father inspired his medical career. Priya speaks about her family, her ambitions and the circumstances of Nabakumar's death. Arthur's sympathetic response allows her to express her grief.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Charley",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Intimacy",
+        "grief",
+        "medicine"
+      ]
+    },
+    {
+      "id": "p4-32",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya learns of the attack on her family",
+      "summary": "Returning from dinner with Arthur, Priya discovers a packet of letters from India. Somnath informs her that communal violence has devastated Ranipur, leaving Jamini and Bina injured and their home destroyed. He reassures her that Amit rescued them and that they are now living at the Chowdhury mansion. Newspaper reports reveal the wider violence accompanying India's independence.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Jamini",
+        "Bina",
+        "Amit"
+      ],
+      "threads": [
+        "Communal violence",
+        "trauma",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p4-33",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya and Arthur develop a romantic relationship",
+      "summary": "After learning about the violence in Ranipur, Priya struggles to concentrate on her studies. Arthur persuades her to postpone returning to India and provides emotional support. Priya begins spending evenings studying at his home, where his housekeeper, Mrs. Thackeray, is also present. Their relationship becomes romantic when they exchange a kiss.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Mrs. Thackeray"
+      ],
+      "threads": [
+        "Intimacy",
+        "education",
+        "care"
+      ]
+    },
+    {
+      "id": "p4-34",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "PHILADELPHIA",
+      "title": "Priya learns of Jamini's impending marriage",
+      "summary": "Further correspondence reveals that Jamini is to marry Amit. Priya is deeply distressed by the news and begins reconsidering her decision to remain in America. Although she has developed feelings for Arthur, she recognises that she remains in love with Amit and wants to understand why he has agreed to marry her sister.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Amit",
+        "Somnath",
+        "Arthur Manchester"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "marriage"
+      ]
+    },
+    {
+      "id": "p4-35",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "PHILADELPHIA",
+      "title": "Arthur secures emergency leave for Priya",
+      "summary": "Priya visits Arthur and explains her need to return to India. Although he attempts to dissuade her, he ultimately advocates on her behalf before the medical college's faculty committee. The committee grants her six weeks of leave, including four weeks for travel, but warns that she will lose her place if she fails to return for the semester-end examinations.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "faculty committee"
+      ],
+      "threads": [
+        "Education",
+        "family obligations"
+      ]
+    },
+    {
+      "id": "p4-36",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "AUGUST–NOVEMBER 1947",
+      "location": "PHILADELPHIA AND NEW YORK",
+      "title": "Priya leaves America despite Arthur's affection",
+      "summary": "Priya arranges passage to India and leaves most of her belongings at Arthur's house. At the railway station, Arthur promises to wait for her. In New York, Marianne strongly criticises Priya's decision to jeopardise her education and leave behind a man who loves and supports her. Priya nevertheless continues her journey.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Arthur Manchester",
+        "Marianne"
+      ],
+      "threads": [
+        "Migration",
+        "intimacy",
+        "education"
+      ]
+    },
+    {
+      "id": "p4-37",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "1947",
+      "location": "CALCUTTA",
+      "title": "Returning to an independent India",
+      "summary": "Munshiji meets Priya at the Calcutta docks. Despite her personal distress, Priya takes pride in seeing Indians occupying positions of authority previously held under colonial rule. Munshiji provides her with information about return voyages to America. Priya also telephones Abdullah, who tells her that he has received no recent correspondence from Deepa or Raza.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Munshiji",
+        "Abdullah",
+        "Deepa",
+        "Raza"
+      ],
+      "threads": [
+        "Nationalism",
+        "migration",
+        "kinship"
+      ]
+    },
+    {
+      "id": "p4-38",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "DURGA PUJA SEASON, 1947",
+      "location": "RANIPUR",
+      "title": "Priya confronts the destruction of her childhood home",
+      "summary": "Returning to Ranipur, Priya sees the burned remains of the Ganguly home. At the Chowdhury mansion, she finds Somnath physically diminished and Bina still suffering from the attack. Amit is occupied with rebuilding damaged homes and managing the family's struggling businesses. Manorama welcomes Priya affectionately but with apprehension about the consequences of her return.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Bina",
+        "Amit",
+        "Manorama",
+        "Jamini"
+      ],
+      "threads": [
+        "Displacement",
+        "livelihood",
+        "trauma"
+      ]
+    },
+    {
+      "id": "p4-39",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "DURGA PUJA SEASON, 1947",
+      "location": "RANIPUR",
+      "title": "Bina explains why Amit agreed to marry Jamini",
+      "summary": "Bina reveals that she asked Amit to marry Jamini because she believed the assault had destroyed Jamini's marriage prospects. Amit had repeatedly offered to provide for both women, but Bina refused to remain dependent on the Chowdhurys' charity. She made his marriage to Jamini a condition of accepting his assistance. After several days of silence, Amit agreed.",
+      "spoiler": true,
+      "characters": [
+        "Bina",
+        "Amit",
+        "Jamini",
+        "Priya"
+      ],
+      "threads": [
+        "Marriage",
+        "social stigma",
+        "obligation"
+      ]
+    },
+    {
+      "id": "p4-40",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "DURGA PUJA SEASON, 1947",
+      "location": "SARASI RIVER, RANIPUR",
+      "title": "Priya and Amit acknowledge their enduring love",
+      "summary": "Priya encounters Amit beside the Sarasi. He expresses regret for refusing to answer her letters and reveals that he recovered the engagement ring he had previously thrown away. Amit declares his willingness to accompany Priya to America and proposes finding another husband for Jamini. Their reunion is interrupted when Jamini arrives to summon them to dinner.",
+      "spoiler": true,
+      "characters": [
+        "Priya",
+        "Amit",
+        "Jamini",
+        "Rabindranath Tagore"
+      ],
+      "threads": [
+        "Romantic rivalry",
+        "reconciliation"
+      ]
+    },
+    {
+      "id": "p4-41",
+      "chapter": 21,
+      "perspective": "Priya",
+      "period": "DURGA PUJA SEASON, 1947",
+      "location": "RANIPUR",
+      "title": "Jamini confronts Priya about Amit",
+      "summary": "Later that evening, Jamini visits Priya's room and questions why she returned from America. She explains that she had abandoned her hopes of finding love before Amit agreed to marry her. Fearing that Priya's return will destroy her relationship with him, Jamini expresses her distress directly. Priya is left contemplating the consequences of her return for her sister.",
+      "spoiler": true,
+      "characters": [
+        "Jamini",
+        "Priya",
+        "Amit"
+      ],
+      "threads": [
+        "Sisterhood",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p4-42",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Raza opposes the imposition of Urdu",
+      "summary": "Raza tells Deepa about growing disagreements within the Muslim League, including opposition to Jinnah's plans to make Urdu the official language of East Bengal. Raza considers Bengali fundamental to the region's identity and reveals that he intends to support Mujibur Rahman if the League divides. Deepa fears that his political commitments will endanger their family's security.",
+      "spoiler": false,
+      "characters": [
+        "Raza",
+        "Deepa",
+        "Mujibur Rahman",
+        "Jinnah"
+      ],
+      "threads": [
+        "Language",
+        "nationalism",
+        "political conflict"
+      ]
+    },
+    {
+      "id": "p4-43",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA RADIO",
+      "title": "Deepa begins a career as a radio singer",
+      "summary": "Dacca Radio invites Deepa to perform songs by Kazi Nazrul Islam. Encouraged by Raza and accompanied by Pari, she begins broadcasting once a week. Raza arranges further musical instruction for her, allowing her to expand her repertoire to include folk songs and ghazals. Her popularity grows, and the station increases the frequency of her performances.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Pari",
+        "music teacher",
+        "Kazi Nazrul Islam"
+      ],
+      "threads": [
+        "Creative ambition",
+        "cultural identity"
+      ]
+    },
+    {
+      "id": "p4-44",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Deepa performs before a live audience",
+      "summary": "Members of the Muslim League invite Deepa to perform at a celebration honouring Suhrawardy. She initially resists because his name recalls the Calcutta riots and Nabakumar's death. Raza persuades her to accept, explaining that refusal could have political consequences for him. Despite her apprehension, Deepa discovers that she enjoys performing before an appreciative audience.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Suhrawardy",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Music",
+        "politics",
+        "grief"
+      ]
+    },
+    {
+      "id": "p4-45",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA AND CHITTAGONG",
+      "title": "Raza leaves on a medical inspection tour",
+      "summary": "Reports of a possible cholera outbreak require Raza to travel to Chittagong. Deepa worries about the dangers associated with his work. He reassures her and promises to request an assignment involving less travel after his return. Meanwhile, Deepa continues her radio performances and cares for Sameera, who has developed a persistent cough.",
+      "spoiler": true,
+      "characters": [
+        "Raza",
+        "Deepa",
+        "Sharif",
+        "Sameera",
+        "Nadia"
+      ],
+      "threads": [
+        "Medicine",
+        "public service",
+        "family"
+      ]
+    },
+    {
+      "id": "p4-46",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "The death of Raza",
+      "summary": "Sharif returns unexpectedly from the inspection tour with an injured arm and brings news that Raza has been killed in an ambush. The initial account attributes the attack to Hindu rebels. Devastated, Deepa refuses to accept Raza's death. Pari and Nadia attempt to comfort and restrain her, while a doctor administers a sedative.",
+      "spoiler": true,
+      "characters": [
+        "Raza",
+        "Deepa",
+        "Sharif",
+        "Pari",
+        "Nadia",
+        "Sameera"
+      ],
+      "threads": [
+        "Political violence",
+        "grief"
+      ]
+    },
+    {
+      "id": "p4-47",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Deepa is excluded from Raza's funeral",
+      "summary": "Religious officials arrive to prepare Raza's body for burial. They refuse Deepa additional time with him and prohibit her from accompanying the funeral procession. Her attempts to resist their decision are unsuccessful. She is subsequently excluded from the official memorial service, where Suhrawardy delivers a eulogy and Mujib mourns Raza's death.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Sharif",
+        "Pari",
+        "Nadia",
+        "Mujibur Rahman",
+        "Suhrawardy"
+      ],
+      "threads": [
+        "Mourning",
+        "gender",
+        "religious conventions"
+      ]
+    },
+    {
+      "id": "p4-48",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Mamoon intervenes in Deepa's financial difficulties",
+      "summary": "Following Raza's death, Muslim League officials inform Deepa that her official car and telephone connection will be withdrawn and that she should seek alternative accommodation. Mamoon intervenes, reprimands the officials and promises to protect her housing arrangements. Over subsequent visits, he helps secure her pension, provides food and transport, and arranges security for her household. Deepa gradually begins to reconsider her earlier distrust of him.",
+      "spoiler": true,
+      "characters": [
+        "Mamoon",
+        "Deepa",
+        "Sameera",
+        "Pari",
+        "Nadia"
+      ],
+      "threads": [
+        "Dependency",
+        "political power"
+      ]
+    },
+    {
+      "id": "p4-49",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Sharif questions the circumstances of Raza's death",
+      "summary": "Pari secretly admits Sharif into the house after Mamoon's gatekeeper prevents him from visiting. Sharif reveals that his independent investigation has failed to establish the existence of the Hindu insurgents initially blamed for Raza's death. Deepa suspects Mamoon's involvement. Although Sharif cannot confirm this suspicion, he warns that Mamoon may have encouraged factions opposed to Raza and is restricting access to his former associates.",
+      "spoiler": true,
+      "characters": [
+        "Sharif",
+        "Deepa",
+        "Pari",
+        "Mamoon",
+        "Raza"
+      ],
+      "threads": [
+        "Political intrigue",
+        "loyalty",
+        "secrecy"
+      ]
+    },
+    {
+      "id": "p4-50",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Mamoon pressures Deepa to marry him",
+      "summary": "Deepa asks Mamoon to help her visit relatives and Abdullah in India. Mamoon claims that the government considers her a security risk because of her potential knowledge of Raza's political activities. He subsequently suggests that marriage to a powerful man trusted by the government could enable her to travel. Deepa understands that he is proposing himself as her prospective husband. Fearing for Sameera's safety, she conceals her anger and begins planning an alternative means of escape.",
+      "spoiler": true,
+      "characters": [
+        "Mamoon",
+        "Deepa",
+        "Sameera",
+        "Pari",
+        "Abdullah",
+        "Salima"
+      ],
+      "threads": [
+        "Coercion",
+        "marriage",
+        "confinement"
+      ]
+    },
+    {
+      "id": "p4-51",
+      "chapter": 22,
+      "perspective": "Deepa",
+      "period": "1947",
+      "location": "DACCA",
+      "title": "Deepa secretly appeals to Abdullah for help",
+      "summary": "With Pari's assistance, Deepa sends a letter through a network of intermediaries to Sharif, who intends to arrange its delivery across the border. Addressed to Abdullah, the letter explains Raza's suspicious death, Deepa's confinement and the pressure she faces to marry Mamoon. She asks Abdullah to inform her family and help her and Sameera return home, requesting that any response be communicated secretly through Sharif.",
+      "spoiler": true,
+      "characters": [
+        "Deepa",
+        "Pari",
+        "Sharif",
+        "Abdullah",
+        "Sameera",
+        "Pari's aunt"
+      ],
+      "threads": [
+        "Solidarity",
+        "escape",
+        "kinship"
+      ]
+    }
+  ]
+}

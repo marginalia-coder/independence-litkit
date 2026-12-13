@@ -1,0 +1,302 @@
+{
+  "id": "part1",
+  "title": "Part One — August 1946",
+  "chapters": "1–4",
+  "locations": "Ranipur and Calcutta, Bengal",
+  "description": "Part One establishes the Ganguly and Chowdhury families, their relationships, economic circumstances, personal ambitions and political differences before communal violence irrevocably changes their lives.",
+  "events": [
+    {
+      "id": "p1-01",
+      "chapter": 1,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "The Gangulys and the Chowdhurys",
+      "summary": "Priya plays chess with Somnath Chowdhury, a wealthy zamindar and close friend of her father, Nabakumar Ganguly. The contrast between the affluent Chowdhury household and the financially struggling Ganguly family becomes apparent. Jamini arrives to summon Priya home following their father's unexpected return from Calcutta. Amit, Priya's childhood friend, returns from horse riding, and his interaction with the sisters reveals existing tensions between them.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Somnath",
+        "Manorama",
+        "Jamini",
+        "Amit",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Class",
+        "friendship",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p1-02",
+      "chapter": 1,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "Tensions within the Ganguly household",
+      "summary": "On their way home, Jamini stops to pray at the shrine of Pir Moyinuddin and criticises Priya's familiarity with Amit. Priya rejects her sister's attempts to regulate her behaviour. At home, the family's financial difficulties, Bina's concerns about her daughters' marriages and dowries, and Priya's resistance to conventional expectations establish conflicting priorities within the household.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Jamini",
+        "Bina",
+        "Nabakumar",
+        "Deepa",
+        "Amit"
+      ],
+      "threads": [
+        "Marriage",
+        "kinship",
+        "religious coexistence"
+      ]
+    },
+    {
+      "id": "p1-03",
+      "chapter": 1,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "An emergency in the fishermen's neighbourhood",
+      "summary": "Hamid, a fisherman, seeks Nabakumar's assistance when his wife, Fatima, experiences complications during childbirth. Despite Bina's objections to an unmarried girl attending a birth, Priya accompanies her father and assists him in an emergency caesarean delivery. Nabakumar saves both mother and child and refuses monetary payment. The experience strengthens Priya's determination to become a doctor, although her father initially avoids committing to her medical education.",
+      "spoiler": false,
+      "characters": [
+        "Hamid",
+        "Fatima",
+        "Nabakumar",
+        "Priya",
+        "Bina"
+      ],
+      "threads": [
+        "Medicine",
+        "care",
+        "religious coexistence"
+      ]
+    },
+    {
+      "id": "p1-04",
+      "chapter": 1,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "RANIPUR",
+      "title": "Somnath's patronage and Priya's ambition",
+      "summary": "Nabakumar approaches Somnath for financial assistance to expand the charitable clinic he operates with Dr. Abdullah Khan in Calcutta. He explains how witnessing the suffering caused by the Bengal famine strengthened his commitment to treating the urban poor. Somnath agrees to provide financial assistance and encourages Nabakumar to support Priya's ambition to pursue medical education.",
+      "spoiler": false,
+      "characters": [
+        "Somnath",
+        "Nabakumar",
+        "Priya",
+        "Abdullah"
+      ],
+      "threads": [
+        "Education",
+        "patronage",
+        "nationalism"
+      ]
+    },
+    {
+      "id": "p1-05",
+      "chapter": 2,
+      "perspective": "Deepa",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "The encounter with Raza",
+      "summary": "During the family's stay in Calcutta, Deepa encounters Dr. Abdullah Khan and his nephew, Raza. She is immediately attracted to Raza, a young doctor who is also actively involved in the Muslim League. His political commitments introduce differences between his vision of India's future and the ideals shared by his uncle and Nabakumar.",
+      "spoiler": false,
+      "characters": [
+        "Deepa",
+        "Raza",
+        "Abdullah",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Intimacy",
+        "politics"
+      ]
+    },
+    {
+      "id": "p1-06",
+      "chapter": 2,
+      "perspective": "Deepa",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "Remembering the struggle for independence",
+      "summary": "Nabakumar and Abdullah recount their participation in the civil disobedience movement of 1930, their admiration for women freedom fighters and their imprisonment by the British. Their inability to secure hospital employment following their release led them to establish their own clinic. Abdullah expresses dismay at the growing movement to divide the country, contrasting with Raza's involvement in the Muslim League.",
+      "spoiler": false,
+      "characters": [
+        "Nabakumar",
+        "Abdullah",
+        "Raza",
+        "Priya"
+      ],
+      "threads": [
+        "Nationalism",
+        "political commitment"
+      ]
+    },
+    {
+      "id": "p1-07",
+      "chapter": 2,
+      "perspective": "Deepa",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "The personal cost of political commitment",
+      "summary": "Bina interrupts the men's recollections, revealing the fear and hardship she experienced when Nabakumar abandoned his employment to participate in the independence movement, leaving her with three young daughters. Nabakumar acknowledges her suffering but maintains that his political commitments were necessary. Deepa begins to recognise previously concealed tensions within her parents' marriage.",
+      "spoiler": false,
+      "characters": [
+        "Bina",
+        "Nabakumar",
+        "Abdullah",
+        "Deepa",
+        "Priya",
+        "Jamini"
+      ],
+      "threads": [
+        "Marriage",
+        "nationalism",
+        "family"
+      ]
+    },
+    {
+      "id": "p1-08",
+      "chapter": 3,
+      "perspective": "Jamini",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "A visit to the charitable clinic",
+      "summary": "The family visits the clinic run by Nabakumar and Abdullah. Priya is permitted to examine patients and successfully identifies their medical conditions. Abdullah and Raza recognise her abilities and encourage her medical aspirations. Meanwhile, Jamini attempts to strengthen her relationship with Amit, while Deepa's attraction to Raza becomes increasingly apparent.",
+      "spoiler": false,
+      "characters": [
+        "Priya",
+        "Abdullah",
+        "Raza",
+        "Nabakumar",
+        "Jamini",
+        "Amit",
+        "Deepa",
+        "Bina"
+      ],
+      "threads": [
+        "Medicine",
+        "education",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p1-09",
+      "chapter": 3,
+      "perspective": "Jamini",
+      "period": "AUGUST 1946",
+      "location": "NEW MARKET, CALCUTTA",
+      "title": "Bina's kanthas and competing desires",
+      "summary": "The family visits New Market, where Bina purchases embroidery materials and seeks a commercial outlet for her handcrafted kanthas. Jamini attempts to gain Amit's attention during the outing, while his affection for Priya continues to complicate her hopes. The excursion brings together Bina's economic enterprise and the sisters' increasingly conflicting personal desires.",
+      "spoiler": false,
+      "characters": [
+        "Bina",
+        "Jamini",
+        "Amit",
+        "Priya",
+        "Deepa",
+        "Nabakumar"
+      ],
+      "threads": [
+        "Livelihood",
+        "romantic rivalry"
+      ]
+    },
+    {
+      "id": "p1-10",
+      "chapter": 4,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "Direct Action Day",
+      "summary": "Communal violence erupts in Calcutta during Direct Action Day. The family's plans are disrupted as the city becomes increasingly dangerous. Nabakumar leaves to attend to patients at his clinic, while Bina, her daughters and Amit anxiously await news of his safety. He eventually telephones to reassure them that he has reached the clinic and is treating the injured.",
+      "spoiler": false,
+      "characters": [
+        "Nabakumar",
+        "Bina",
+        "Priya",
+        "Deepa",
+        "Jamini",
+        "Amit"
+      ],
+      "threads": [
+        "Communal violence"
+      ]
+    },
+    {
+      "id": "p1-11",
+      "chapter": 4,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "Nabakumar is critically wounded",
+      "summary": "Dr. Abdullah telephones the household with devastating news. Nabakumar has been shot while attempting to help an injured man outside the clinic. Despite Abdullah and Raza's medical intervention, his condition remains critical. Bina insists on reaching her husband, refusing to allow the dangers outside to prevent her from being with him. Her daughters and Amit accompany her.",
+      "spoiler": true,
+      "characters": [
+        "Nabakumar",
+        "Abdullah",
+        "Raza",
+        "Bina",
+        "Amit",
+        "Priya",
+        "Deepa",
+        "Jamini"
+      ],
+      "threads": [
+        "Violence",
+        "family",
+        "care"
+      ]
+    },
+    {
+      "id": "p1-12",
+      "chapter": 4,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "Bina and Raza lead the family to the clinic",
+      "summary": "Raza helps the family reach the clinic amid communal violence, using clothing supplied by Nurse Salima to protect them. When they encounter a Hindu mob, Bina takes control of the situation, establishes the family's Hindu identity and protects Raza from discovery. Her intervention enables the group to reach Nabakumar.",
+      "spoiler": true,
+      "characters": [
+        "Bina",
+        "Raza",
+        "Amit",
+        "Priya",
+        "Deepa",
+        "Jamini",
+        "Salima"
+      ],
+      "threads": [
+        "Religious identity",
+        "survival"
+      ]
+    },
+    {
+      "id": "p1-13",
+      "chapter": 4,
+      "perspective": "Priya",
+      "period": "AUGUST 1946",
+      "location": "CALCUTTA",
+      "title": "The death of Nabakumar",
+      "summary": "The family gathers around the critically injured Nabakumar. Both Priya and Amit promise to take responsibility for the family's welfare. As Nabakumar struggles to speak, Jamini understands his final request and sings a patriotic Tagore song celebrating Bengal as mother. Nabakumar dies surrounded by his family, bringing Part One to its conclusion.",
+      "spoiler": true,
+      "characters": [
+        "Nabakumar",
+        "Bina",
+        "Priya",
+        "Deepa",
+        "Jamini",
+        "Amit",
+        "Abdullah",
+        "Rabindranath Tagore"
+      ],
+      "threads": [
+        "Grief",
+        "responsibility",
+        "nationalism"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "id": "sarojini-naidu",
+    "name": "Sarojini Naidu",
+    "displayName": "Sarojini Naidu",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": "1879–1949",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Sarojini Naidu was an Indian poet, nationalist, political leader and advocate of women's rights. Known as the Nightingale of India, she participated in the civil disobedience movement, became the first Indian woman to preside over the Indian National Congress in 1925 and became independent India's first woman governor in 1947, serving in the United Provinces."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": false,
+        "paragraphs": [
+          "Naidu occupies a particularly important position in Priya's intellectual and emotional world. Admired by Nabakumar, she represents a model of female achievement that extends beyond conventional domestic expectations. Her radio broadcasts connect Priya's personal aspirations with the responsibilities of citizenship and national independence."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya eventually meets Naidu at Hyderi Manzil in Calcutta. After hearing about Priya's interrupted medical education, Naidu writes a recommendation to Bidhan Chandra Roy requesting that Priya receive a fair opportunity to pursue her studies."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Naidu bridges the novel's two principal understandings of independence: national liberation and women's self-determination. Her intervention also demonstrates the importance of solidarity between women across generations."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-27",
+      "p5-56",
+      "p5-57",
+      "p5-58",
+      "p5-59",
+      "p5-60"
+    ],
+    "keyChapters": "16 and 28",
+    "themes": [
+      "Women's independence",
+      "education",
+      "nationalism",
+      "mentorship",
+      "public service",
+      "solidarity"
+    ],
+    "representationMode": "Direct fictionalised appearance and public broadcasts"
+  },
+  {
+    "id": "anandibai-joshee",
+    "name": "Anandibai Joshee",
+    "displayName": "Anandibai Joshee",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": "1865–1887",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Anandibai Joshee was a pioneer of women's medical education in India and the first Indian woman to earn a medical degree in the United States. She graduated from the Woman's Medical College of Pennsylvania in 1886. Her death from tuberculosis in 1887 prevented her from establishing the medical career she had envisioned."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": false,
+        "paragraphs": [
+          "Mrs. Avery introduces Priya to Joshee's achievements during her visit to the American Library in Calcutta. Discovering that an Indian woman had already completed medical training in America more than half a century earlier encourages Priya to consider a similar educational journey."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": false,
+        "paragraphs": [
+          "Joshee provides a historical precedent for Priya's aspirations. Her inclusion situates Priya within a longer history of Indian women challenging gendered restrictions on professional education.",
+          "Unlike Naidu, Joshee influences Priya through historical memory rather than personal interaction."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-11"
+    ],
+    "keyChapters": "12",
+    "themes": [
+      "Women's education",
+      "medicine",
+      "migration",
+      "professional independence",
+      "historical memory"
+    ],
+    "representationMode": "Historical reference and inspirational predecessor"
+  },
+  {
+    "id": "bidhan-chandra-roy",
+    "name": "Bidhan Chandra Roy",
+    "displayName": "Bidhan Chandra Roy",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": "1882–1962",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Bidhan Chandra Roy was an Indian physician, educationist and political leader. He served as Vice-Chancellor of the University of Calcutta before assuming leadership of West Bengal's government in January 1948. His political career included significant contributions to healthcare, education and the development of post-Partition West Bengal."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Roy is the intended recipient of Sarojini Naidu's letter recommending that Priya receive a fair opportunity to enter Calcutta Medical College. His position connects Priya's professional aspirations with the institutions of newly independent India."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Roy's inclusion brings medicine, political authority and institutional reform into the same narrative framework. His significance lies in the possibility of educational opportunity rather than a developed personal relationship with Priya."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-59"
+    ],
+    "keyChapters": "28",
+    "themes": [
+      "Medicine",
+      "education",
+      "governance",
+      "institutional access",
+      "women's independence"
+    ],
+    "representationMode": "Indirect reference"
+  },
+  {
+    "id": "mahatma-gandhi",
+    "name": "Mahatma Gandhi",
+    "displayName": "Mahatma Gandhi",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Gandhi"
+    ],
+    "lifespan": "1869–1948",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Mahatma Gandhi, born Mohandas Karamchand Gandhi, was a central leader of the Indian independence movement. His political philosophy emphasised nonviolent resistance (satyagraha), civil disobedience and religious coexistence. He opposed the division of India and was assassinated on 30 January 1948."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Gandhi functions as an important moral and political influence, particularly for Nabakumar and Priya. Priya's commitment to his vision of a united India contrasts with Somnath's more pragmatic political sympathies.",
+          "His assassination produces a moment of collective mourning in which Priya, Shefali and Banno share their grief despite their different personal circumstances."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Gandhi's ideals provide an ethical counterpoint to the communal violence surrounding independence. The novel explores the distance between his vision of religious coexistence and the realities experienced by ordinary people."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-07",
+      "p5-55",
+      "p5-56"
+    ],
+    "keyChapters": "12 and 28",
+    "themes": [
+      "Nonviolence",
+      "nationalism",
+      "religious coexistence",
+      "political violence",
+      "collective grief",
+      "moral responsibility"
+    ],
+    "representationMode": "Ideological influence, political discussion and historical"
+  },
+  {
+    "id": "jawaharlal-nehru",
+    "name": "Jawaharlal Nehru",
+    "displayName": "Jawaharlal Nehru",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Nehru"
+    ],
+    "lifespan": "1889–1964",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Jawaharlal Nehru was a prominent leader of the Indian National Congress and independent India's first prime minister, serving from 1947 until 1964. His political vision emphasised secular government, economic planning, industrial development and social reform."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath expresses sympathy for Nehru's pragmatic approach to India's political future. Nehru's independence address subsequently forms part of the Chowdhury household's celebrations in August 1947. His voice is heard again following Gandhi's assassination."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Nehru's presence through political discussions and radio broadcasts connects national history with domestic experience. The contrast between independence celebrations and continuing communal violence complicates the promise of national freedom."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-07",
+      "p5-55"
+    ],
+    "keyChapters": "12, 19 and 28",
+    "themes": [
+      "Nationalism",
+      "independence",
+      "political leadership",
+      "nation- building",
+      "collective memory"
+    ],
+    "representationMode": "Political discussion and public broadcasts"
+  },
+  {
+    "id": "vallabhbhai-patel",
+    "name": "Vallabhbhai Patel",
+    "displayName": "Vallabhbhai Patel",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Patel"
+    ],
+    "lifespan": "1875–1950",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Vallabhbhai Patel, popularly known as Sardar Patel, was a prominent Indian nationalist and independent India's first deputy prime minister and home minister. He played a central role in integrating the princely states into the Indian Union."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Patel is referenced during Priya and Somnath's discussions about India's political future. Somnath sympathises with the pragmatic political approaches of Patel and Nehru, whereas Priya remains committed to Gandhi's vision of national unity."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Patel's inclusion demonstrates that the independence movement contained competing political priorities rather than a single, universally accepted vision of India's future."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-07"
+    ],
+    "keyChapters": "12",
+    "themes": [
+      "Nationalism",
+      "political pragmatism",
+      "nation-building",
+      "competing visions of independence"
+    ],
+    "representationMode": "Indirect political reference"
+  },
+  {
+    "id": "muhammad-ali-jinnah",
+    "name": "Muhammad Ali Jinnah",
+    "displayName": "Muhammad Ali Jinnah",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Jinnah"
+    ],
+    "lifespan": "1876–1948",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Muhammad Ali Jinnah was a lawyer, leader of the All-India Muslim League and the principal political figure behind the creation of Pakistan. Although his earlier political career involved efforts towards Hindu–Muslim cooperation, he subsequently advocated Muslim national self-determination. He became Pakistan's first governor-general in 1947."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Jinnah appears within the broader political developments surrounding Partition and the formation of Pakistan. His position on Urdu as Pakistan's national language becomes particularly relevant to Raza's concerns about the marginalisation of Bengali linguistic and cultural identity."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Jinnah's inclusion allows the novel to explore tensions between religious nationalism and regional cultural belonging. The creation of Pakistan does not automatically resolve questions of identity, representation or political freedom for its Bengali population."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-42",
+      "p5-29"
+    ],
+    "keyChapters": "Political developments preceding Partition and Chapter 22",
+    "themes": [
+      "Muslim nationalism",
+      "Partition",
+      "linguistic identity",
+      "political authority",
+      "nation-building"
+    ],
+    "representationMode": "Historical reference and political influence"
+  },
+  {
+    "id": "sheikh-mujibur-rahman",
+    "name": "Sheikh Mujibur Rahman",
+    "displayName": "Sheikh Mujibur Rahman",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Mujibur Rahman"
+    ],
+    "lifespan": "1920–1975",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Sheikh Mujibur Rahman was a Bengali political activist who subsequently became a central leader of the movement for Bangladesh's independence. During the period depicted in the novel, he was a young political organiser associated with the Muslim League and Huseyn Shaheed Suhrawardy. His later political career centred on Bengali political representation and autonomy, culminating in Bangladesh's independence in 1971."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Mujibur Rahman appears within Deepa and Raza's political and social environment in East Bengal. Deepa performs before him, while his political presence connects Raza's concerns about Bengali identity with emerging debates about the future of Pakistan."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "His inclusion provides historical depth to the tensions developing between East and West Pakistan. Readers familiar with Bangladesh's subsequent history may recognise these tensions as precursors to a later struggle for national independence."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-26",
+      "p4-42",
+      "p4-47"
+    ],
+    "keyChapters": "20 and 22",
+    "themes": [
+      "Bengali identity",
+      "linguistic nationalism",
+      "political autonomy",
+      "music",
+      "cultural belonging"
+    ],
+    "representationMode": "Fictionalised appearance and political reference"
+  },
+  {
+    "id": "huseyn-shaheed-suhrawardy",
+    "name": "Huseyn Shaheed Suhrawardy",
+    "displayName": "Huseyn Shaheed Suhrawardy",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [
+      "Suhrawardy"
+    ],
+    "lifespan": "1892–1963",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Huseyn Shaheed Suhrawardy was a Bengali lawyer and political leader who served as the last premier of undivided Bengal between 1946 and 1947. A prominent Muslim League politician, he also supported proposals for an independent, united Bengal before Partition. He later served as prime minister of Pakistan between 1956 and 1957.",
+          "His political legacy remains contested, particularly regarding his administration during the communal violence of 1946."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Suhrawardy appears within the political circles surrounding Raza and Deepa in East Bengal. His presence at a musical performance by Deepa situates her emerging artistic career within the political and cultural environment of the newly established nation."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Suhrawardy connects the novel's fictional characters with the complex political history of Bengal. His inclusion also helps situate artistic expression within networks of political authority and public life."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-44",
+      "p4-47"
+    ],
+    "keyChapters": "22",
+    "themes": [
+      "Bengali politics",
+      "nationalism",
+      "Partition",
+      "political authority",
+      "music",
+      "cultural identity"
+    ],
+    "representationMode": "Fictionalised appearance"
+  },
+  {
+    "id": "khwaja-nazimuddin",
+    "name": "Khwaja Nazimuddin",
+    "displayName": "Khwaja Nazimuddin",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": "1894–1964",
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "Khwaja Nazimuddin was a Muslim League politician who served as premier of undivided Bengal from 1943 to 1945 and became the first chief minister of East Bengal following Partition in 1947. He subsequently served as governor-general and prime minister of Pakistan.",
+          "His later political career became closely associated with disputes concerning the status of Bengali and Urdu as national languages."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Nazimuddin is referenced in connection with Raza's governmental responsibilities in East Bengal. His position provides the historical administrative context within which Raza pursues his medical and public-health initiatives."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Nazimuddin's inclusion connects Raza's professional responsibilities with the challenges of establishing governmental institutions in a newly independent nation."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-23"
+    ],
+    "keyChapters": "20",
+    "themes": [
+      "Governance",
+      "public health",
+      "nation-building",
+      "political authority",
+      "institutional development"
+    ],
+    "representationMode": "Political and administrative reference"
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "displayName": "Rabindranath Tagore",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": null,
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "A Bengali poet and composer whose songs, as represented in the novel, circulate in domestic life and the independence movement. The novel does not provide a full biography."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar teaches his daughters Tagore songs; Deepa and Jamini learn quickly, while Priya knows the words and enjoys listening. Jamini sings along to Ekla Cholo Re on the radio. Another Tagore song moves Deepa, despite her usual preference for popular romantic music (Chapters 1–2). Jamini sings Bina’s favourite Tagore songs while caring for her (Chapter 9).",
+          "At independence, the radio recalls Tagore’s performance of Bande Mataram and plays Ekla Cholo Re (Chapter 19). In Dacca, Mujibur Rahman requests Tagore songs; Deepa performs Amar Sonar Bangla, a favourite of her father (Chapter 20). Priya recalls a Tagore song associated with her father and Jamini (Chapter 21). Deepa later includes Rabindra Sangeet in her military concert repertoire (Chapter 25; spoiler-sensitive context)."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": false,
+        "paragraphs": [
+          "Tagore’s music links familial memory, patriotic feeling and Bengali cultural continuity across Partition. This is an analytical reading of the cited scenes, not evidence of personal acquaintance."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-13",
+      "p3-28",
+      "p4-12",
+      "p4-26",
+      "p4-40",
+      "p5-17"
+    ],
+    "keyChapters": "1, 2, 9, 19, 20, 21, 25",
+    "themes": [
+      "Music",
+      "memory",
+      "Bengali identity",
+      "nationalism",
+      "cultural continuity"
+    ],
+    "representationMode": "Indirect cultural reference"
+  },
+  {
+    "id": "kazi-nazrul-islam",
+    "name": "Kazi Nazrul Islam",
+    "displayName": "Kazi Nazrul Islam",
+    "classification": "historical",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "lifespan": null,
+    "sections": [
+      {
+        "id": "background",
+        "title": "Historical background",
+        "spoiler": false,
+        "paragraphs": [
+          "The novel describes Nazrul as a prolific songwriter, poet, playwright and freedom fighter who was imprisoned in Alipore for his writings. Deepa learns of his illness and the breadth of his musical output in Chapter 22."
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Representation in the novel",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath recalls singing Durgam Giri Kantar Moru with Nabakumar during their struggle against colonial rule. Nabakumar recites its appeal to recognise people beyond Hindu and Muslim divisions (Chapter 2).",
+          "In East Bengal, Deepa develops a fondness for Nazrul’s patriotic songs, which the narrator describes as more popular there than Tagore’s. Raza asks her to sing his favourite Nazrul Geeti, Chal Chal Chal (Chapter 20).",
+          "Dacca Radio invites her to perform Nazrul Geeti, and Raza arranges instruction with a teacher specialising in this repertoire (Chapter 22). Her later military concert combines Nazrul Geeti and Rabindra Sangeet (Chapter 25; spoiler-sensitive context)."
+        ]
+      },
+      {
+        "id": "significance",
+        "title": "Narrative significance",
+        "spoiler": false,
+        "paragraphs": [
+          "Nazrul’s songs connect anti-colonial solidarity with Bengali linguistic and musical identity. Deepa’s engagement with his repertoire also contributes to her development as a performer. The novel presents both poets within a shared cultural tradition, not as personal adversaries."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-22",
+      "p4-43",
+      "p5-17"
+    ],
+    "keyChapters": "2, 20, 22, 25",
+    "themes": [
+      "Music",
+      "anti-colonialism",
+      "religious coexistence",
+      "Bengali identity",
+      "creative agency"
+    ],
+    "representationMode": "Indirect cultural reference"
+  }
+]

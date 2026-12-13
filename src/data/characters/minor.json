@@ -1,0 +1,1086 @@
+[
+  {
+    "id": "mrs-avery",
+    "name": "Mrs. Avery",
+    "displayName": "Mrs. Avery",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A librarian at the American Library on Chowringhee Road, Calcutta."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A librarian at the American Library on Chowringhee Road, Calcutta. She introduces Priya to the Woman's Medical College of Pennsylvania and the example of Anandibai Joshee. Her practical advice helps Priya prepare her application for medical education abroad."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Mrs. Avery demonstrates the importance of access to knowledge, educational guidance and female professional networks in overcoming institutional barriers."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-11",
+      "p3-12",
+      "p3-22"
+    ],
+    "keyChapters": "12",
+    "themes": []
+  },
+  {
+    "id": "mrs-kelly",
+    "name": "Mrs. Kelly",
+    "displayName": "Mrs. Kelly",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A boardinghouse proprietor."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The proprietor of Priya's American boardinghouse. Her strict regulations and concern for the establishment's reputation shape Priya's everyday experiences outside medical college."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Her character illustrates how migration and educational independence do not necessarily free women from social surveillance and expectations of respectability."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-06"
+    ],
+    "keyChapters": "18 and 21",
+    "themes": []
+  },
+  {
+    "id": "charley",
+    "name": "Charley",
+    "displayName": "Charley",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A diner proprietor."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A diner proprietor in America who knows Arthur Manchester through his medical work. His gratitude towards Arthur for saving his newborn daughter provides Priya with insight into Arthur's professional reputation and commitment to patients."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur Manchester, Priya."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Charley reinforces the novel's representation of medicine as a profession capable of creating enduring relationships of gratitude and trust."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-31"
+    ],
+    "keyChapters": "21",
+    "themes": []
+  },
+  {
+    "id": "mrs-thackeray",
+    "name": "Mrs. Thackeray",
+    "displayName": "Mrs. Thackeray",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "Arthur Manchester’s longstanding housekeeper."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur Manchester's longstanding housekeeper, who has worked for his family since his birth. She provides meals and acts as a chaperone during Priya's visits to Arthur's home. Her growing affection for Priya is expressed through small gestures of hospitality."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur Manchester, Priya."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Domestic care, hospitality and the social conventions governing romantic relationships."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-33"
+    ],
+    "keyChapters": "21",
+    "themes": []
+  },
+  {
+    "id": "marianne",
+    "name": "Marianne",
+    "displayName": "Marianne",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A friend of Priya."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya's friend in America. She provides companionship during Priya's experiences abroad and openly questions her decision to return to India when doing so threatens her medical education and relationship with Arthur."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Marianne provides an alternative perspective on Priya's conflict between professional ambition, personal relationships and familial responsibility."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-01",
+      "p4-06",
+      "p4-36"
+    ],
+    "keyChapters": "18 and 21",
+    "themes": []
+  },
+  {
+    "id": "munshiji",
+    "name": "Munshiji",
+    "displayName": "Munshiji",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A trusted employee of the Chowdhury family who assists with business and practical affairs."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A trusted employee of the Chowdhury family who assists with business affairs, travel arrangements and practical responsibilities. He facilitates Priya's educational journey and helps coordinate the family's commercial activities."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath, Priya, Jamini, Deepa."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Munshiji illustrates the administrative and logistical labour underlying economic privilege, mobility and educational opportunity."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-04",
+      "p3-11",
+      "p3-24",
+      "p3-29",
+      "p4-09",
+      "p4-37",
+      "p5-46",
+      "ep-03"
+    ],
+    "keyChapters": "Chapters 12, 16, 18, 21, 28 and Epilogue",
+    "themes": []
+  },
+  {
+    "id": "shefali",
+    "name": "Shefali",
+    "displayName": "Shefali",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The housekeeper at the Chowdhurys’ Calcutta residence."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The housekeeper at the Chowdhurys' Calcutta residence. She oversees domestic arrangements and provides assistance to members of the Ganguly family during their visits."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "Her account of her nephew's injuries during communal violence helps Priya understand her hostility towards Raza. She also provides shelter and emotional support to Banno, a young survivor of Partition violence."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath, Priya, Deepa, Banno, Raza."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Shefali complicates the distinction between communal prejudice and personal compassion. Her character foregrounds the experiences and emotional lives of domestic workers."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-13",
+      "p2-16",
+      "p2-22",
+      "p3-04",
+      "p5-06",
+      "p5-55",
+      "p5-57"
+    ],
+    "keyChapters": "8, 24 and 28",
+    "themes": []
+  },
+  {
+    "id": "kesto",
+    "name": "Kesto",
+    "displayName": "Kesto",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The longstanding cook of the Chowdhury household."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The longstanding cook of the Chowdhury household. His culinary expertise and involvement in preparations for Priya's engagement illustrate the extensive domestic resources available to the wealthy family."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Manorama, Amit, Bina, Jamini."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Class privilege, domestic labour and the unequal distribution of household responsibilities."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-01",
+      "p3-06"
+    ],
+    "keyChapters": "11–12",
+    "themes": []
+  },
+  {
+    "id": "leela-s-ma",
+    "name": "Leela's Ma",
+    "displayName": "Leela's Ma",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A woman from Ranipur and Leela’s mother."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A woman from Ranipur identified through her relationship with her daughter, Leela. She forms part of the Ganguly family's immediate social environment."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "During the communal violence in Ranipur, she opens her door to a woman and child seeking refuge from a mob."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Leela, Jamini, Bina."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Everyday courage, maternal identity and humanitarian solidarity during communal violence."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-05",
+      "p4-15"
+    ],
+    "keyChapters": "Parts Two and Four, including Chapter 19",
+    "themes": []
+  },
+  {
+    "id": "leela",
+    "name": "Leela",
+    "displayName": "Leela",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The daughter of Leela’s Ma and a member of the Ranipur community."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The daughter of Leela's Ma and a member of the Ranipur community. She is associated with the Ganguly household's everyday circumstances during its period of financial difficulty."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Leela's Ma."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Village life and local networks of support."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-05"
+    ],
+    "keyChapters": "Part Two",
+    "themes": []
+  },
+  {
+    "id": "ganesh",
+    "name": "Ganesh",
+    "displayName": "Ganesh",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The gatekeeper of the Chowdhury mansion."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The gatekeeper of the Chowdhury mansion."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "In the epilogue, Ganesh accompanies Deepa when she personally collects overdue rents from tenants, assisting her in the management of the Chowdhury estate."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, Chowdhury household."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Estate management, class relations and the practical exercise of female economic authority."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "ep-03"
+    ],
+    "keyChapters": "Epilogue",
+    "themes": []
+  },
+  {
+    "id": "kashiram",
+    "name": "Kashiram",
+    "displayName": "Kashiram",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The village postman in Ranipur."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The village postman in Ranipur."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "He delivers the results of Priya's medical entrance examination, which reveal that her application has been unsuccessful."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya, Somnath."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Kashiram serves a narrative function through the delivery of information that precipitates a major turning point in Priya's educational journey."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-08"
+    ],
+    "keyChapters": "12",
+    "themes": []
+  },
+  {
+    "id": "shibani",
+    "name": "Shibani Talukdar",
+    "displayName": "Shibani",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A customer of Bina’s quilt-making enterprise."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A customer of Bina's quilt-making enterprise whose husband owns a prominent sari shop in Ranipur. She initially commissions an embroidered quilt for her daughter's trousseau."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "During the Ganguly family's period of bereavement and financial insecurity, she cancels her order and publicly demands the return of her advance payment."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Bina, Deepa, Jamini."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Shibani illustrates the fragility of women's economic security and the relationship between social exclusion, reputation and commercial opportunity."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-04"
+    ],
+    "keyChapters": "Part Two",
+    "themes": []
+  },
+  {
+    "id": "agarwal",
+    "name": "Agarwal",
+    "displayName": "Agarwal",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A merchant in Calcutta’s New Market."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A merchant in Calcutta's New Market who initially expresses interest in purchasing Bina's embroidered quilts.",
+          "He withdraws his offer after discovering that the sisters are accompanied by Raza, citing his family's experiences of communal violence."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, Priya, Raza, Bina."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Agarwal demonstrates how communal prejudice penetrates commercial relationships, transforming religious affiliation into a condition of economic participation."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-14"
+    ],
+    "keyChapters": "8",
+    "themes": []
+  },
+  {
+    "id": "malini",
+    "name": "Malini",
+    "displayName": "Malini",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A friend of Deepa in Ranipur."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A friend of Deepa in Ranipur who remains supportive when other members of the community distance themselves from the Ganguly family.",
+          "Despite her apprehension, she allows Deepa to receive Raza's letters secretly through her household."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, Raza."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Malini represents female friendship as an alternative network of support when familial and communal expectations restrict personal freedom."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-03"
+    ],
+    "keyChapters": "Part Two",
+    "themes": []
+  },
+  {
+    "id": "bela",
+    "name": "Bela",
+    "displayName": "Bela",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "Jamini’s friend and the daughter of Mahendra."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "Jamini's friend and the daughter of Mahendra. Her friendship with Jamini becomes strained during the Ganguly family's difficulties and resumes as their social and financial circumstances improve.",
+          "She introduces Jamini to the gathering at her father's home where survivors of the Noakhali violence recount their experiences."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Jamini, Mahendra."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Conditional friendship, social reputation and the circulation of accounts of communal violence."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-19"
+    ],
+    "keyChapters": "15",
+    "themes": []
+  },
+  {
+    "id": "zaahira",
+    "name": "Zaahira",
+    "displayName": "Zaahira",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A woman working at the Muslim League office in Calcutta."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A sympathetic female colleague of Deepa at the Muslim League office in Calcutta. She demonstrates maternal concern for Deepa's wellbeing and recognises the affection between Deepa and Raza."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Spoiler-sensitive development",
+        "spoiler": true,
+        "paragraphs": [
+          "Her interactions with Deepa occur while Deepa is concealing her Hindu identity under the name Aliya."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, Raza."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Zaahira complicates representations of communal division by demonstrating personal kindness within an environment where Deepa experiences religious alienation."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-15",
+      "p4-01"
+    ],
+    "keyChapters": "13 and 17",
+    "themes": []
+  },
+  {
+    "id": "aminul-miah",
+    "name": "Aminul Miah",
+    "displayName": "Aminul Miah",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A member of the Muslim League."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A militant member of the Muslim League for whom Deepa prepares a political speech intended for delivery at Islamia College."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, through her employment at the Muslim League office."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Aminul Miah contributes to the novel's representation of political rhetoric and religious nationalism. Deepa's involvement in preparing his speech illustrates the tension between her professional responsibilities and concealed personal identity."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-15"
+    ],
+    "keyChapters": "13",
+    "themes": []
+  },
+  {
+    "id": "mahendra",
+    "name": "Mahendra",
+    "displayName": "Mahendra",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "Bela’s father and a prominent member of the Hindu community in Ranipur."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "Bela's father and a prominent member of the Hindu community in Ranipur.",
+          "After relatives escape the violence in Noakhali, Mahendra convenes a gathering of influential Hindu households to hear their experiences and discuss a collective response. The gathering becomes an occasion for Amit to oppose communal retaliation."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Bela, Somnath, Amit, Jamini, his displaced relatives."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Local patriarchal authority, collective responses to violence and the danger of communal retaliation."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-19",
+      "p3-20"
+    ],
+    "keyChapters": "15",
+    "themes": []
+  },
+  {
+    "id": "banno",
+    "name": "Banno",
+    "displayName": "Banno",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "A young Punjabi woman."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "A young Punjabi woman employed as a maid at the Chowdhurys' Calcutta residence. She is the niece of the household's gate guard.",
+          "Having lost her family during Partition violence, Banno experiences profound psychological distress. Shefali helps arrange employment and accommodation for her with Somnath's approval and provides companionship during her recovery."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Shefali, Priya, Somnath."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Banno foregrounds the human cost of national independence, particularly displacement, traumatic bereavement and the importance of everyday caregiving."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-06",
+      "p5-55"
+    ],
+    "keyChapters": "24 and 28",
+    "themes": []
+  },
+  {
+    "id": "bashir",
+    "name": "Bashir",
+    "displayName": "Bashir",
+    "classification": "minor",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Identity",
+        "spoiler": false,
+        "paragraphs": [
+          "The young son of Hamid and Fatima."
+        ]
+      },
+      {
+        "id": "background",
+        "title": "Identity and narrative role",
+        "spoiler": true,
+        "paragraphs": [
+          "The young son of Hamid and Fatima. His survival following a difficult childbirth is attributed by Hamid to the medical assistance provided by Nabakumar and Priya.",
+          "Hamid's gratitude establishes an enduring connection between his household and the Ganguly family."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Hamid, Fatima, Priya, Nabakumar."
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Bashir represents the lasting consequences of medical care, connecting individual acts of compassion with wider networks of reciprocity and religious coexistence."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-19"
+    ],
+    "keyChapters": "Part Two",
+    "themes": []
+  }
+]

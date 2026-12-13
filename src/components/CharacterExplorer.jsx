@@ -1,183 +1,180 @@
+import FilterDropdown from './FilterDropdown'
+import { useEffect, useState } from 'react'
+import { Users, Network, BookOpen, Search, Eye, EyeOff } from 'lucide-react'
+import {
+  characterCategories,
+  getVisibleCharacters,
+  getCharacterRelationships,
+  getConnectedCharacter,
+  relationshipTypes
+} from "../data/characters/index.js";
+import './CharacterExplorer.css'
+import RelationshipNetwork from './RelationshipNetwork'
+import CharacterComparison from './CharacterComparison'
+import { getCharacterTrajectory, getInitialCharacterNavigation, rememberCharacterProfile, readShowSpoilers, writeShowSpoilers } from '../utils/plotNavigation.js'
 
-import { useState } from 'react'
-import { Users, Feather, BookOpen } from 'lucide-react'
-import characters from '../data/characters.json'
+const MODES = [
+  { id: 'profiles', label: 'Character Profiles', icon: Users },
+  { id: 'network', label: 'Relationship Network', icon: Network },
+  { id: 'comparison', label: 'Character Comparison', icon: BookOpen },
+]
+const normalise = value => String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().trim()
+const aliasName = alias => typeof alias === 'string' ? alias : alias.name
 
 export default function CharacterExplorer() {
-  const [selectedId, setSelectedId] = useState(characters[0].id)
+  const [initialNavigation] = useState(getInitialCharacterNavigation)
+  const [mode, setMode] = useState(() => {
+    if (initialNavigation.explicit) return 'profiles'
+    const savedMode = sessionStorage.getItem('litkit-character-mode')
 
-  const character = characters.find(
-    (person) => person.id === selectedId
+    return ['profiles', 'network', 'comparison'].includes(savedMode)
+      ? savedMode
+      : 'profiles'
+  })
+  useEffect(() => {
+    sessionStorage.setItem('litkit-character-mode', mode)
+  }, [mode])
+  const [showSpoilers, setShowSpoilers] = useState(readShowSpoilers)
+  const [category, setCategory] = useState('all')
+  const [query, setQuery] = useState('')
+  const [selectedId, setSelectedId] = useState(initialNavigation.id)
+  const visible = getVisibleCharacters(showSpoilers)
+  const search = normalise(query)
+  const results = visible.filter(person =>
+    (category === 'all' || person.classification === category) &&
+    normalise([person.name, person.displayName, ...(person.aliases || []).map(aliasName)].join(' ')).includes(search)
   )
+  const selected = results.find(person => person.id === selectedId) ?? results[0] ?? null
+  const connections = selected ? getCharacterRelationships(selected.id, { showSpoilers, includeHistorical: true, includeSupplementary: true, includeDerived: true }) : []
+
+  useEffect(() => {
+    if (mode === 'profiles' && selected?.id) rememberCharacterProfile(selected.id)
+  }, [mode, selected?.id])
+
+  const trajectory = selected ? getCharacterTrajectory(selected.id, showSpoilers) : null
+
+  function openProfile(id) {
+    setQuery('')
+    setCategory('all')
+    setSelectedId(id)
+    setMode('profiles')
+  }
+
+  function toggleSpoilers() {
+    if (showSpoilers) {
+      setQuery('')
+      setSelectedId(current => getVisibleCharacters(false).some(person => person.id === current) ? current : 'priya')
+    }
+    writeShowSpoilers(!showSpoilers)
+    setShowSpoilers(!showSpoilers)
+  }
 
   return (
-    <div className="space-y-8">
-
-      {/* Character selection */}
-
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        {characters.map((person) => (
-          <button
-            key={person.id}
-            type="button"
-            onClick={() => setSelectedId(person.id)}
-            aria-pressed={selectedId === person.id}
-            className={`cursor-pointer rounded-lg border p-6
-              text-center transition-all duration-200
-              ${
-                selectedId === person.id
-                  ? 'bg-[#e5d7c0] border-[#92704b]'
-                  : 'bg-[#fffaf1] border-[#dfd2bf] hover:bg-[#eee4d3]'
-              }`}
-          >
-            <div className="w-16 h-16 rounded-full bg-[#d7c8b3]
-              flex items-center justify-center mx-auto mb-4">
-              <span className="font-serif text-3xl">
-                {person.initial}
-              </span>
-            </div>
-
-            <h2 className="font-serif text-2xl">
-              {person.name}
-            </h2>
-
-            <p className="text-xs text-[#846b50] mt-2">
-              {person.subtitle}
-            </p>
+    <div className="character-explorer">
+      <nav className="ce-modes" aria-label="Character exploration modes">
+        {MODES.map(({ id, label, icon: Icon }) => (
+          <button key={id} type="button" aria-pressed={mode === id} onClick={() => setMode(id)}>
+            <Icon size={19} aria-hidden="true" /> {label}
           </button>
         ))}
+      </nav>
+      <div className="ce-toolbar">
+        <div aria-hidden="true" />
+        <button
+          type="button"
+          className={`ce-spoiler ${!showSpoilers ? 'protected' : ''}`}
+          aria-pressed={!showSpoilers}
+          onClick={toggleSpoilers}
+        >
+          {showSpoilers ? <Eye size={17} /> : <EyeOff size={17} />}
+          {showSpoilers ? 'Spoilers visible' : 'Spoilers hidden'}
+        </button>
       </div>
-
-      {/* Selected character profile */}
-
-      <article className="bg-[#fffaf1] border border-[#dfd2bf]
-        rounded-lg p-6 md:p-10">
-
-        <p className="text-xs uppercase tracking-widest
-          text-[#92704b] mb-3">
-          {character.role}
-        </p>
-
-        <h2 className="font-serif text-5xl mb-3">
-          {character.name}
-        </h2>
-
-        <p className="font-serif italic text-xl text-[#846b50]">
-          {character.subtitle}
-        </p>
-
-        <p className="leading-relaxed mt-6">
-          {character.description}
-        </p>
-
-        <div className="border-t border-[#dfd2bf] my-8" />
-
-        {/* Motivation and conflict */}
-
-        <div className="grid md:grid-cols-2 gap-6">
-          <div>
-            <h3 className="text-xs uppercase tracking-widest
-              text-[#92704b] mb-3">
-              Motivation
-            </h3>
-            <p>{character.motivation}</p>
+      {mode === 'network' ? (
+        <RelationshipNetwork
+          showSpoilers={showSpoilers}
+          onOpenProfile={openProfile}
+        />
+      ) : mode === 'comparison' ? (
+        <CharacterComparison
+          key={String(showSpoilers)}
+          showSpoilers={showSpoilers}
+          onOpenProfile={openProfile}
+        />
+      ) : mode !== 'profiles' ? (
+        <section className="ce-paper ce-empty">
+          <h2>{MODES.find(item => item.id === mode).label}</h2>
+          <p>This mode will be implemented in a later development phase.</p>
+          <button type="button" onClick={() => setMode('profiles')}>Return to Character Profiles</button>
+        </section>
+      ) : (
+        <>
+          <div className="ce-filters">
+            <label className="ce-search"><Search size={18} aria-hidden="true" /><input aria-label="Search characters by name or alias" placeholder="Search names and aliases…" value={query} onChange={event => setQuery(event.target.value)} /></label>
+            <FilterDropdown label="Category" value={category} onChange={setCategory} options={[
+              { value: 'all', label: `All categories (${visible.length})` },
+              ...characterCategories.map(item => ({ value: item.id, label: `${item.label} (${visible.filter(person => person.classification === item.id).length})` }))
+            ]} />
           </div>
-
-          <div>
-            <h3 className="text-xs uppercase tracking-widest
-              text-[#92704b] mb-3">
-              Central conflict
-            </h3>
-            <p>{character.conflict}</p>
+          <div className="ce-layout">
+            <aside className="ce-paper ce-directory" aria-label="Character directory">
+              <h2>Directory</h2>
+              <p className="ce-muted" aria-live="polite">{results.length} results</p>
+              {characterCategories.map(item => {
+                const people = results.filter(person => person.classification === item.id)
+                if (!people.length) return null
+                return <section key={item.id} className="ce-group"><h3>{item.label}</h3>{people.map(person => <button type="button" key={person.id} aria-pressed={selected?.id === person.id} onClick={() => setSelectedId(person.id)}>{person.displayName || person.name}</button>)}</section>
+              })}
+              {!results.length && <p>No matching profiles.</p>}
+            </aside>
+            {selected ? (
+              <article className="ce-paper ce-profile">
+                <header className="ce-profile-header">
+                  <p className="ce-kicker">{characterCategories.find(item => item.id === selected.classification)?.label}</p>
+                  <h2>{selected.name}</h2>
+                  {selected.lifespan && <p className="ce-muted">{selected.lifespan}</p>}
+                  {selected.narrativePerspective && <p className="ce-muted">Narrative perspective character</p>}
+                  {!!selected.aliases?.length && <p className="ce-muted">Also known as: {selected.aliases.map(aliasName).join(', ')}</p>}
+                </header>
+                {selected.sections.map(section => (
+                  <section key={section.id} className="ce-profile-section">
+                    <h3>{section.title}</h3>
+                    {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                  </section>
+                ))}
+                {!selected.sections.length && <p className="ce-notice">This profile's narrative details are hidden by the current spoiler settings.</p>}
+                {!!selected.themes?.length && <section className="ce-profile-section"><h3>Associated themes</h3><div className="ce-tags">{selected.themes.map((theme, i) => <span key={i}>{theme}</span>)}</div></section>}
+                <section className="ce-profile-section">
+                  <h3>Structured relationships</h3>
+                  {!connections.length && <p>No connections available under the current spoiler settings.</p>}
+                  {connections.map(edge => {
+                    const person = getConnectedCharacter(edge, selected.id, showSpoilers)
+                    if (!person) return null
+                    return <div className="ce-connection" key={edge.id}><button type="button" onClick={() => openProfile(person.id)}>{person.displayName || person.name}</button><div className="ce-tags">{edge.attributes.map((attribute, index) => <span key={index}>{relationshipTypes.find(type => type.id === attribute.type)?.label || attribute.type} · {attribute.label}</span>)}</div></div>
+                  })}
+                </section>
+                {showSpoilers && selected.keyChapters && <section className="ce-profile-section"><h3>Key chapters</h3><p>{selected.keyChapters}</p></section>}
+                {trajectory && (
+                  <section className="ce-profile-section">
+                    <h3>Associated Plot events</h3>
+                    <p className="ce-muted">{trajectory.count} {trajectory.count === 1 ? 'associated event' : 'associated events'}{showSpoilers ? '' : ' visible with spoiler protection'}.</p>
+                    <button
+                      type="button"
+                      className="ce-spoiler"
+                      onClick={() => {
+                        writeShowSpoilers(showSpoilers)
+                        window.location.hash = `/plot?character=${encodeURIComponent(selected.id)}`
+                      }}
+                    >
+                      <BookOpen size={18} aria-hidden="true" /> Explore character trajectory
+                    </button>
+                  </section>
+                )}
+              </article>
+            ) : <section className="ce-paper ce-empty"><h2>No matching characters</h2><p>Try a different search or category.</p><button type="button" onClick={() => { setQuery(''); setCategory('all') }}>Clear filters</button></section>}
           </div>
-        </div>
-
-        {/* Themes */}
-
-        <div className="mt-8">
-          <h3 className="text-xs uppercase tracking-widest
-            text-[#92704b] mb-4">
-            Associated themes
-          </h3>
-
-          <div className="flex flex-wrap gap-2">
-            {character.themes.map((theme) => (
-              <span
-                key={theme}
-                className="bg-[#eee4d3] rounded-full
-                  px-4 py-2 text-sm"
-              >
-                {theme}
-              </span>
-            ))}
-          </div>
-        </div>
-
-        <div className="border-t border-[#dfd2bf] my-8" />
-
-        {/* Relationships */}
-
-        <div>
-          <h3 className="flex items-center gap-2
-            font-serif text-2xl mb-5">
-            <Users size={20} />
-            Relationships
-          </h3>
-
-          <div className="space-y-3">
-            {character.relationships.map((relation) => (
-              <div
-                key={relation.character}
-                className="bg-[#f5efe3] rounded-md p-4
-                  flex flex-col sm:flex-row
-                  sm:justify-between gap-2"
-              >
-                <span className="font-medium">
-                  {relation.character}
-                </span>
-
-                <span className="text-sm text-[#846b50]">
-                  {relation.relationship}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="border-t border-[#dfd2bf] my-8" />
-
-        {/* Literary analysis */}
-
-        <div>
-          <h3 className="flex items-center gap-2
-            font-serif text-2xl mb-4">
-            <Feather size={20} />
-            Literary significance
-          </h3>
-
-          <p className="leading-relaxed">
-            {character.analysis}
-          </p>
-        </div>
-
-        {/* Critical thinking */}
-
-        <div className="mt-8 bg-[#eee4d3]
-          border-l-4 border-[#92704b] rounded-r-md p-6">
-
-          <h3 className="flex items-center gap-2
-            text-xs uppercase tracking-widest
-            text-[#92704b] mb-3">
-            <BookOpen size={16} />
-            Critical reflection
-          </h3>
-
-          <p className="font-serif italic text-xl">
-            {character.question}
-          </p>
-        </div>
-
-      </article>
+        </>
+      )}
     </div>
   )
 }
