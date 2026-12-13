@@ -30,6 +30,12 @@ const fragments = [
   },
   {
     number: '05',
+    slug: 'context',
+    title: 'Context',
+    subtitle: 'Behind the novel',
+  },
+  {
+    number: '06',
     slug: 'test-yourself',
     title: 'Test Yourself',
     subtitle: 'Reassemble the fragments',

@@ -9,6 +9,7 @@ import {
   Users,
   Landmark,
   Layers,
+  Feather,
   Brain,
 } from 'lucide-react'
 
@@ -43,6 +44,13 @@ const sections = [
   },
   {
     number: '05',
+    slug: 'context',
+    title: 'Context',
+    description: 'Explore the author, inspirations and literary world behind the novel.',
+    icon: Feather,
+  },
+  {
+    number: '06',
     slug: 'test-yourself',
     title: 'Test Yourself',
     description: 'Revisit the novel through quizzes and flashcards.',

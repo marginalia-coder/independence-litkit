@@ -1,0 +1,122 @@
+{
+  "title": "Beyond Independence",
+  "works": [
+    {
+      "id": "last-queen",
+      "title": "The Last Queen",
+      "author": "Chitra Banerjee Divakaruni",
+      "description": "A historical novel centred on Maharani Jindan Kaur and her resistance to British expansion in Punjab.",
+      "connection": "The direct creative predecessor to Independence, continuing Divakaruni’s exploration of women and colonial history.",
+      "relationshipType": "documented-influence",
+      "sourceIds": [
+        "book-last-queen",
+        "express-jan",
+        "federal"
+      ],
+      "url": "https://www.chitradivakaruni.com/the-last-queen"
+    },
+    {
+      "id": "before-goddess",
+      "title": "Before We Visit the Goddess",
+      "author": "Chitra Banerjee Divakaruni",
+      "description": "A novel following three generations of women across India and the United States.",
+      "connection": "Multiple female perspectives, family relationships and individual aspirations.",
+      "relationshipType": "thematic-comparison",
+      "sourceIds": [
+        "book-before-goddess"
+      ],
+      "url": "https://www.chitradivakaruni.com/before-we-visit-the-goddess-1"
+    },
+    {
+      "id": "sister-heart",
+      "title": "Sister of My Heart",
+      "author": "Chitra Banerjee Divakaruni",
+      "description": "The story of two cousins whose intimate bond is tested by family expectations and personal circumstances.",
+      "connection": "Sisterhood, loyalty and the tension between familial obligations and individual desires.",
+      "relationshipType": "thematic-comparison",
+      "sourceIds": [
+        "book-sister-heart"
+      ],
+      "url": "https://www.chitradivakaruni.com/sister-of-my-heart"
+    },
+    {
+      "id": "palace",
+      "title": "The Palace of Illusions",
+      "author": "Chitra Banerjee Divakaruni",
+      "description": "A reimagining of the Mahabharata through Draupadi’s perspective.",
+      "connection": "Recentres women’s experiences within an established cultural narrative.",
+      "relationshipType": "thematic-comparison",
+      "sourceIds": [
+        "book-palace"
+      ],
+      "url": "https://www.chitradivakaruni.com/books/palace-of-illusions"
+    },
+    {
+      "id": "forest",
+      "title": "The Forest of Enchantments",
+      "author": "Chitra Banerjee Divakaruni",
+      "description": "A retelling of the Ramayana from Sita’s perspective.",
+      "connection": "Women’s agency, love, sacrifice and social expectations.",
+      "relationshipType": "thematic-comparison",
+      "sourceIds": [
+        "book-forest"
+      ],
+      "url": "https://www.chitradivakaruni.com/the-forest-of-enchantments"
+    },
+    {
+      "id": "home-world",
+      "title": "The Home and the World",
+      "author": "Rabindranath Tagore",
+      "description": "A novel exploring nationalism, personal relationships and the intersections between domestic life and political change.",
+      "connection": "Divakaruni explicitly acknowledges this work as an influence during the writing of Independence.",
+      "relationshipType": "documented-influence",
+      "sourceIds": [
+        "express-jan"
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "sourceId": "scroll",
+      "description": "Migration, sisterhood, family memories and storytelling.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "express-jan",
+      "description": "Female perspectives, literary influences and the writing process.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "federal",
+      "description": "The title, historical research and the novel’s origins.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "express-feb",
+      "description": "Oral histories, Bengali folktales and narrative diversity.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "toi",
+      "description": "Character construction and the challenges of researching Bengal.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "ht",
+      "description": "Historical and personal freedom.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "jlf",
+      "description": "An author conversation centred on Independence and Partition.",
+      "mayContainSpoilers": true
+    },
+    {
+      "sourceId": "official-independence",
+      "description": "The author’s wider selection of interviews and reviews.",
+      "mayContainSpoilers": true
+    }
+  ],
+  "externalWarning": "External interviews, book descriptions and reviews may contain spoilers.",
+  "comparisonNote": "Thematic comparisons are LitKit’s interpretations, not claims of direct influence."
+}

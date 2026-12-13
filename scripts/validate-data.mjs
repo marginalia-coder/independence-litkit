@@ -191,6 +191,98 @@ function run() {
     log.log(`${label}: ${actual} (baseline ${expected})`)
     warn(actual === expected, `${label}: baseline changed`)
   }
+  // Context module: validate content, references and navigation targets.
+  const contextSourceList = array(load('context/sources.json'), 'Context sources')
+  const contextSourceIds = unique(contextSourceList.map(s => s.id), 'Context source IDs')
+  unique(contextSourceList.map(s => s.url), 'Context source URLs')
+  function contextUrl(value, label) {
+    let valid = false
+    try { valid = text(value) && ['https:', 'http:'].includes(new URL(value).protocol) } catch { /* Invalid URL */ }
+    check(valid, `${label}: invalid URL`)
+  }
+  const allowedSourceTypes = new Set(['official', 'institutional', 'interview', 'video', 'publisher', 'article'])
+  for (const s of contextSourceList) {
+    check(text(s.name), `Context source ${s.id}: missing name`)
+    check(allowedSourceTypes.has(s.type), `Context source ${s.id}: invalid type ${s.type}`)
+    contextUrl(s.url, `Context source ${s.id}`)
+  }
+  let contextReferences = 0, contextLinks = 0, contextSections = 0, researchItems = 0, milestones = 0
+  function contextRefs(values, label, required = true) {
+    const n = historyRefs(values, contextSourceIds, label)
+    if (required) check(n > 0, `${label}: no sources`)
+    contextReferences += n
+  }
+  const contextHistoryIds = new Set([...historyTimeline, ...historyContext].map(e => e.id))
+  const contextSectionIds = []
+  for (const tab of ['author', 'making']) {
+    const content = load(`context/${tab}.json`)
+    const label = `Context ${tab}`
+    check(text(content.title), `${label}: missing title`)
+    if (tab === 'author') check(text(content.subtitle), `${label}: missing subtitle`)
+    const sections = array(content.sections, `${label} sections`)
+    check(sections.length > 0, `${label}: empty sections`)
+    contextSections += sections.length
+    for (const section of sections) {
+      const name = `${label}/${section.id}`
+      contextSectionIds.push(section.id)
+      check(text(section.title), `${name}: missing title`)
+      const paragraphs = array(section.paragraphs, `${name} paragraphs`)
+      check(paragraphs.every(text), `${name}: invalid paragraph`)
+      contextRefs(section.sourceIds, `${name} sourceIds`)
+      const items = array(section.items ?? [], `${name} items`)
+      const dates = array(section.milestones ?? [], `${name} milestones`)
+      check(paragraphs.length + items.length + dates.length > 0, `${name}: empty content`)
+      unique(items.map(item => item.title), `${name} item titles`)
+      unique(dates.map(item => `${item.year}-${item.title}`), `${name} milestone keys`)
+      researchItems += items.length
+      milestones += dates.length
+      for (const item of [...items, ...dates]) {
+        check(text(item.title) && text(item.description), `${name}: missing item content`)
+        contextRefs(item.sourceIds, `${name}/${item.title} sourceIds`)
+      }
+      for (const item of dates) check(Number.isInteger(item.year) && item.year > 0, `${name}: invalid milestone year`)
+      const links = array(section.relatedLinks ?? [], `${name} relatedLinks`)
+      unique(links.map(link => `${link.module}:${link.id ?? ''}`), `${name} related links`)
+      for (const link of links) {
+        const valid = link.module === 'characters' ? personIds.has(link.id)
+          : link.module === 'themes' ? historyThemeIds.has(link.id)
+          : link.module === 'history' ? (link.id == null || link.id === '' || contextHistoryIds.has(link.id))
+          : false
+        check(valid, `${name}: invalid navigation target ${link.module}/${link.id ?? ''}`)
+      }
+      contextLinks += links.length
+    }
+    if (content.resourceIds !== undefined) contextRefs(content.resourceIds, `${label} resourceIds`, false)
+  }
+  unique(contextSectionIds, 'Context section IDs')
+  const beyond = load('context/beyond.json')
+  check(text(beyond.title) && text(beyond.externalWarning) && text(beyond.comparisonNote), 'Context beyond: missing title or explanatory notes')
+  const works = array(beyond.works, 'Context literary works')
+  unique(works.map(work => work.id), 'Context work IDs')
+  for (const work of works) {
+    const label = `Context work ${work.id}`
+    check([work.title, work.author, work.description, work.connection].every(text), `${label}: missing content`)
+    check(['documented-influence', 'thematic-comparison'].includes(work.relationshipType), `${label}: invalid relationship type`)
+    contextRefs(work.sourceIds, `${label} sourceIds`)
+    if (work.url !== undefined) contextUrl(work.url, label)
+  }
+  const resources = array(beyond.resources, 'Context external resources')
+  unique(resources.map(r => r.sourceId), 'Context resource source IDs')
+  for (const resource of resources) {
+    check(text(resource.description), `Context resource ${resource.sourceId}: missing description`)
+    check(typeof resource.mayContainSpoilers === 'boolean', `Context resource ${resource.sourceId}: invalid spoiler warning flag`)
+    contextRefs([resource.sourceId], 'Context external resource')
+  }
+  for (const [label, actual, expected] of [
+    ['Context sections', contextSections, 10],
+    ['Context research items', researchItems, 4], ['Context publication milestones', milestones, 3],
+    ['Context literary works', works.length, 6], ['Context external resources', resources.length, 8],
+    ['Context sources', contextSourceList.length, 18], ['Context source references', contextReferences, 60],
+    ['Context internal links', contextLinks, 10]
+  ]) {
+    log.log(`${label}: ${actual} (baseline ${expected})`)
+    warn(actual === expected, `${label}: baseline changed`)
+  }
 }
 try { run() } catch (error) { errors.push(error.message) }
 for (const w of warnings) log.warn(`WARNING: ${w}`)

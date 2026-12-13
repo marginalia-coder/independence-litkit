@@ -1,0 +1,110 @@
+[
+  {
+    "id": "author-bio",
+    "name": "Official author biography",
+    "url": "https://www.chitradivakaruni.com/about/bio/",
+    "type": "official"
+  },
+  {
+    "id": "rice",
+    "name": "Rice University — Houston Asian American Archive",
+    "url": "https://haaa.rice.edu/interviews/Chitra-Divakaruni",
+    "type": "institutional"
+  },
+  {
+    "id": "houston",
+    "name": "University of Houston — Faculty profile",
+    "url": "https://www.uh.edu/class/english/people/faculty/divakaruni/",
+    "type": "institutional"
+  },
+  {
+    "id": "official-independence",
+    "name": "Official Independence page",
+    "url": "https://www.chitradivakaruni.com/independence-2022",
+    "type": "official"
+  },
+  {
+    "id": "express-jan",
+    "name": "The Indian Express — 13 January 2023",
+    "url": "https://indianexpress.com/article/books-and-literature/chitra-banerjee-divakaruni-novels-women-perspectives-immigrant-experiences-writing-process-journey-jlf-8367500/",
+    "type": "interview"
+  },
+  {
+    "id": "express-feb",
+    "name": "The Indian Express — 24 February 2023",
+    "url": "https://indianexpress.com/article/books-and-literature/writer-chitra-banerjee-divakaruni-independence-new-novel-8463950/",
+    "type": "interview"
+  },
+  {
+    "id": "federal",
+    "name": "The Federal — 27 January 2023",
+    "url": "https://thefederal.com/features/strong-women-are-often-written-out-of-history-chitra-banerjee-divakaruni",
+    "type": "interview"
+  },
+  {
+    "id": "scroll",
+    "name": "Scroll.in — Author interview",
+    "url": "https://scroll.in/article/1041814/immigration-made-me-into-a-writer-i-thought-about-india-all-the-time-chitra-banerjee-divakaruni",
+    "type": "interview"
+  },
+  {
+    "id": "ht",
+    "name": "Hindustan Times — Author interview",
+    "url": "https://www.hindustantimes.com/books/interview-chitra-banerjee-divakaruni-author-independence-101669403249942.html",
+    "type": "interview"
+  },
+  {
+    "id": "toi",
+    "name": "Times of India — Author interview",
+    "url": "https://timesofindia.indiatimes.com/life-style/books/interviews/not-so-much-has-been-written-about-bengal-except-some-things-in-bangla-chitra-banerjee-divakaruni-on-writing-independence/articleshow/98660659.cms",
+    "type": "interview"
+  },
+  {
+    "id": "vogue",
+    "name": "Vogue India — Author interview",
+    "url": "https://www.vogue.in/culture-and-living/content/chitra-banerjee-divakaruni-on-the-characters-of-independence-and-why-flawed-women-need-to-be-written-about-more",
+    "type": "interview"
+  },
+  {
+    "id": "jlf",
+    "name": "Jaipur Literature Festival — Conversation with Aanchal Malhotra",
+    "url": "https://www.youtube.com/watch?v=OogFEuBTv-s",
+    "type": "video"
+  },
+  {
+    "id": "jlf-blog",
+    "name": "Author blog — Launching Independence at Jaipur Lit Fest",
+    "url": "https://www.chitradivakaruni.com/blog/2023/5/23/amazing-memory-launching-my-novel-independence-at-jaipur-lit-fest",
+    "type": "official"
+  },
+  {
+    "id": "book-last-queen",
+    "name": "Official book page — The Last Queen",
+    "url": "https://www.chitradivakaruni.com/the-last-queen",
+    "type": "official"
+  },
+  {
+    "id": "book-before-goddess",
+    "name": "Official book page — Before We Visit the Goddess",
+    "url": "https://www.chitradivakaruni.com/before-we-visit-the-goddess-1",
+    "type": "official"
+  },
+  {
+    "id": "book-sister-heart",
+    "name": "Official book page — Sister of My Heart",
+    "url": "https://www.chitradivakaruni.com/sister-of-my-heart",
+    "type": "official"
+  },
+  {
+    "id": "book-palace",
+    "name": "Official book page — The Palace of Illusions",
+    "url": "https://www.chitradivakaruni.com/books/palace-of-illusions",
+    "type": "official"
+  },
+  {
+    "id": "book-forest",
+    "name": "Official book page — The Forest of Enchantments",
+    "url": "https://www.chitradivakaruni.com/the-forest-of-enchantments",
+    "type": "official"
+  }
+]

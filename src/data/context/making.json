@@ -1,0 +1,203 @@
+{
+  "title": "Making Independence",
+  "sections": [
+    {
+      "id": "origins",
+      "title": "From resistance to independence",
+      "paragraphs": [
+        "The idea for Independence emerged after Divakaruni completed The Last Queen, her historical novel about Maharani Jindan Kaur and her resistance to British rule.",
+        "Having explored British expansion in India, Divakaruni wanted to turn her attention to the eventual end of colonial rule. She chose to approach this history through the experiences of three women."
+      ],
+      "sourceIds": [
+        "express-jan",
+        "federal"
+      ]
+    },
+    {
+      "id": "memories",
+      "title": "Inherited memories",
+      "paragraphs": [
+        "Divakaruni grew up listening to accounts of the freedom struggle and Partition from her mother and maternal grandfather.",
+        "Her mother, a follower of Gandhi, lived through the communal violence in Calcutta in 1946. Her grandfather’s work as a doctor partly inspired the fictional character of Nabakumar Ganguly.",
+        "As the generations who had experienced Partition began to disappear, Divakaruni felt an increasing urgency to preserve their stories through fiction."
+      ],
+      "sourceIds": [
+        "express-feb",
+        "scroll",
+        "federal"
+      ],
+      "relatedLinks": [
+        {
+          "module": "characters",
+          "id": "nabakumar"
+        },
+        {
+          "module": "history",
+          "id": "direct-action-day"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Reconstructing 1940s Bengal",
+      "paragraphs": [
+        "Divakaruni chose Bengal because of her personal connection to the region and because she felt that its experiences of Partition had received comparatively less attention in English-language literature.",
+        "She encountered conflicting newspaper accounts and drew on family memories alongside documentary research."
+      ],
+      "sourceIds": [
+        "express-jan",
+        "toi",
+        "federal"
+      ],
+      "items": [
+        {
+          "title": "Newspapers",
+          "description": "Contemporary reports of political developments and communal violence.",
+          "sourceIds": [
+            "federal",
+            "toi"
+          ]
+        },
+        {
+          "title": "Visual records",
+          "description": "Historical photographs, paintings and maps.",
+          "sourceIds": [
+            "express-jan",
+            "vogue"
+          ]
+        },
+        {
+          "title": "Historical documents",
+          "description": "Political speeches, correspondence and accounts of the freedom movement.",
+          "sourceIds": [
+            "federal"
+          ]
+        },
+        {
+          "title": "Family memories",
+          "description": "Personal recollections passed down by her mother and grandfather.",
+          "sourceIds": [
+            "express-feb",
+            "scroll"
+          ]
+        }
+      ],
+      "relatedLinks": [
+        {
+          "module": "history"
+        }
+      ]
+    },
+    {
+      "id": "folktales",
+      "title": "Three sisters and Bengali folktales",
+      "paragraphs": [
+        "The novel’s three protagonists draw inspiration from Bengali folktales in which sisters with contrasting personalities and desires undertake different journeys.",
+        "Divakaruni incorporated elements of this tradition into the openings of the novel’s sections, giving a historically situated story the quality of a folktale.",
+        "Although readers have compared Independence with Louisa May Alcott’s Little Women, Divakaruni has clarified that it was not a conscious influence; Bengali folktales were her model."
+      ],
+      "sourceIds": [
+        "express-feb",
+        "federal"
+      ],
+      "relatedLinks": [
+        {
+          "module": "characters",
+          "id": "priya"
+        },
+        {
+          "module": "characters",
+          "id": "deepa"
+        },
+        {
+          "module": "characters",
+          "id": "jamini"
+        },
+        {
+          "module": "themes",
+          "id": "sisterhood"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Music and literature",
+      "paragraphs": [
+        "Rabindranath Tagore’s novel The Home and the World was among Divakaruni’s literary influences while writing Independence.",
+        "The songs of Tagore and Kazi Nazrul Islam play an important role in the novel, recalling the shared aspirations of people involved in the freedom struggle."
+      ],
+      "sourceIds": [
+        "express-jan",
+        "toi",
+        "federal"
+      ]
+    },
+    {
+      "id": "meaning",
+      "title": "The meaning of independence",
+      "paragraphs": [
+        "The title refers to both national liberation and individual freedom. Through the three sisters, Divakaruni explores how independence can carry different meanings for different women.",
+        "She has also expressed a desire to encourage readers to remember cooperation between religious communities during the freedom struggle alongside the violence that accompanied Partition."
+      ],
+      "sourceIds": [
+        "federal",
+        "express-feb"
+      ],
+      "relatedLinks": [
+        {
+          "module": "themes",
+          "id": "independence"
+        },
+        {
+          "module": "themes",
+          "id": "gender"
+        },
+        {
+          "module": "themes",
+          "id": "religion"
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "title": "Publication and recognition",
+      "paragraphs": [
+        "Divakaruni and her publisher planned publication to mark the 75th anniversary of Indian independence as a tribute to those who participated in the freedom struggle."
+      ],
+      "sourceIds": [
+        "federal",
+        "official-independence",
+        "houston"
+      ],
+      "milestones": [
+        {
+          "year": 2022,
+          "title": "Indian publication",
+          "description": "Published by HarperCollins India in the anniversary year.",
+          "sourceIds": [
+            "official-independence",
+            "federal"
+          ]
+        },
+        {
+          "year": 2023,
+          "title": "American publication",
+          "description": "Published in the United States by William Morrow.",
+          "sourceIds": [
+            "official-independence",
+            "jlf-blog"
+          ]
+        },
+        {
+          "year": 2024,
+          "title": "American Book Award",
+          "description": "Independence received an American Book Award.",
+          "sourceIds": [
+            "author-bio",
+            "houston"
+          ]
+        }
+      ]
+    }
+  ]
+}
