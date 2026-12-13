@@ -1,0 +1,71 @@
+.context-explorer {
+  --ctx-panel: var(--mi-panel, #111923);
+  --ctx-paper: var(--mi-surface, #192531);
+  --ctx-border: var(--mi-border, #31414f);
+  --ctx-ink: var(--mi-ink, #e5e9ed);
+  --ctx-muted: var(--mi-muted, #9baebd);
+  --ctx-accent: var(--mi-accent, #83c9c4);
+  --ctx-active: var(--mi-active, #233c43);
+  color: var(--ctx-ink);
+  line-height: 1.7;
+  min-width: 0;
+}
+.context-explorer .ctx-modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.context-explorer .ctx-modes button { display:flex; align-items:center; justify-content:center; gap:.6rem; padding: 1rem .7rem; border:1px solid var(--ctx-border); border-radius: 8px; background:var(--ctx-paper); color:var(--ctx-muted); cursor:pointer; font:inherit; line-height:1.35; }
+.context-explorer .ctx-modes button[aria-pressed=true] { background:var(--ctx-active); border-color:var(--ctx-accent); color:var(--ctx-accent); }
+.context-explorer .ctx-modes button:hover { border-color:var(--ctx-accent); }
+.context-explorer .ctx-modes svg { flex-shrink:0; }
+.context-explorer .ctx-intro { color:var(--ctx-muted); margin:1rem 0 1.4rem; font-size:.92rem; }
+.context-explorer .ctx-paper { background:var(--ctx-paper); border:1px solid var(--ctx-border); border-radius:10px; padding:clamp(1rem, 3.5vw, 2.5rem); }
+.context-explorer .ctx-heading h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size:clamp(2rem,4vw,2.8rem); line-height:1.15; font-weight:600; margin:0 0 .45rem; color:var(--ctx-ink); }
+.context-explorer .ctx-heading p, .context-explorer .ctx-muted { color:var(--ctx-muted); font-size:.9rem; }
+.context-explorer .ctx-section { margin-top:1.6rem; padding-top:1.4rem; border-top:1px solid var(--ctx-border); }
+.context-explorer h3 { font-family:'Cormorant Garamond', Georgia, serif; font-size:1.7rem; line-height:1.25; font-weight:600; color:var(--ctx-ink); margin:0 0 .85rem; }
+.context-explorer h4 { font-size:1rem; font-weight:600; color:var(--ctx-ink); margin:0 0 .35rem; }
+.context-explorer p { margin:.6rem 0; overflow-wrap:anywhere; }
+.context-explorer .ctx-section > p:not(.ctx-references) { max-width:76ch; }
+.context-explorer a { color:var(--ctx-accent); text-decoration:none; overflow-wrap:anywhere; }
+.context-explorer a:hover { text-decoration:underline; }
+.context-explorer a svg { display:inline-block; vertical-align:middle; margin-left:.25em; }
+.context-explorer :focus-visible { outline:2px solid var(--ctx-accent); outline-offset:3px; }
+.context-explorer .ctx-references { color:var(--ctx-muted); font-size:.8rem; display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin:.8rem 0 0; }
+.context-explorer .ctx-references a svg { display:none; }
+.context-explorer .ctx-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.context-explorer .ctx-related { margin-top:1rem; }
+.context-explorer .ctx-related h4 { font-size:.85rem; color:var(--ctx-muted); }
+.context-explorer .ctx-links { display:flex; flex-wrap:wrap; gap:.5rem; }
+.context-explorer .ctx-links a { display:inline-flex; align-items:center; gap:.2rem; background:var(--ctx-panel); border:1px solid var(--ctx-border); border-radius:5px; padding:.35rem .65rem; font-size:.85rem; }
+.context-explorer .ctx-links a:hover { border-color:var(--ctx-accent); }
+.context-explorer .ctx-research-grid, .context-explorer .ctx-works { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; margin:1rem 0; }
+.context-explorer .ctx-research-item, .context-explorer .ctx-work { background:var(--ctx-panel); border:1px solid var(--ctx-border); border-radius:7px; padding:1rem; min-width:0; }
+.context-explorer .ctx-work h4 { font-family:'Cormorant Garamond', Georgia, serif; font-size:1.55rem; line-height:1.2; }
+.context-explorer .ctx-kicker { color:var(--ctx-accent); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
+.context-explorer .ctx-milestones, .context-explorer .ctx-resources { list-style:none; padding:0; margin:1rem 0; }
+.context-explorer .ctx-milestones li { display:grid; grid-template-columns:4rem minmax(0,1fr); gap:.8rem; padding:.8rem 0; border-top:1px solid var(--ctx-border); }
+.context-explorer .ctx-year { color:var(--ctx-accent); font-size:1.2rem; font-weight:600; }
+.context-explorer .ctx-resources li { border-bottom:1px solid var(--ctx-border); padding:.85rem 0; }
+.context-explorer .ctx-resources li:last-child { border-bottom:0; }
+.context-explorer .ctx-warning { border-left:3px solid var(--ctx-accent); padding:.6rem .8rem; background:var(--ctx-panel); color:var(--ctx-muted); font-size:.88rem; }
+@media (max-width: 600px) {
+  .context-explorer .ctx-modes { gap:.4rem; }
+  .context-explorer .ctx-modes button { flex-direction:column; font-size:.83rem; padding:.7rem .3rem; }
+  .context-explorer .ctx-research-grid, .context-explorer .ctx-works { grid-template-columns:1fr; }
+}
+
+/* B6.1 — Editorial images and consolidated references */
+.context-explorer .ctx-author-heading { display:flex; align-items:center; gap:1.5rem; }
+.context-explorer .ctx-portrait { flex:0 0 142px; margin:0; max-width:40%; }
+.context-explorer .ctx-portrait img { display:block; width:100%; height:auto; border-radius:6px; border:1px solid var(--ctx-border); }
+.context-explorer .ctx-portrait figcaption { font-size:.68rem; line-height:1.4; margin-top:.4rem; }
+.context-explorer .ctx-work-heading { display:flex; align-items:flex-start; gap:.9rem; }
+.context-explorer .ctx-work-heading > div { min-width:0; }
+.context-explorer .ctx-cover { flex:0 0 76px; width:76px; height:114px; object-fit:contain; object-position:top center; border-radius:3px; }
+.context-explorer .ctx-citations { font-size:.78em; white-space:normal; }
+.context-explorer .ctx-citations a { margin-left:.25em; }
+.context-explorer .ctx-bibliography ol { list-style:decimal; padding-left:1.6rem; margin:.6rem 0 0; font-size:.85rem; }
+.context-explorer .ctx-bibliography li { padding:.25rem 0; color:var(--ctx-muted); }
+@media (max-width: 600px) {
+  .context-explorer .ctx-author-heading { gap:.8rem; align-items:flex-start; }
+  .context-explorer .ctx-portrait { flex-basis:100px; }
+  .context-explorer .ctx-cover { flex-basis:65px; width:65px; height:98px; }
+}

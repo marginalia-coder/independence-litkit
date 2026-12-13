@@ -1,0 +1,53 @@
+{
+  "title": "Chitra Banerjee Divakaruni",
+  "subtitle": "Novelist, poet, educator and activist",
+  "sections": [
+    {
+      "id": "life",
+      "title": "Life and background",
+      "paragraphs": [
+        "Chitra Banerjee Divakaruni was born in Kolkata on 29 July 1956. In the mid-1970s, she moved to the United States, where she pursued a master’s degree at Wright State University in Ohio. She completed her doctorate at the University of California, Berkeley, in 1985.",
+        "Living away from India prompted her to reflect on the culture and relationships she had left behind. Her experiences as an immigrant also encouraged her to write about South Asian communities in America.",
+        "She teaches creative writing at the University of Houston, where she holds the McDavid professorship."
+      ],
+      "sourceIds": [
+        "rice",
+        "houston",
+        "express-jan"
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Literary career",
+      "paragraphs": [
+        "Divakaruni writes poetry, short stories, novels and children’s literature. Her work ranges from contemporary accounts of immigrant life to reinterpretations of Indian mythology and historical fiction.",
+        "Her short-story collection Arranged Marriage received an American Book Award, as did Independence in 2024. Other distinctions include the PEN Josephine Miles Award and Pushcart Prizes."
+      ],
+      "sourceIds": [
+        "author-bio",
+        "houston",
+        "rice"
+      ]
+    },
+    {
+      "id": "women-storytelling",
+      "title": "Women and storytelling",
+      "paragraphs": [
+        "A recurring feature of Divakaruni’s work is her interest in women’s perspectives, particularly those marginalised in conventional literary and historical narratives.",
+        "Her literary work intersects with her involvement in organisations supporting South Asian women. She co-founded Maitri and has served on the advisory board of Daya, both of which address domestic violence.",
+        "Divakaruni emphasises the individuality and imperfections of her female protagonists rather than portraying them as idealised heroines."
+      ],
+      "sourceIds": [
+        "rice",
+        "author-bio",
+        "express-jan",
+        "vogue"
+      ]
+    }
+  ],
+  "resourceIds": [
+    "author-bio",
+    "houston",
+    "rice"
+  ]
+}

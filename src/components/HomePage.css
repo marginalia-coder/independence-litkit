@@ -197,35 +197,38 @@
     filter .3s ease;
 }
 
-/* Upper fragments */
+/* Six evenly spaced fragments on an elliptical orbit */
 
 .fragment-01 {
   left: 22%;
-  top: 25%;
+  top: 26%;
 }
 
 .fragment-02 {
   left: 78%;
-  top: 25%;
+  top: 26%;
 }
 
-/* Middle fragments */
-
 .fragment-03 {
-  left: 15%;
-  top: 70%;
+  left: 22%;
+  top: 74%;
 }
 
 .fragment-04 {
-  left: 85%;
-  top: 70%;
+  left: 78%;
+  top: 74%;
 }
-
-/* Lower fragment */
 
 .fragment-05 {
   left: 50%;
-  top: 100%;
+  top: 2%;
+  align-items: center;
+  text-align: center;
+}
+
+.fragment-06 {
+  left: 50%;
+  top: 98%;
   align-items: center;
   text-align: center;
 }
@@ -291,12 +294,6 @@
 
     padding: 24px;
 
-    .fragment-05 {
-      grid-column: 1 / -1;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 
   .exhibition-header {
@@ -354,6 +351,8 @@
 
     white-space: normal;
     padding: 6px 0;
+    align-items: flex-start;
+    text-align: left;
   }
 
   .fragment-title {
