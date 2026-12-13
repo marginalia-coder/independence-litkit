@@ -1,0 +1,403 @@
+[
+  {
+    "id": "paris-aunt",
+    "name": "Pari's aunt",
+    "displayName": "Pari's aunt",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Community healthcare and communication"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Pari, Deepa"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-27",
+      "p4-28",
+      "p4-51"
+    ],
+    "keyChapters": "20, 22",
+    "themes": []
+  },
+  {
+    "id": "priest",
+    "name": "Priest",
+    "displayName": "Priest",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": true,
+        "paragraphs": [
+          "Religious ceremonies"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Ganguly and Chowdhury families"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-01",
+      "p5-04",
+      "p5-45"
+    ],
+    "keyChapters": "5, 23, 28",
+    "themes": []
+  },
+  {
+    "id": "faculty-committee",
+    "name": "Faculty committee",
+    "displayName": "Faculty committee",
+    "classification": "supplementary",
+    "entityType": "institutional",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": true,
+        "paragraphs": [
+          "Institutional authority"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya, Arthur"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-35",
+      "p5-48"
+    ],
+    "keyChapters": "21, 28",
+    "themes": []
+  },
+  {
+    "id": "attending-doctor",
+    "name": "Attending doctor",
+    "displayName": "Attending doctor",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": true,
+        "paragraphs": [
+          "Medical care and instruction"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Jamini, Bina"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-18"
+    ],
+    "keyChapters": "19",
+    "themes": []
+  },
+  {
+    "id": "childs-mother",
+    "name": "Child's mother",
+    "displayName": "Child's mother",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Medical responsibility"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-57"
+    ],
+    "keyChapters": "28",
+    "themes": []
+  },
+  {
+    "id": "injured-child",
+    "name": "Injured child",
+    "displayName": "Injured child",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Emergency medical care"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-57"
+    ],
+    "keyChapters": "28",
+    "themes": []
+  },
+  {
+    "id": "fellow-passengers",
+    "name": "Fellow passengers",
+    "displayName": "Fellow passengers",
+    "classification": "supplementary",
+    "entityType": "collective",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Shared travel circumstances"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya, Deepa"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-12"
+    ],
+    "keyChapters": "8",
+    "themes": []
+  },
+  {
+    "id": "mahendras-relatives",
+    "name": "Mahendra's relatives",
+    "displayName": "Mahendra's relatives",
+    "classification": "supplementary",
+    "entityType": "collective",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Testimony of communal violence"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Mahendra, Jamini"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p3-19"
+    ],
+    "keyChapters": "15",
+    "themes": []
+  },
+  {
+    "id": "music-teacher",
+    "name": "Music teacher",
+    "displayName": "Music teacher",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Musical development"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-43"
+    ],
+    "keyChapters": "22",
+    "themes": []
+  },
+  {
+    "id": "sharifs-maidservant",
+    "name": "Sharif's maidservant",
+    "displayName": "Sharif's maidservant",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Association with Deepa's radio career"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Sharif, Deepa"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-14"
+    ],
+    "keyChapters": "25",
+    "themes": []
+  },
+  {
+    "id": "shopkeeper",
+    "name": "Shopkeeper",
+    "displayName": "Shopkeeper",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": false,
+        "paragraphs": [
+          "Commercial opportunity"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa, Priya"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p2-15"
+    ],
+    "keyChapters": "8",
+    "themes": []
+  },
+  {
+    "id": "taxi-driver",
+    "name": "Taxi driver",
+    "displayName": "Taxi driver",
+    "classification": "supplementary",
+    "entityType": "unnamed-individual",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "role",
+        "title": "Narrative function",
+        "spoiler": true,
+        "paragraphs": [
+          "Everyday kindness"
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Associated characters",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya"
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p5-60"
+    ],
+    "keyChapters": "28",
+    "themes": []
+  }
+]

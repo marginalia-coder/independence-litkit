@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from 'react'
 import SectionPage from './components/SectionPage'
-import ExhibitionHome from './components/ExhibitionHome'
+import HomePage from './components/HomePage'
 import Mascot from './components/Mascot'
 
 import {
@@ -24,7 +24,7 @@ const sections = [
   {
     number: '02',
     slug: 'characters',
-    title: 'The Characters',
+    title: 'Characters',
     description: 'Discover the people, relationships and conflicts.',
     icon: Users,
   },
@@ -60,9 +60,10 @@ const sections = [
 
 // Determine the active section from the URL.
 
-function getSectionFromURL() {
-  const slug = window.location.hash
+function getSectionFromURL(hash) {
+  const slug = hash
     .replace(/^#\/?/, '')
+    .split('?')[0]
     .replace(/\/$/, '')
 
   return sections.find(section =>
@@ -71,16 +72,15 @@ function getSectionFromURL() {
 }
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState(
-    getSectionFromURL
-  )
+  const [route, setRoute] = useState(() => window.location.hash)
+  const activeSection = getSectionFromURL(route)
 
   // Respond to URL changes, including browser
   // back and forward navigation.
 
   useEffect(() => {
     function handleHashChange() {
-      setActiveSection(getSectionFromURL())
+      setRoute(window.location.hash)
       window.scrollTo(0, 0)
     }
 
@@ -113,12 +113,12 @@ export default function App() {
     <>
       {activeSection ? (
         <SectionPage
-          key={activeSection.slug}
+          key={route}
           section={activeSection}
           onBack={navigateHome}
         />
       ) : (
-        <ExhibitionHome
+        <HomePage
           sections={sections}
           onSelect={navigateToSection}
         />

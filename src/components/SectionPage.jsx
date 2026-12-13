@@ -1,17 +1,29 @@
 
 import { ArrowLeft } from 'lucide-react'
-import CharacterExplorer from './CharacterExplorer'
-import PlotExplorer from './PlotExplorer'
-import HistoryTimeline from './HistoryTimeline'
-import ThemeExplorer from './ThemeExplorer'
-import LiteraryAnalysis from './LiteraryAnalysis'
-import RevisionCentre from './RevisionCentre'
+import { useRef, lazy, Suspense } from 'react'
+import AuroraBackground from './AuroraBackground'
+import './SectionPage.css'
+import './MidnightInk.css'
+
+// Lazy-loaded section modules
+
+const CharacterExplorer = lazy(() => import('./CharacterExplorer'))
+const PlotExplorer = lazy(() => import('./PlotExplorer'))
+const HistoryTimeline = lazy(() => import('./HistoryTimeline'))
+const ThemeExplorer = lazy(() => import('./ThemeExplorer'))
+const LiteraryAnalysis = lazy(() => import('./LiteraryAnalysis'))
+const RevisionCentre = lazy(() => import('./RevisionCentre'))
 
 export default function SectionPage({ section, onBack }) {
-  const Icon = section.icon
+  const pointerRef = useRef({ x: 0, y: 0 })
 
   return (
-    <div className="min-h-screen bg-[#f5efe3] text-[#493526]">
+    <div className="section-page min-h-screen text-[#493526]">
+
+      <div className="section-background" aria-hidden="true">
+        <AuroraBackground pointerRef={pointerRef} />
+        <div className="exhibition-vignette" />
+      </div>
 
       {/* Header */}
 
@@ -36,7 +48,7 @@ export default function SectionPage({ section, onBack }) {
 
       {/* Main content */}
 
-      <main className="max-w-5xl mx-auto px-6 py-16">
+      <main className="max-w-5xl mx-auto px-6 py-16 litkit-midnight">
 
         <h1 className="font-serif text-5xl md:text-6xl mb-5">
           {section.title}
@@ -50,31 +62,44 @@ export default function SectionPage({ section, onBack }) {
 
         {/* Section modules */}
 
-        {section.number === '01' ? (
-          <PlotExplorer />
-        ) : section.number === '02' ? (
-          <CharacterExplorer />
-        ) : section.number === '03' ? (
-          <HistoryTimeline />
-        ) : section.number === '04' ? (
-          <ThemeExplorer />
-        ) : section.number === '05' ? (
-          <LiteraryAnalysis />
-        ) : section.number === '06' ? (
-          <RevisionCentre />
-        ) : (
-          <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
+        <Suspense
+          fallback={
+            <div
+              role="status"
+              className="py-12 text-center opacity-70"
+            >
+              Loading section…
+            </div>
+          }
+        >
 
-            <p className="font-serif text-2xl mb-3">
-              A new chapter awaits.
-            </p>
+          {section.number === '01' ? (
+            <PlotExplorer />
+          ) : section.number === '02' ? (
+            <CharacterExplorer />
+          ) : section.number === '03' ? (
+            <HistoryTimeline />
+          ) : section.number === '04' ? (
+            <ThemeExplorer />
+          ) : section.number === '05' ? (
+            <LiteraryAnalysis />
+          ) : section.number === '06' ? (
+            <RevisionCentre />
+          ) : (
+            <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">
 
-            <p className="text-sm text-[#846b50]">
-              This section is currently under development.
-            </p>
+              <p className="font-serif text-2xl mb-3">
+                A new chapter awaits.
+              </p>
 
-          </div>
-        )}
+              <p className="text-sm text-[#846b50]">
+                This section is currently under development.
+              </p>
+
+            </div>
+          )}
+
+        </Suspense>
 
       </main>
 

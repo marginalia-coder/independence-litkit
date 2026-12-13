@@ -1,0 +1,1845 @@
+[
+  {
+    "id": "amit",
+    "name": "Amit Chowdhury",
+    "displayName": "Amit",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Amit is Somnath Chowdhury's only son. His mother died giving birth to him, and his paternal aunt, Manorama, manages the household. As the heir to a wealthy landowning family, he occupies a position of considerable social and economic privilege. His longstanding association with the Ganguly household places him at the centre of the sisters' personal lives."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Amit is affectionate, protective and conscious of his familial responsibilities. His willingness to assist others demonstrates generosity, although his understanding of marriage initially reflects conventional gender expectations.",
+          "His character is particularly defined by the tension between personal affection and his perceived obligations towards others. He desires romantic fulfilment but struggles to reconcile this with the responsibilities attached to his social position."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Amit's promise to care for Nabakumar's family becomes a defining obligation. His engagement to Priya initially appears to unite romantic affection with familial responsibility. However, his opposition to her American education exposes the limitations of his support for her independence.",
+          "His subsequent agreement to marry Jamini, following the attack on the Ganguly household, further complicates the relationship between love, obligation and social convention.",
+          "Beyond his romantic relationships, Amit demonstrates ethical courage by opposing communal retaliation and participating in the expedition to rescue Deepa. His decision to return for Jamini ultimately costs him his life.",
+          "His development reveals a man whose understanding of responsibility evolves through competing obligations, personal regret and sacrifice."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath — Father",
+          "Manorama — Paternal aunt",
+          "Priya — Romantic attachment",
+          "Jamini — Romantic and marital relationship",
+          "Nabakumar — Familial affection and moral obligation",
+          "Deepa — Familial friendship and solidarity",
+          "Hamid — Cooperation during the rescue expedition",
+          "Tapan — Son"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Amit's character explores the contradictions of benevolent masculinity. His generosity and protective instincts coexist with assumptions that can restrict women's autonomy. His narrative also interrogates the relationship between romantic love, marriage, duty and sacrifice."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-01",
+      "p1-02",
+      "p1-08",
+      "p1-09",
+      "p1-10",
+      "p1-11",
+      "p1-12",
+      "p1-13",
+      "p2-01",
+      "p2-02",
+      "p2-06",
+      "p2-08",
+      "p2-10",
+      "p2-20",
+      "p2-24",
+      "p2-26",
+      "p3-01",
+      "p3-02",
+      "p3-03",
+      "p3-04",
+      "p3-05",
+      "p3-06",
+      "p3-08",
+      "p3-09",
+      "p3-10",
+      "p3-17",
+      "p3-18",
+      "p3-20",
+      "p3-21",
+      "p3-22",
+      "p3-23",
+      "p3-25",
+      "p3-27",
+      "p4-06",
+      "p4-09",
+      "p4-10",
+      "p4-12",
+      "p4-13",
+      "p4-14",
+      "p4-16",
+      "p4-17",
+      "p4-20",
+      "p4-30",
+      "p4-32",
+      "p4-34",
+      "p4-38",
+      "p4-39",
+      "p4-40",
+      "p4-41",
+      "p5-01",
+      "p5-02",
+      "p5-03",
+      "p5-04",
+      "p5-05",
+      "p5-10",
+      "p5-11",
+      "p5-12",
+      "p5-13",
+      "p5-15",
+      "p5-19",
+      "p5-20",
+      "p5-21",
+      "p5-22",
+      "p5-23",
+      "p5-24",
+      "p5-25",
+      "p5-26",
+      "p5-34",
+      "p5-35",
+      "p5-36",
+      "p5-37",
+      "p5-38",
+      "p5-39",
+      "p5-40",
+      "p5-41",
+      "p5-42",
+      "p5-43",
+      "p5-44",
+      "p5-45",
+      "p5-46",
+      "p5-47",
+      "p5-49",
+      "p5-53",
+      "p5-54",
+      "ep-02",
+      "ep-03",
+      "ep-10"
+    ],
+    "keyChapters": "4, 7, 11, 14–16, 19, 21, 23, 26–28",
+    "themes": [
+      "Masculinity",
+      "Marriage",
+      "Duty",
+      "Romantic rivalry",
+      "Sacrifice",
+      "Class",
+      "Solidarity",
+      "Grief"
+    ]
+  },
+  {
+    "id": "nabakumar",
+    "name": "Nabakumar Ganguly",
+    "displayName": "Nabakumar",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Nabakumar is a physician, Bina's husband and the father of Deepa, Jamini and Priya. He maintains a medical practice in Ranipur and operates a charitable clinic in Calcutta alongside his Muslim colleague, Abdullah.",
+          "His friendship with Somnath Chowdhury connects the Ganguly household with the wealthier Chowdhury family."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Nabakumar is compassionate, principled and committed to public service. His medical practice reflects an understanding of healthcare that prioritises human need over religious affiliation and financial circumstances.",
+          "His commitment to charitable work, however, also places considerable pressure on his family's finances. His character therefore embodies a tension between public responsibility and domestic security."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Although Nabakumar's direct participation in the narrative ends relatively early, his influence continues throughout the novel.",
+          "During the violence surrounding Direct Action Day, he leaves the relative safety of his family to treat injured patients. He is critically wounded while attempting to assist another person and subsequently dies.",
+          "His death precipitates the family's economic difficulties, Bina's estrangement from Muslim acquaintances and the sisters' increasingly divergent journeys.",
+          "His ethical legacy remains particularly important to Priya, whose medical ambitions develop into a continuation of his commitment to healthcare. The establishment of Nabakumar Chikitsalaya in the epilogue gives this legacy a lasting institutional form."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Bina — Wife",
+          "Priya — Daughter and professional inspiration",
+          "Deepa — Daughter",
+          "Jamini — Daughter",
+          "Abdullah — Medical colleague and friend",
+          "Somnath — Close friend",
+          "Raza — Professional association",
+          "Amit — Familial friendship"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar represents an ethic of care that resists communal division. His death demonstrates the destructive consequences of political violence, while his continuing influence establishes memory as an active force in the lives of surviving family members."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-01",
+      "p1-02",
+      "p1-03",
+      "p1-04",
+      "p1-05",
+      "p1-06",
+      "p1-07",
+      "p1-08",
+      "p1-09",
+      "p1-10",
+      "p1-11",
+      "p1-13",
+      "p2-01",
+      "p2-04",
+      "p2-07",
+      "p2-08",
+      "p2-10",
+      "p2-19",
+      "p2-25",
+      "p3-01",
+      "p3-10",
+      "p3-12",
+      "p3-24",
+      "p4-08",
+      "p4-19",
+      "p4-31",
+      "p4-44",
+      "p5-02",
+      "p5-07",
+      "p5-11",
+      "p5-42",
+      "p5-50",
+      "p5-54",
+      "p5-56",
+      "p5-58",
+      "ep-05",
+      "ep-09"
+    ],
+    "keyChapters": "1–5, 10, 28 and Epilogue",
+    "themes": [
+      "Medicine",
+      "Religious coexistence",
+      "Public service",
+      "Fatherhood",
+      "Ethical responsibility",
+      "Memory",
+      "Grief",
+      "Communal violence"
+    ]
+  },
+  {
+    "id": "bina",
+    "name": "Bina Ganguly",
+    "displayName": "Bina",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Bina is Nabakumar's wife and the mother of the three Ganguly sisters. Alongside her domestic responsibilities, she produces embroidered kanthas, contributing to the family's livelihood through her artistic and commercial activities.",
+          "Her character occupies an important position between inherited social conventions and the changing aspirations of her daughters."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Bina is protective, industrious and deeply concerned with her family's welfare and reputation. Her understanding of security is closely connected to marriage, religious belonging and established social relationships.",
+          "She is capable of considerable courage and practical intelligence. However, grief and fear can also lead her towards restrictive decisions that conflict with her daughters' aspirations."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "During the Calcutta riots, Bina demonstrates courage by protecting Raza from a Hindu mob while attempting to reach her injured husband.",
+          "Following Nabakumar's death, however, her grief contributes to the severing of longstanding relationships with Muslim acquaintances. Her subsequent rejection of Deepa's relationship with Raza illustrates how personal trauma can reinforce communal divisions.",
+          "Her concern for Jamini's future following the assault leads her to make Amit's marriage to Jamini a condition of accepting his assistance. Although motivated by a desire to protect her daughter, this decision contributes to an unhappy marriage.",
+          "In the epilogue, Bina's renewed engagement with embroidery and her affection for her grandchildren signal emotional and economic recovery. Her relationship with Sameera also demonstrates the possibility of rebuilding familial bonds previously fractured by religious prejudice."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar — Husband",
+          "Deepa — Daughter; estrangement and reconciliation",
+          "Jamini — Daughter and creative collaborator",
+          "Priya — Daughter",
+          "Manorama — Familial friendship and social negotiation",
+          "Abdullah — Longstanding family acquaintance",
+          "Amit — Familial connection",
+          "Sameera — Granddaughter",
+          "Tapan — Grandson"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Bina demonstrates how women can simultaneously experience and reproduce patriarchal and communal restrictions. Her character complicates the distinction between protection and control, while her recovery through creativity and kinship offers an alternative to permanent estrangement."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-02",
+      "p1-03",
+      "p1-07",
+      "p1-08",
+      "p1-09",
+      "p1-10",
+      "p1-11",
+      "p1-12",
+      "p1-13",
+      "p2-01",
+      "p2-02",
+      "p2-03",
+      "p2-04",
+      "p2-05",
+      "p2-07",
+      "p2-09",
+      "p2-14",
+      "p2-17",
+      "p2-18",
+      "p2-20",
+      "p2-21",
+      "p2-22",
+      "p2-23",
+      "p2-24",
+      "p2-26",
+      "p3-01",
+      "p3-03",
+      "p3-04",
+      "p3-06",
+      "p3-08",
+      "p3-09",
+      "p3-24",
+      "p3-26",
+      "p4-01",
+      "p4-10",
+      "p4-11",
+      "p4-15",
+      "p4-16",
+      "p4-17",
+      "p4-18",
+      "p4-19",
+      "p4-20",
+      "p4-32",
+      "p4-38",
+      "p4-39",
+      "p5-01",
+      "p5-04",
+      "p5-10",
+      "p5-15",
+      "p5-20",
+      "p5-44",
+      "p5-51",
+      "ep-04",
+      "ep-06",
+      "ep-08"
+    ],
+    "keyChapters": "3–6, 8, 11, 19, 21 and Epilogue",
+    "themes": [
+      "Motherhood",
+      "Grief",
+      "Religious identity",
+      "Patriarchy",
+      "Social reputation",
+      "Embroidery",
+      "Economic agency",
+      "Reconciliation"
+    ]
+  },
+  {
+    "id": "somnath",
+    "name": "Somnath Chowdhury",
+    "displayName": "Somnath",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Somnath is a wealthy zamindar, businessman, brother of Manorama and father of Amit. His friendship with Nabakumar establishes a longstanding connection between the Chowdhury and Ganguly households.",
+          "He shares a particularly close intellectual relationship with Priya, expressed through their games of chess and discussions of contemporary political developments."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Somnath is intellectually curious, generous and receptive to ideas that challenge established conventions. His recognition of Priya's abilities distinguishes him from characters who understand women's futures primarily through marriage.",
+          "His economic privilege enables him to provide opportunities that would otherwise remain inaccessible to the Ganguly sisters."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Following Nabakumar's death, Somnath continues supporting the Ganguly family. His assistance becomes particularly important when Priya encounters obstacles to pursuing medical education in India.",
+          "By financing her American education, he facilitates her professional independence even when her ambitions conflict with Amit's expectations.",
+          "Amit's death subsequently leaves Somnath devastated. His withdrawal from commercial responsibilities contributes to the deterioration of the family estate, which Deepa eventually takes over.",
+          "In the epilogue, his relationship with Priya and the younger generation demonstrates the continuity of intellectual companionship and familial affection despite profound personal loss."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Manorama — Sister",
+          "Amit — Son",
+          "Nabakumar — Close friend",
+          "Priya — Intellectual companion and educational patron",
+          "Deepa — Familial friendship and economic collaboration",
+          "Bina — Familial friendship",
+          "Sameera — Intergenerational companionship",
+          "Munshiji — Business association"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath represents the enabling potential of social privilege. His support for Priya demonstrates how access to education and professional independence can depend upon material resources and influential relationships. His character complicates an understanding of independence as an entirely individual achievement."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-01",
+      "p1-04",
+      "p2-01",
+      "p2-02",
+      "p2-10",
+      "p2-11",
+      "p2-24",
+      "p3-03",
+      "p3-06",
+      "p3-07",
+      "p3-08",
+      "p3-09",
+      "p3-10",
+      "p3-11",
+      "p3-17",
+      "p3-20",
+      "p3-22",
+      "p3-24",
+      "p4-06",
+      "p4-09",
+      "p4-10",
+      "p4-12",
+      "p4-13",
+      "p4-17",
+      "p4-32",
+      "p4-34",
+      "p4-38",
+      "p5-03",
+      "p5-04",
+      "p5-06",
+      "p5-08",
+      "p5-10",
+      "p5-13",
+      "p5-20",
+      "p5-21",
+      "p5-22",
+      "p5-44",
+      "p5-45",
+      "p5-46",
+      "p5-47",
+      "p5-51",
+      "ep-01",
+      "ep-03",
+      "ep-05",
+      "ep-06",
+      "ep-07",
+      "ep-08",
+      "ep-09",
+      "ep-10"
+    ],
+    "keyChapters": "1, 7, 12, 14, 16, 24, 28 and Epilogue",
+    "themes": [
+      "Class",
+      "Privilege",
+      "Patronage",
+      "Education",
+      "Mentorship",
+      "Friendship",
+      "Grief",
+      "Intergenerational kinship"
+    ]
+  },
+  {
+    "id": "manorama",
+    "name": "Manorama Chowdhury",
+    "displayName": "Manorama",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Manorama is Somnath's widowed sister and Amit's paternal aunt. She has managed Somnath's household since Amit's mother died giving birth to him. As a member of the wealthy Chowdhury household, she occupies a position of considerable social influence.",
+          "Her relationship with the Ganguly family is shaped by longstanding familiarity, differences in economic status and the possibility of marriage connecting the two households."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Manorama is socially conscious, pragmatic and attentive to established conventions concerning marriage and familial reputation.",
+          "Her understanding of women's welfare frequently emphasises marital security and social respectability. Although her actions can be restrictive, they also reflect the importance she attaches to stability within the family."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Manorama contributes to Deepa's estrangement by exposing her relationship with Raza. Her intervention illustrates the influence that social surveillance and communal expectations exert over women's intimate choices.",
+          "During Priya's engagement to Amit, Manorama introduces Priya to the responsibilities associated with becoming a member of the Chowdhury household. These expectations contrast with Priya's professional aspirations.",
+          "Following the attack on the Ganguly household, Manorama participates in providing shelter and support to Bina and Jamini.",
+          "In the epilogue, she collaborates with Deepa in managing household expenditure, demonstrating a capacity to accommodate changing familial arrangements. Nevertheless, her continued attempts to arrange Priya's marriage indicate that her commitment to conventional marital expectations persists."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Somnath — Brother",
+          "Amit — Nephew",
+          "Bina — Familial friendship",
+          "Priya — Nephew's former fiancée",
+          "Jamini — Nephew's wife",
+          "Deepa — Social conflict and later economic collaboration",
+          "Tapan — Grandnephew"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Manorama illustrates how patriarchal expectations can be maintained through women's participation in social and familial institutions. Her character also demonstrates that conventional attitudes need not preclude generosity, practical cooperation or adaptation.",
+          "Unlike the three protagonists, Manorama's development involves accommodation rather than a fundamental rejection of established gender conventions."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-01",
+      "p2-10",
+      "p2-22",
+      "p3-01",
+      "p3-03",
+      "p3-06",
+      "p3-09",
+      "p3-22",
+      "p3-23",
+      "p4-09",
+      "p4-12",
+      "p4-13",
+      "p4-17",
+      "p4-38",
+      "p5-03",
+      "p5-04",
+      "p5-10",
+      "p5-20",
+      "p5-22",
+      "p5-23",
+      "p5-44",
+      "p5-47",
+      "ep-03",
+      "ep-07",
+      "ep-08",
+      "ep-10"
+    ],
+    "keyChapters": "8, 11–12, 19, 23 and Epilogue",
+    "themes": [
+      "Marriage",
+      "Patriarchy",
+      "Class",
+      "Social reputation",
+      "Motherhood",
+      "Domestic authority",
+      "Gender expectations",
+      "Kinship"
+    ]
+  },
+  {
+    "id": "raza",
+    "name": "Raza",
+    "displayName": "Raza",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Raza is a Muslim physician, the nephew of Abdullah, who brought him up after his mother's death, and a professional associate of Nabakumar. His relationship with Deepa develops against the backdrop of intensifying communal tensions and political negotiations surrounding India's independence.",
+          "His medical profession connects him to the novel's recurring concern with healthcare as a form of ethical and public responsibility."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Raza is compassionate, politically engaged and committed to public service. His relationship with Deepa demonstrates a willingness to challenge communal expectations.",
+          "He recognises Deepa's creative and intellectual abilities, encouraging her musical development and supporting her participation in community healthcare initiatives.",
+          "His commitment to political integrity, however, places him in conflict with influential individuals whose interests differ from his own."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Raza assists Deepa following her banishment from the Ganguly household, helping her secure accommodation and employment.",
+          "After relocating to East Bengal, he assumes responsibilities within the Health Ministry. His work increasingly involves public healthcare, hospital inspections and vaccination campaigns.",
+          "His opposition to corruption and the imposition of Urdu reflects his commitment to accountable governance and Bengali cultural identity. These positions also contribute to political tensions involving Mamoon.",
+          "Raza dies during a medical inspection journey. Although his death is initially attributed to Hindu insurgents, Sharif's subsequent investigation raises doubts about this explanation. Mamoon's involvement remains suspected rather than conclusively established.",
+          "Raza's death leaves Deepa and Sameera vulnerable to political manipulation and coercion, fundamentally altering the direction of Deepa's narrative."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Abdullah — Maternal uncle",
+          "Deepa — Romantic partner; publicly presented as his wife",
+          "Sameera — Daughter",
+          "Nabakumar — Medical colleague",
+          "Priya — Professional encouragement",
+          "Sharif — Professional assistant and loyal associate",
+          "Mamoon — Political rival",
+          "Mujibur Rahman — Political association"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Raza embodies an understanding of national belonging that accommodates religious difference and Bengali cultural identity. His commitment to healthcare and political integrity parallels Nabakumar's ethic of public service.",
+          "His relationship with Deepa also provides a contrast to Amit's relationship with Priya: Raza actively encourages his partner's creative development, offering an alternative representation of masculinity and intimate partnership."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-05",
+      "p1-06",
+      "p1-08",
+      "p1-11",
+      "p1-12",
+      "p2-02",
+      "p2-03",
+      "p2-13",
+      "p2-14",
+      "p2-15",
+      "p2-16",
+      "p2-20",
+      "p2-21",
+      "p2-22",
+      "p2-23",
+      "p2-25",
+      "p2-26",
+      "p3-13",
+      "p3-14",
+      "p3-16",
+      "p3-26",
+      "p4-01",
+      "p4-02",
+      "p4-03",
+      "p4-04",
+      "p4-05",
+      "p4-11",
+      "p4-21",
+      "p4-22",
+      "p4-23",
+      "p4-24",
+      "p4-25",
+      "p4-26",
+      "p4-27",
+      "p4-28",
+      "p4-29",
+      "p4-37",
+      "p4-42",
+      "p4-43",
+      "p4-44",
+      "p4-45",
+      "p4-46",
+      "p4-47",
+      "p4-49",
+      "p5-31",
+      "p5-51"
+    ],
+    "keyChapters": "2–5, 8, 10, 13, 17, 20 and 22",
+    "themes": [
+      "Medicine",
+      "Interfaith relationships",
+      "Religious coexistence",
+      "Political integrity",
+      "Nationalism",
+      "Bengali identity",
+      "Masculinity",
+      "Public service",
+      "Political violence"
+    ]
+  },
+  {
+    "id": "abdullah",
+    "name": "Abdullah",
+    "displayName": "Abdullah",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Dr Abdullah is a Muslim physician, Raza's maternal uncle and caregiver and Nabakumar's longstanding professional colleague. Their charitable clinic in Calcutta establishes an important connection between the Ganguly family and the Muslim community."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": false,
+        "paragraphs": [
+          "Abdullah is professionally committed, protective and conscious of the dangers associated with communal hostility. Although his medical practice demonstrates cooperation across religious boundaries, his approach to personal relationships is also shaped by concerns about religious identity and social security.",
+          "This distinction makes him a more complex character than an uncomplicated representative of religious tolerance."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Following Nabakumar's death, Abdullah's relationship with the Ganguly family becomes strained by Bina's rejection of their longstanding association.",
+          "His intervention in Deepa and Raza's relationship demonstrates the pressures that interfaith intimacy places upon families during escalating communal conflict.",
+          "Nevertheless, Abdullah remains an important connection between the separated households. Deepa addresses her secret appeal for assistance to him when Mamoon restricts her freedom in East Bengal.",
+          "After Priya's return to India, Abdullah enables her to resume medical work at her father's clinic. His subsequent relationship with Sameera helps restore connections between the two families despite their earlier estrangement."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar — Medical colleague and friend",
+          "Raza — Nephew",
+          "Deepa — Familial connection",
+          "Priya — Professional support",
+          "Bina — Estrangement and reconciliation",
+          "Salima — Professional colleague",
+          "Sameera — Grandniece"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Abdullah's character illustrates the tension between professional solidarity and communal expectations. His continuing medical work and renewed familial connections suggest that relationships damaged by Partition can be reconstructed through care and shared responsibility."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-04",
+      "p1-05",
+      "p1-06",
+      "p1-07",
+      "p1-08",
+      "p1-11",
+      "p1-13",
+      "p2-02",
+      "p3-16",
+      "p4-01",
+      "p4-11",
+      "p4-37",
+      "p4-50",
+      "p4-51",
+      "p5-07",
+      "p5-08",
+      "p5-50",
+      "p5-51",
+      "p5-52",
+      "ep-04"
+    ],
+    "keyChapters": "1–5, 13, 18, 22, 24, 28 and Epilogue",
+    "themes": [
+      "Medicine",
+      "Religious coexistence",
+      "Religious identity",
+      "Fatherhood",
+      "Kinship",
+      "Reconciliation",
+      "Professional solidarity"
+    ]
+  },
+  {
+    "id": "mamoon",
+    "name": "Mamoon",
+    "displayName": "Mamoon",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Mamoon is a military officer whose growing political influence in East Bengal brings him into contact with Raza and Deepa. His position within the emerging political establishment provides him with access to institutional resources and considerable authority."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Mamoon is ambitious, calculating and authoritative. He demonstrates an ability to present political influence as personal generosity, cultivating dependence among those whose circumstances make them vulnerable.",
+          "His conduct suggests a desire for both political advancement and interpersonal control."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Mamoon rises through the military ranks, gaining recognition for suppressing unrest and providing security to the political leadership.",
+          "His relationship with Raza becomes increasingly antagonistic as Raza questions official accounts and challenges corruption.",
+          "Following Raza's suspicious death, Mamoon assists Deepa in securing financial support, accommodation and protection. These interventions initially appear benevolent but gradually become mechanisms of surveillance and confinement.",
+          "He uses Deepa's desire to return to India as leverage, suggesting that marriage to him could resolve her difficulties. His intention to relocate with her to Karachi further threatens her ability to escape.",
+          "Deepa's resistance exposes the coercive foundations of his apparent generosity.",
+          "Importantly, although the narrative raises suspicions concerning Mamoon's involvement in Raza's death, these suspicions should not be presented as conclusively established facts."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Raza — Political rivalry",
+          "Deepa — Coercive romantic pursuit",
+          "Sameera — Part of Deepa's vulnerable household",
+          "Sharif — Political opposition and distrust",
+          "Arshad — Conflict surrounding Deepa's escape",
+          "Jamini — Opposition during the rescue"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Mamoon embodies the intersection of patriarchal authority and political power. His conduct illustrates how institutional resources can be used to transform protection into dependence and restrict women's mobility.",
+          "He also exposes the contradiction between national independence and individual freedom: the emergence of a new nation does not necessarily guarantee liberation for its inhabitants."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-02",
+      "p4-03",
+      "p4-04",
+      "p4-24",
+      "p4-26",
+      "p4-48",
+      "p4-49",
+      "p4-50",
+      "p5-12",
+      "p5-14",
+      "p5-16",
+      "p5-17",
+      "p5-18",
+      "p5-21",
+      "p5-25",
+      "p5-29",
+      "p5-30",
+      "p5-31",
+      "p5-33"
+    ],
+    "keyChapters": "17, 20, 22 and 25–27",
+    "themes": [
+      "Political power",
+      "Patriarchy",
+      "Coercion",
+      "Corruption",
+      "Surveillance",
+      "Confinement",
+      "Marriage",
+      "Dependency"
+    ]
+  },
+  {
+    "id": "sharif",
+    "name": "Sharif",
+    "displayName": "Sharif",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Sharif is a professional associate of Raza in East Bengal. He serves as Raza's assistant during his governmental and medical responsibilities, accompanying him on official journeys.",
+          "His position provides him with knowledge of the political environment in which Raza and Deepa live."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Sharif is observant, loyal and resourceful. His conduct demonstrates a commitment to personal relationships and ethical responsibility that extends beyond his formal professional obligations.",
+          "His willingness to question official explanations distinguishes him from characters who accept political authority without scrutiny."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Following Raza's death, Sharif independently investigates the circumstances surrounding the incident. His inability to establish the existence of the insurgents blamed for Raza's death leads him to question the official explanation.",
+          "Recognising the danger posed by Mamoon's growing influence, he secretly warns Deepa and helps establish communication with her family across the border.",
+          "Sharif subsequently collaborates with Deepa, Arshad, Hamid and Amit in developing an escape plan. When circumstances disrupt the original arrangements, he participates in the revised rescue effort.",
+          "His actions demonstrate that professional loyalty can develop into a broader ethical commitment to the welfare of another person's family."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Raza — Professional loyalty",
+          "Deepa — Friendship and solidarity",
+          "Mamoon — Political distrust",
+          "Arshad — Cooperation",
+          "Pari — Secret communication",
+          "Hamid — Cross-border collaboration",
+          "Amit — Rescue coordination"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Sharif represents resistance to institutional corruption through individual ethical action. His participation in Deepa's rescue demonstrates how informal networks of trust can challenge restrictions imposed by political authorities and national borders."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-02",
+      "p4-03",
+      "p4-04",
+      "p4-23",
+      "p4-24",
+      "p4-27",
+      "p4-28",
+      "p4-45",
+      "p4-46",
+      "p4-47",
+      "p4-49",
+      "p4-51",
+      "p5-12",
+      "p5-14",
+      "p5-15",
+      "p5-19",
+      "p5-21",
+      "p5-25",
+      "p5-26",
+      "p5-30",
+      "p5-34",
+      "p5-35",
+      "p5-36",
+      "p5-38",
+      "p5-39",
+      "p5-40"
+    ],
+    "keyChapters": "17, 20, 22 and 24–28",
+    "themes": [
+      "Loyalty",
+      "Political integrity",
+      "Resistance",
+      "Solidarity",
+      "Borders",
+      "Communication",
+      "Ethical responsibility"
+    ]
+  },
+  {
+    "id": "pari",
+    "name": "Pari",
+    "displayName": "Pari",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Pari is employed as a maid in Deepa and Raza's household in Dacca. Her responsibilities bring her into close contact with Deepa's everyday life, creating a relationship that gradually extends beyond conventional domestic employment."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Pari is affectionate, dependable, courageous and resourceful. Her conduct demonstrates considerable personal loyalty, particularly when Deepa's circumstances become increasingly precarious.",
+          "Despite occupying a comparatively subordinate social position, she exercises independent judgement and makes consequential decisions."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Pari becomes an important source of companionship as Deepa adjusts to life in East Bengal. Her connections with local communities also facilitate Deepa's participation in public healthcare initiatives.",
+          "Following Raza's death, Pari helps Deepa circumvent Mamoon's surveillance. She facilitates secret communication with Sharif and assists in transmitting Deepa's appeal to Abdullah.",
+          "When Deepa prepares to escape, Pari chooses to accompany her rather than remain in Dacca. This decision transforms their relationship from one primarily defined by employment into one characterised by enduring personal solidarity.",
+          "In the epilogue, Pari remains part of the extended household in Ranipur, participating in the care of the children."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa — Domestic employment, companionship and solidarity",
+          "Sameera — Caregiving",
+          "Raza — Employer",
+          "Sharif — Cooperation and secret communication",
+          "Mamoon — Resistance to coercive authority",
+          "Pari's aunt — Familial connection",
+          "Tapan — Caregiving"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Pari's character foregrounds the often-overlooked agency of domestic workers. Her actions demonstrate that survival during Partition depends not only upon wealthy patrons or influential political figures but also upon everyday networks of care.",
+          "Her relationship with Deepa further illustrates how affection and ethical responsibility can transcend religious and socioeconomic differences."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-21",
+      "p4-27",
+      "p4-28",
+      "p4-29",
+      "p4-43",
+      "p4-46",
+      "p4-47",
+      "p4-48",
+      "p4-49",
+      "p4-50",
+      "p4-51",
+      "p5-14",
+      "p5-15",
+      "p5-16",
+      "p5-18",
+      "p5-21",
+      "p5-27",
+      "p5-28",
+      "p5-32",
+      "p5-33",
+      "p5-34",
+      "p5-35",
+      "p5-41",
+      "p5-42",
+      "ep-08"
+    ],
+    "keyChapters": "20, 22, 25, 27–28 and Epilogue",
+    "themes": [
+      "Domestic labour",
+      "Class",
+      "Care",
+      "Loyalty",
+      "Female solidarity",
+      "Religious coexistence",
+      "Migration",
+      "Agency"
+    ]
+  },
+  {
+    "id": "hamid",
+    "name": "Hamid",
+    "displayName": "Hamid",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Hamid is a Muslim boatman associated with the Ganguly family's medical practice. He is married to Fatima, whose experience of childbirth establishes an important connection between the two households.",
+          "His familiarity with Bengal's waterways becomes particularly significant as political developments divide the region."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Hamid is courageous, grateful and practically resourceful. His actions reflect an understanding of relationships grounded in reciprocity rather than religious affiliation.",
+          "His commitment to helping others is accompanied by concern for the welfare of his own family."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "When Hamid injures his hand in a boating accident, he seeks treatment from Priya. His gratitude for the assistance previously provided during Fatima's childbirth helps restore Priya's confidence in her medical abilities.",
+          "Later, when Deepa becomes trapped in East Bengal, Jamini identifies Hamid as someone capable of facilitating communication across the border.",
+          "Hamid establishes a communication route and agrees to participate in the rescue expedition despite the dangers involved. Before departing, he asks Somnath to provide for Fatima and their child should anything happen to him.",
+          "His navigational expertise becomes essential during the expedition and the difficult return journey.",
+          "Hamid's development transforms an apparently peripheral relationship between physician and patient into a consequential network of mutual assistance."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Fatima — Wife",
+          "Nabakumar — Medical assistance and gratitude",
+          "Priya — Medical care and reciprocal support",
+          "Amit — Rescue collaboration",
+          "Jamini — Trust and cooperation",
+          "Sharif — Cross-border communication",
+          "Somnath — Familial security and trust",
+          "Deepa — Cross-border solidarity"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Hamid represents reciprocity, religious coexistence and the importance of practical knowledge. His contribution to the rescue demonstrates that expertise acquired through everyday labour can become indispensable during political crises.",
+          "His relationship with the Ganguly family also establishes a connection between Nabakumar's earlier medical generosity and the solidarity that later sustains his daughters."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-03",
+      "p2-19",
+      "p5-11",
+      "p5-12",
+      "p5-19",
+      "p5-22",
+      "p5-23",
+      "p5-24",
+      "p5-25",
+      "p5-26",
+      "p5-35",
+      "p5-41",
+      "p5-42",
+      "p5-44"
+    ],
+    "keyChapters": "1, 10, 24 and 26–28",
+    "themes": [
+      "Reciprocity",
+      "Religious coexistence",
+      "Medicine",
+      "Solidarity",
+      "Borders",
+      "Mobility",
+      "Courage",
+      "Practical knowledge"
+    ]
+  },
+  {
+    "id": "fatima",
+    "name": "Fatima",
+    "displayName": "Fatima",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Fatima is Hamid's wife and a member of the Muslim community connected to the Ganguly family's medical practice.",
+          "Her experience of childbirth establishes a relationship with Nabakumar and Priya that subsequently becomes important to the novel's wider narrative of reciprocity."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Fatima receives comparatively limited individual characterisation. Her narrative significance emerges primarily through her familial relationships and the reciprocal exchange of care between her household and the Gangulys."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar and Priya provide medical assistance during Fatima's childbirth, establishing a connection between the two families.",
+          "When Priya later treats Hamid's injured hand without demanding payment, Hamid offers vegetables grown by Fatima. This exchange demonstrates how medical care can generate relationships of mutual assistance beyond conventional financial transactions.",
+          "Fatima's welfare also becomes an important consideration when Hamid agrees to participate in the expedition to rescue Deepa. His request that Somnath protect his family in his absence highlights the domestic responsibilities and personal risks underlying acts of solidarity."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Hamid — Husband",
+          "Nabakumar — Medical assistance",
+          "Priya — Medical assistance and reciprocity",
+          "Somnath — Indirect connection through familial protection"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Fatima's narrative role illustrates the importance of ordinary acts of care in sustaining relationships across religious and socioeconomic boundaries.",
+          "Her experience connects the novel's concerns with maternal healthcare, domestic labour and reciprocity. Although she receives relatively little narrative attention, her relationship with the Ganguly family contributes to the wider network of solidarity."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-03",
+      "p2-19",
+      "p5-22",
+      "p5-32"
+    ],
+    "keyChapters": "1, 10 and 26",
+    "themes": [
+      "Maternal healthcare",
+      "Motherhood",
+      "Reciprocity",
+      "Domestic labour",
+      "Religious coexistence",
+      "Kinship",
+      "Care"
+    ]
+  },
+  {
+    "id": "arthur-manchester",
+    "name": "Arthur Manchester",
+    "displayName": "Arthur Manchester",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Arthur Manchester is a medical professional whom Priya encounters during her education in America. He becomes an important figure in her professional and personal life, connecting her experiences abroad with her continuing aspirations of becoming a physician."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur is attentive, supportive and professionally encouraging. His recognition of Priya's abilities offers her a form of companionship compatible with her medical ambitions.",
+          "His relationship with Priya provides a contrast to the expectations surrounding her earlier engagement to Amit. Nevertheless, professional compatibility does not necessarily translate into emotional fulfillment."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur's relationship with Priya develops from professional companionship into romantic intimacy. His presence provides emotional support while she experiences separation from her family and receives distressing news from India.",
+          "When Priya learns of the violence experienced by her family and Jamini's impending marriage to Amit, Arthur helps secure emergency leave from the medical college.",
+          "Her prolonged absence subsequently results in the loss of her place at the institution. Although Arthur offers her the possibility of marriage, Priya declines his proposal.",
+          "Their relationship demonstrates that even a supportive romantic partnership cannot necessarily resolve the complexities of grief, attachment and personal aspiration."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Priya — Professional mentorship and romantic attachment",
+          "Faculty committee — Institutional association"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Arthur's character introduces a transnational dimension to the novel's exploration of intimacy and professional independence. His relationship with Priya offers an alternative model of masculine companionship without establishing marriage as the necessary conclusion of her development."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-07",
+      "p4-08",
+      "p4-31",
+      "p4-33",
+      "p4-34",
+      "p4-35",
+      "p4-36",
+      "p5-09",
+      "p5-13",
+      "p5-48",
+      "p5-49"
+    ],
+    "keyChapters": "18, 21, 24 and 28",
+    "themes": [
+      "Medicine",
+      "Mentorship",
+      "Education",
+      "Migration",
+      "Transnational intimacy",
+      "Marriage",
+      "Masculinity",
+      "Grief"
+    ]
+  },
+  {
+    "id": "sameera",
+    "name": "Sameera",
+    "displayName": "Sameera",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": true,
+        "paragraphs": [
+          "Sameera is the daughter of Deepa and Raza, born in East Bengal during the period of political transformation surrounding Partition.",
+          "Her Hindu and Muslim familial connections position her at the intersection of communities increasingly separated by religious and national boundaries."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Sameera's early appearances primarily concern her dependence upon adult caregivers. By the epilogue, however, she displays curiosity, affection and an emerging sense of individuality.",
+          "Her interest in chess and her attachment to members of both sides of her family suggest an upbringing that accommodates intellectual development and multiple forms of belonging."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Sameera's birth establishes a new dimension of responsibility in Deepa's life. Following Raza's death, her welfare becomes central to Deepa's resistance to Mamoon and determination to escape.",
+          "She accompanies Deepa and Pari during the rescue expedition and subsequently grows up within the extended household in Ranipur.",
+          "In the 1954 epilogue, seven-year-old Sameera plays chess with Somnath, continuing a tradition established during Priya's childhood.",
+          "Priya advocates an education that would enable Sameera to pursue a professional career. Sameera also maintains an affectionate relationship with her paternal granduncle, Abdullah, expressing a desire to visit him in Calcutta."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa — Mother",
+          "Raza — Father",
+          "Abdullah — Paternal granduncle",
+          "Bina — Maternal grandmother",
+          "Nabakumar — Maternal grandfather",
+          "Priya — Aunt and educational advocate",
+          "Jamini — Aunt",
+          "Tapan — Cousin",
+          "Somnath — Chess companion",
+          "Pari — Caregiver"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Sameera embodies the possibility of belonging across religious boundaries. Her continuing relationships with both sides of her family challenge the exclusionary understanding of identity intensified by Partition.",
+          "Her chess games with Somnath and Priya's concern for her education also establish intergenerational continuity. Through Sameera, the novel extends its concern with women's independence beyond the experiences of the three protagonists."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-29",
+      "p4-45",
+      "p4-46",
+      "p4-48",
+      "p4-50",
+      "p4-51",
+      "p5-08",
+      "p5-09",
+      "p5-12",
+      "p5-14",
+      "p5-15",
+      "p5-18",
+      "p5-19",
+      "p5-21",
+      "p5-27",
+      "p5-28",
+      "p5-29",
+      "p5-32",
+      "p5-33",
+      "p5-34",
+      "p5-35",
+      "p5-40",
+      "p5-41",
+      "p5-42",
+      "p5-51",
+      "ep-01",
+      "ep-02",
+      "ep-04",
+      "ep-06",
+      "ep-08"
+    ],
+    "keyChapters": "20, 22, 24–28 and Epilogue",
+    "themes": [
+      "Childhood",
+      "Kinship",
+      "Religious coexistence",
+      "Intergenerational continuity",
+      "Education",
+      "Belonging",
+      "Motherhood",
+      "Hope"
+    ]
+  },
+  {
+    "id": "tapan",
+    "name": "Tapan",
+    "displayName": "Tapan",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": true,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": true,
+        "paragraphs": [
+          "Tapan is the son of Jamini and Amit. He appears as a five-year-old child in the novel's 1954 epilogue, growing up within the extended Chowdhury household."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Tapan is affectionate and enthusiastic. His resemblance to Amit, particularly in his smile and temperament, is significant to Priya's perception of him.",
+          "The available narrative material does not establish a sufficiently developed individual psychology to attribute more complex motivations to him."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Tapan's narrative significance begins with Jamini's revelation of her pregnancy following Amit's death.",
+          "His presence in the epilogue connects the family's reconstructed present with its painful past. Both Tapan and Sameera affectionately address Priya as Pia-Ma, demonstrating the importance of caregiving relationships beyond biological motherhood.",
+          "Although Priya has reconciled with Jamini, Tapan's resemblance to Amit occasionally renews her longing for the life she might have shared with him."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Jamini — Mother",
+          "Amit — Father",
+          "Somnath — Paternal grandfather",
+          "Manorama — Paternal grandaunt",
+          "Bina — Maternal grandmother",
+          "Nabakumar — Maternal grandfather",
+          "Priya — Aunt and caregiver",
+          "Deepa — Aunt",
+          "Sameera — Cousin",
+          "Pari — Caregiver"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Tapan represents the coexistence of memory, grief and renewal. His resemblance to Amit preserves an emotional connection to the deceased without preventing the family from constructing a new shared life.",
+          "His relationship with Priya also complicates conventional distinctions between motherhood, auntship and familial intimacy."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "ep-02",
+      "ep-06",
+      "ep-08"
+    ],
+    "keyChapters": "Chapter 28 and Epilogue",
+    "themes": [
+      "Childhood",
+      "Memory",
+      "Grief",
+      "Motherhood",
+      "Kinship",
+      "Continuing bonds",
+      "Reconciliation",
+      "Renewal"
+    ]
+  },
+  {
+    "id": "arshad",
+    "name": "Arshad",
+    "displayName": "Arshad",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Arshad is the chauffeur employed by Deepa and Raza's household in Dacca. His responsibilities involve facilitating the family's mobility and accompanying members of the household during their journeys.",
+          "He develops an affectionate relationship with Deepa as she adjusts to her new surroundings in East Bengal."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Arshad is dependable, cooperative and resourceful. His willingness to assist Deepa in difficult circumstances demonstrates loyalty extending beyond his formal employment responsibilities.",
+          "His familiarity with local routes and transportation provides him with practical knowledge that becomes increasingly important during the narrative."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Arshad initially contributes to the stability of Deepa's domestic life in Dacca.",
+          "As Mamoon's influence increasingly restricts Deepa's freedom, Arshad becomes involved in the arrangements for her escape. Working alongside Sharif, he helps coordinate the rescue with members of Deepa's family travelling from India.",
+          "When the original escape plan fails, Arshad participates in the revised arrangements involving Jamini's substitution for Deepa during her concert.",
+          "His assistance continues during the final stages of the rescue, before Deepa bids farewell to him and Sharif.",
+          "His narrative role develops from facilitating everyday mobility to actively enabling resistance against confinement."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa — Employment, trust and solidarity",
+          "Raza — Employer",
+          "Sharif — Rescue collaboration",
+          "Pari — Household association",
+          "Nadia — Household association",
+          "Amit — Rescue collaboration",
+          "Jamini — Rescue collaboration",
+          "Sameera — Household connection and protection"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Arshad's character demonstrates the importance of practical expertise and informal networks in resisting political restrictions.",
+          "His contribution to Deepa's escape also foregrounds the agency of individuals whose social positions might otherwise render them peripheral to narratives of national independence."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-21",
+      "p4-25",
+      "p4-29",
+      "p5-19",
+      "p5-21",
+      "p5-25",
+      "p5-26",
+      "p5-27",
+      "p5-30",
+      "p5-34",
+      "p5-35",
+      "p5-36",
+      "p5-38",
+      "p5-39",
+      "p5-40"
+    ],
+    "keyChapters": "20 and 25–28",
+    "themes": [
+      "Mobility",
+      "Domestic labour",
+      "Class",
+      "Solidarity",
+      "Loyalty",
+      "Resistance",
+      "Borders",
+      "Practical knowledge"
+    ]
+  },
+  {
+    "id": "nadia",
+    "name": "Nadia",
+    "displayName": "Nadia",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Nadia is the cook employed by Deepa and Raza's household in Dacca. Alongside Pari and Arshad, she forms part of the domestic environment through which Deepa establishes a sense of familiarity and belonging in East Bengal."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Nadia is presented as part of Deepa's affectionate household relationships. However, the available narrative material provides limited insight into her individual aspirations, private motivations or personal history.",
+          "Her significance lies primarily in her contribution to the household's everyday stability."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "Nadia is associated with Deepa's adjustment to life in Dacca, her pregnancy and the birth of Sameera.",
+          "Following Raza's death, she remains part of the domestic environment within which Deepa experiences grief, financial insecurity and increasing dependence upon Mamoon.",
+          "As Deepa prepares to abandon her life in Dacca, Nadia's presence forms part of the household and established relationships that Deepa must leave behind.",
+          "Unlike Pari and Arshad, Nadia does not receive a comparably developed role in the rescue operation within the available Plot material."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Deepa — Domestic employment and companionship",
+          "Raza — Employer",
+          "Pari — Household colleague",
+          "Arshad — Household colleague",
+          "Sameera — Household connection"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Nadia's character foregrounds the domestic labour underlying the protagonists' everyday lives. Her presence reminds readers that experiences of migration, motherhood and professional achievement depend partly upon networks of often- overlooked support.",
+          "She also contributes to the representation of Dacca as a lived domestic environment rather than merely a geographical or political setting."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p4-04",
+      "p4-05",
+      "p4-21",
+      "p4-29",
+      "p4-45",
+      "p4-46",
+      "p4-47",
+      "p4-48",
+      "p5-27"
+    ],
+    "keyChapters": "20, 22 and 27",
+    "themes": [
+      "Domestic labour",
+      "Class",
+      "Care",
+      "Belonging",
+      "Migration",
+      "Household",
+      "Everyday life"
+    ]
+  },
+  {
+    "id": "salima",
+    "name": "Salima",
+    "displayName": "Salima",
+    "classification": "supporting",
+    "narrativePerspective": false,
+    "spoiler": false,
+    "aliases": [],
+    "sections": [
+      {
+        "id": "background",
+        "title": "Identity & Background",
+        "spoiler": false,
+        "paragraphs": [
+          "Salima is a nurse associated with the Calcutta clinic operated by Nabakumar and Abdullah. Her professional responsibilities place her within the network of medical practitioners connecting the Ganguly family with the Muslim community.",
+          "Her relationship with the sisters extends beyond the clinical environment."
+        ]
+      },
+      {
+        "id": "personality",
+        "title": "Personality & Motivations",
+        "spoiler": true,
+        "paragraphs": [
+          "Salima is practical, supportive and responsive to the needs of others. Her willingness to provide assistance during periods of communal violence and familial estrangement demonstrates an ethic of care that extends beyond formal professional obligations.",
+          "Her actions establish her as a reliable source of support within the novel's wider relational network."
+        ]
+      },
+      {
+        "id": "development",
+        "title": "Agency & Character Development",
+        "spoiler": true,
+        "paragraphs": [
+          "During the Calcutta riots, Salima provides clothing that helps Raza escort the Ganguly family through areas affected by communal violence.",
+          "Following Deepa's banishment from the family home, Salima provides her with accommodation arranged through Raza. This assistance enables Deepa to establish a degree of security while attempting to find employment.",
+          "Salima's support is particularly significant because Deepa's estrangement results from the religious divisions surrounding her relationship with Raza.",
+          "Later, when Priya returns to medical work at her father's former clinic, Salima remains part of its professional environment.",
+          "Her continuing presence connects the sisters' experiences of displacement, professional development and recovery with the enduring institution of the clinic."
+        ]
+      },
+      {
+        "id": "relationships",
+        "title": "Significant relationships",
+        "spoiler": true,
+        "paragraphs": [
+          "Nabakumar — Professional association",
+          "Abdullah — Professional colleague",
+          "Raza — Professional association",
+          "Deepa — Accommodation, protection and support",
+          "Priya — Professional collaboration",
+          "Bina — Assistance during communal violence"
+        ]
+      },
+      {
+        "id": "themes",
+        "title": "Thematic significance",
+        "spoiler": true,
+        "paragraphs": [
+          "Salima represents the intersection of professional care and female solidarity. Her assistance to Deepa demonstrates how women can create alternative networks of security when established familial structures become exclusionary.",
+          "Her character also reinforces the clinic's significance as a space of continuity and cooperation across religious boundaries."
+        ]
+      }
+    ],
+    "plotEventIds": [
+      "p1-12",
+      "p2-26",
+      "p3-13",
+      "p3-14",
+      "p3-16",
+      "p4-50",
+      "p5-07",
+      "p5-50",
+      "p5-51",
+      "p5-52"
+    ],
+    "keyChapters": "4, 10, 13, 24 and 28",
+    "themes": [
+      "Medicine",
+      "Nursing",
+      "Female solidarity",
+      "Religious coexistence",
+      "Professional labour",
+      "Care",
+      "Hospitality",
+      "Displacement"
+    ]
+  }
+]

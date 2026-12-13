@@ -74,17 +74,14 @@ export default function useMascotMovement(paused) {
 
     if (paused) {
       hasStarted.current = true
-      setAction('sit')
       return
     }
 
     if (reducedMotion) return
 
-    if (hasStarted.current) {
-      setAction('idle')
-    } else {
-      setAction('sleep')
-    }
+    const initialActionTimer = setTimeout(() => {
+      setAction(hasStarted.current ? 'idle' : 'sleep')
+    }, 0)
 
     let frameId
     let restTimer
@@ -254,6 +251,7 @@ export default function useMascotMovement(paused) {
     }, hasStarted.current ? 5000 : 3000)
 
     return () => {
+      clearTimeout(initialActionTimer)
       cancelAnimationFrame(frameId)
       clearTimeout(restTimer)
     }

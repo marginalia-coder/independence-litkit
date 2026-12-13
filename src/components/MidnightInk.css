@@ -1,0 +1,95 @@
+/* Optional Midnight Ink theme. Apply litkit-midnight to the content panel only. */
+.litkit-midnight {
+  --mi-panel: #111923;
+  --mi-surface: #192531;
+  --mi-border: #31414f;
+  --mi-ink: #e5e9ed;
+  --mi-muted: #9baebd;
+  --mi-accent: #83c9c4;
+  --mi-active: #233c43;
+  --mi-hover: #22313e;
+  --mi-safe-bg: #294237;
+  --mi-safe-border: #527c63;
+  --mi-safe-ink: #b9ddc0;
+  --mi-warn-bg: #432d32;
+  --mi-warn-border: #99646b;
+  --mi-warn-ink: #f0b5b5;
+  background: var(--mi-panel) !important;
+  color: var(--mi-ink) !important;
+  border-color: var(--mi-border) !important;
+  color-scheme: dark;
+}
+.litkit-midnight > h1,
+.litkit-midnight > header h1 { color: var(--mi-ink); }
+.litkit-midnight > p,
+.litkit-midnight > header p { color: var(--mi-muted); }
+.litkit-midnight > .border-t,
+.litkit-midnight > hr { border-color: var(--mi-border); }
+.litkit-midnight .plot-explorer {
+  --plot-ink: var(--mi-ink);
+  --plot-muted: var(--mi-muted);
+  --plot-border: var(--mi-border);
+  --plot-paper: var(--mi-surface);
+  --plot-accent: var(--mi-accent);
+  --plot-hover: var(--mi-hover);
+}
+.litkit-midnight .character-explorer {
+  --ce-ink: var(--mi-ink);
+  --ce-muted: var(--mi-muted);
+  --ce-border: var(--mi-border);
+  --ce-paper: var(--mi-surface);
+  --ce-accent: var(--mi-accent);
+}
+.litkit-midnight .plot-toolbar,
+.litkit-midnight .ce-filters,
+.litkit-midnight .rn-controls { background: var(--mi-surface); }
+.litkit-midnight .plot-search,
+.litkit-midnight .plot-filters select,
+.litkit-midnight .ce-search,
+.litkit-midnight .ce-category select,
+.litkit-midnight .rn-search-area input { background: var(--mi-panel); color: var(--mi-ink); }
+.litkit-midnight input::placeholder { color: var(--mi-muted); }
+.litkit-midnight .plot-mode.active,
+.litkit-midnight .ce-modes button[aria-pressed=true],
+.litkit-midnight .ce-directory button[aria-pressed=true],
+.litkit-midnight .cc-preset[aria-pressed=true] { background: var(--mi-active); border-color: var(--mi-accent); color: var(--mi-ink); }
+.litkit-midnight .ce-modes button:hover:not([aria-pressed=true]),
+.litkit-midnight .ce-directory button:hover:not([aria-pressed=true]),
+.litkit-midnight .cc-reset:hover,
+.litkit-midnight .cc-preset:hover:not([aria-pressed=true]),
+.litkit-midnight .plot-chapter-heading:hover { background: var(--mi-hover); }
+.litkit-midnight .plot-count,
+.litkit-midnight .ce-tags span,
+.litkit-midnight .ce-notice,
+.litkit-midnight .cc-table tbody th { background: var(--mi-hover); }
+.litkit-midnight .plot-chapter-heading,
+.litkit-midnight .cc-table thead th { background: var(--mi-panel); }
+.litkit-midnight .plot-part-description { color: var(--mi-muted); }
+.litkit-midnight .plot-spoiler-toggle,
+.litkit-midnight .character-explorer .ce-toolbar .ce-spoiler {
+  background: var(--mi-warn-bg); border-color: var(--mi-warn-border); color: var(--mi-warn-ink);
+}
+.litkit-midnight .plot-spoiler-toggle.protected,
+.litkit-midnight .character-explorer .ce-toolbar .ce-spoiler.protected {
+  background: var(--mi-safe-bg); border-color: var(--mi-safe-border); color: var(--mi-safe-ink);
+}
+.litkit-midnight .plot-spoiler-notice { color: var(--mi-safe-ink); }
+/* The trajectory button shares the old spoiler class but is not a spoiler toggle. */
+.litkit-midnight .character-explorer .ce-profile .ce-spoiler {
+  background: var(--mi-active); border-color: var(--mi-accent); color: var(--mi-accent);
+}
+.litkit-midnight .ce-connection button,
+.litkit-midnight .cc-table thead button,
+.litkit-midnight .rn-evidence a { color: var(--mi-accent); }
+.litkit-midnight .rn-stage { background: var(--mi-panel); }
+.litkit-midnight .rn-node text { stroke: var(--mi-panel); }
+/* Preserve transparent hit targets and relationship-type edge colours. */
+.litkit-midnight .rn-node circle[fill="#e8ddc9"] { fill: #344a5c; }
+.litkit-midnight .rn-node circle[fill="#b7986d"] { fill: #7197aa; }
+.litkit-midnight .rn-node circle[fill="#806344"] { fill: var(--mi-accent); }
+.litkit-midnight .rn-node circle[stroke="#806344"] { stroke: var(--mi-accent); }
+.litkit-midnight .rn-node:focus-visible circle:not([fill="transparent"]),
+.litkit-midnight .rn-edge line:focus-visible { stroke: var(--mi-accent); }
+.litkit-midnight :focus-visible { outline-color: var(--mi-accent); }
+.litkit-midnight ::selection { background: var(--mi-accent); color: var(--mi-panel); }
+.litkit-midnight { scrollbar-color: #526878 var(--mi-panel); }

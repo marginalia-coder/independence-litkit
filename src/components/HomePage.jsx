@@ -1,7 +1,7 @@
 
 import { useRef, useState } from 'react'
 import AuroraBackground from './AuroraBackground'
-import './ExhibitionHome.css'
+import './HomePage.css'
 
 const fragments = [
   {

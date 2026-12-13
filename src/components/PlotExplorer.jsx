@@ -1,3 +1,4 @@
+import FilterDropdown from './FilterDropdown'
 
 import { useMemo, useState } from 'react'
 import {
@@ -14,8 +15,9 @@ import {
     X
 } from 'lucide-react'
 
-import { plotParts, plotEvents } from '../data/plot'
+import { plotParts } from '../data/plot/index.js'
 import './PlotExplorer.css'
+import { getAvailablePlotEvents, getInitialPlotNavigation, getPlotEventProfiles, writeShowSpoilers } from '../utils/plotNavigation.js'
 import { searchPlotEvents } from '../utils/plotSearch'
 
 const MODES = [
@@ -68,9 +70,10 @@ function formatValue(value) {
         : value
 }
 
-function PlotEvent({ event }) {
+function PlotEvent({ event, showSpoilers, targetEventId }) {
+    const profiles = getPlotEventProfiles(event, showSpoilers)
     return (
-        <details className="plot-event">
+        <details className="plot-event" open={event.id === targetEventId || undefined}>
             <summary className="plot-event-heading">
                 <div className="plot-event-heading-content">
                     <div className="plot-event-meta">
@@ -105,11 +108,23 @@ function PlotEvent({ event }) {
             <div className="plot-event-body">
                 {event.summary}
             </div>
+            {profiles.length > 0 && (
+                <div className="plot-event-profiles">
+                    <h5>Associated characters</h5>
+                    <div className="plot-profile-links">
+                        {profiles.map(person => (
+                            <a key={person.id} href={`#/characters?character=${encodeURIComponent(person.id)}`}>
+                                {person.label}
+                            </a>
+                        ))}
+                    </div>
+                </div>
+            )}
         </details>
     )
 }
 
-function ChapterGroup({ chapter, events, expanded }) {
+function ChapterGroup({ chapter, events, expanded, showSpoilers, targetEventId }) {
     return (
         <details
             className="plot-chapter"
@@ -134,14 +149,14 @@ function ChapterGroup({ chapter, events, expanded }) {
 
             <div className="plot-chapter-events">
                 {events.map(event => (
-                    <PlotEvent key={event.id} event={event} />
+                    <PlotEvent key={event.id} event={event} showSpoilers={showSpoilers} targetEventId={targetEventId} />
                 ))}
             </div>
         </details>
     )
 }
 
-function PartGroup({ part, events, expanded }) {
+function PartGroup({ part, events, expanded, showSpoilers, targetEventId }) {
     const chapters = [...new Set(
         events.map(event => event.chapter)
     )]
@@ -192,6 +207,8 @@ function PartGroup({ part, events, expanded }) {
                             event => event.chapter === chapter
                         )}
                         expanded={expanded}
+                        showSpoilers={showSpoilers}
+                        targetEventId={targetEventId}
                     />
                 ))}
             </div>
@@ -200,16 +217,16 @@ function PartGroup({ part, events, expanded }) {
 }
 
 export default function PlotExplorer() {
-    const [mode, setMode] = useState('chronology')
+    const [initialNavigation] = useState(getInitialPlotNavigation)
+    const [mode, setMode] = useState(initialNavigation.mode)
+    const [targetEventId, setTargetEventId] = useState(initialNavigation.eventId)
     const [query, setQuery] = useState('')
-    const [character, setCharacter] = useState('')
+    const [character, setCharacter] = useState(initialNavigation.character)
     const [thread, setThread] = useState('')
-    const [hideSpoilers, setHideSpoilers] = useState(true)
+    const [hideSpoilers, setHideSpoilers] = useState(initialNavigation.hideSpoilers)
 
     const availableEvents = useMemo(() =>
-        plotEvents.filter(event =>
-            !hideSpoilers || !event.spoiler
-        ),
+        getAvailablePlotEvents(!hideSpoilers),
         [hideSpoilers]
     )
 
@@ -236,6 +253,7 @@ export default function PlotExplorer() {
         )
 
         return matchingEvents.filter(event => {
+            if (targetEventId && event.id !== targetEventId) return false
             const matchesCharacter =
                 !character || event.characters.some(
                     name =>
@@ -250,11 +268,11 @@ export default function PlotExplorer() {
 
             return matchesCharacter && matchesThread
         })
-    }, [availableEvents, query, character, thread, mode])
+    }, [availableEvents, query, character, thread, mode, targetEventId])
 
     const activeMode = MODES.find(item => item.id === mode)
 
-    const hasFilters = Boolean(query || character || thread)
+    const hasFilters = Boolean(query || character || thread || targetEventId)
 
     const awaitingSelection =
         (mode === 'characters' && !character) ||
@@ -264,19 +282,33 @@ export default function PlotExplorer() {
         if (nextMode === mode) return
 
         setMode(nextMode)
+        setTargetEventId('')
         setQuery('')
         setCharacter('')
         setThread('')
     }
 
     function clearFilters() {
+        setTargetEventId('')
         setQuery('')
         setCharacter('')
         setThread('')
     }
 
     function toggleSpoilers() {
-        setHideSpoilers(previous => !previous)
+        const nextHideSpoilers = !hideSpoilers
+        const nextEvents = getAvailablePlotEvents(!nextHideSpoilers)
+        // Clear selections that would reveal hidden narrative information.
+        if (nextHideSpoilers) {
+            if (character && !nextEvents.some(event => event.characters.some(
+                name => normalise(name) === normalise(character)
+            ))) setCharacter('')
+            if (thread && !nextEvents.some(event => event.threads.some(
+                name => normalise(name) === normalise(thread)
+            ))) setThread('')
+        }
+        writeShowSpoilers(!nextHideSpoilers)
+        setHideSpoilers(nextHideSpoilers)
     }
 
     return (
@@ -330,7 +362,7 @@ export default function PlotExplorer() {
                         value={query}
                         disabled={mode !== 'chronology'}
                         tabIndex={mode === 'chronology' ? 0 : -1}
-                        onChange={event => setQuery(event.target.value)}
+                        onChange={event => { setTargetEventId(''); setQuery(event.target.value) }}
                     />
                 </div>
 
@@ -358,57 +390,29 @@ export default function PlotExplorer() {
                 <div className="plot-filters">
 
                     {mode !== 'threads' && (
-                        <label>
-                            Character
-                            <select
-                                value={normalise(character)}
-                                onChange={event =>
-                                    setCharacter(event.target.value)
-                                }
-                            >
-                                <option value="">
-                                    {mode === 'characters'
-                                        ? 'Choose a character'
-                                        : 'All characters'}
-                                </option>
-
-                                {characters.map(name => (
-                                    <option
-                                        key={name}
-                                        value={normalise(name)}
-                                    >
-                                        {name}
-                                    </option>
-                                ))}
-                            </select>
-                        </label>
+                        <FilterDropdown
+                            label="Character"
+                            searchable
+                            value={normalise(character)}
+                            onChange={value => { setTargetEventId(''); setCharacter(value) }}
+                            options={[
+                                { value: '', label: mode === 'characters' ? 'Choose a character' : 'All characters' },
+                                ...characters.map(name => ({ value: normalise(name), label: name }))
+                            ]}
+                        />
                     )}
 
                     {mode !== 'characters' && (
-                        <label>
-                            Narrative thread
-                            <select
-                                value={normalise(thread)}
-                                onChange={event =>
-                                    setThread(event.target.value)
-                                }
-                            >
-                                <option value="">
-                                    {mode === 'threads'
-                                        ? 'Choose a narrative thread'
-                                        : 'All narrative threads'}
-                                </option>
-
-                                {threads.map(name => (
-                                    <option
-                                        key={name}
-                                        value={normalise(name)}
-                                    >
-                                        {name}
-                                    </option>
-                                ))}
-                            </select>
-                        </label>
+                        <FilterDropdown
+                            label="Narrative thread"
+                            searchable
+                            value={normalise(thread)}
+                            onChange={value => { setTargetEventId(''); setThread(value) }}
+                            options={[
+                                { value: '', label: mode === 'threads' ? 'Choose a narrative thread' : 'All narrative threads' },
+                                ...threads.map(name => ({ value: normalise(name), label: name }))
+                            ]}
+                        />
                     )}
 
                     {hasFilters && (
@@ -431,6 +435,12 @@ export default function PlotExplorer() {
                         Spoiler protection is active.
                         Events marked as spoilers are hidden.
                     </span>
+                </div>
+            )}
+
+            {targetEventId && filteredEvents.length > 0 && (
+                <div className="plot-spoiler-notice">
+                    Viewing a linked Plot event. Select Clear filters to return to the full chronology.
                 </div>
             )}
 
@@ -462,12 +472,12 @@ export default function PlotExplorer() {
 
                     {filteredEvents.length === 0 ? (
                         <div className="plot-empty">
-                            No plot events match your current filters.
+                            {targetEventId ? 'This linked event is unavailable under the current spoiler settings or does not exist. Clear filters to browse the Plot.' : 'No plot events match your current filters.'}
                         </div>
                     ) : (
                         <div
                             className="plot-parts"
-                            key={`${mode}-${query}-${character}-${thread}-${hideSpoilers}`}
+                            key={`${mode}-${query}-${character}-${thread}-${hideSpoilers}-${targetEventId}`}
                         >
                             {plotParts.map(part => {
                                 const events = filteredEvents.filter(
@@ -482,6 +492,8 @@ export default function PlotExplorer() {
                                         part={part}
                                         events={events}
                                         expanded={hasFilters}
+                                        showSpoilers={!hideSpoilers}
+                                        targetEventId={targetEventId}
                                     />
                                 )
                             })}

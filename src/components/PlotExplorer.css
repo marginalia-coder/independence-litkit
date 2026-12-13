@@ -508,3 +508,50 @@
     justify-self: end;
     grid-column: 2;
 }
+/* Cross-module character navigation */
+
+.plot-event-profiles {
+  padding: 14px 4px 20px;
+  border-top: 1px solid var(--plot-border);
+}
+
+.plot-event-profiles h5 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--plot-accent);
+}
+
+.plot-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plot-profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--plot-border);
+  border-radius: 6px;
+  background: var(--plot-hover);
+  color: var(--plot-accent);
+  font-size: 12px;
+  text-decoration: none;
+  transition: background 180ms, border-color 180ms;
+}
+
+.plot-profile-links a::after {
+  content: '↗';
+}
+
+.plot-profile-links a:hover {
+  background: var(--plot-paper);
+  border-color: var(--plot-accent);
+}
+
+.plot-profile-links a:focus-visible {
+  outline: 2px solid var(--plot-accent);
+  outline-offset: 3px;
+}

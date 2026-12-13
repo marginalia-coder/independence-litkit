@@ -1,0 +1,778 @@
+{
+  "source": {
+    "document": "Characters-updated(3).pdf",
+    "page": 26,
+    "basis": "interpretive"
+  },
+  "dimensions": [
+    {
+      "id": "aspiration",
+      "label": "Primary aspiration"
+    },
+    {
+      "id": "abilities",
+      "label": "Defining abilities"
+    },
+    {
+      "id": "constraints",
+      "label": "Principal social constraints"
+    },
+    {
+      "id": "internal-conflict",
+      "label": "Internal conflict"
+    },
+    {
+      "id": "external-conflict",
+      "label": "External conflict"
+    },
+    {
+      "id": "economic-agency",
+      "label": "Economic agency"
+    },
+    {
+      "id": "marriage",
+      "label": "Relationship with marriage"
+    },
+    {
+      "id": "partition",
+      "label": "Relationship with Partition"
+    },
+    {
+      "id": "independence",
+      "label": "Final form of independence"
+    },
+    {
+      "id": "role",
+      "label": "Narrative role"
+    },
+    {
+      "id": "theme",
+      "label": "Thematic significance"
+    }
+  ],
+  "characters": [
+    {
+      "characterId": "priya",
+      "overview": {
+        "text": "Professional independence",
+        "spoiler": true
+      },
+      "values": {
+        "aspiration": {
+          "text": "Medical qualification",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Medicine and intellectual inquiry",
+          "spoiler": false
+        },
+        "constraints": {
+          "text": "Gender discrimination",
+          "spoiler": false
+        },
+        "internal-conflict": {
+          "text": "Ambition versus attachment",
+          "spoiler": true
+        },
+        "external-conflict": {
+          "text": "Institutional exclusion",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Medical practice",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Challenges its necessity",
+          "spoiler": false
+        },
+        "partition": {
+          "text": "Interrupted education and familial separation",
+          "spoiler": true
+        },
+        "independence": {
+          "text": "Professional self-determination",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "jamini",
+      "overview": {
+        "text": "Creative and relational independence",
+        "spoiler": true
+      },
+      "values": {
+        "aspiration": {
+          "text": "Love and recognition",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Music and embroidery",
+          "spoiler": false
+        },
+        "constraints": {
+          "text": "Ableism and gender expectations",
+          "spoiler": false
+        },
+        "internal-conflict": {
+          "text": "Desire versus loyalty",
+          "spoiler": true
+        },
+        "external-conflict": {
+          "text": "Social stigma and violence",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Quilt-making enterprise",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Initially seeks fulfilment through it",
+          "spoiler": false
+        },
+        "partition": {
+          "text": "Violence, trauma and displacement",
+          "spoiler": true
+        },
+        "independence": {
+          "text": "Creative and familial reconstruction",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "deepa",
+      "overview": {
+        "text": "Personal and economic independence",
+        "spoiler": true
+      },
+      "values": {
+        "aspiration": {
+          "text": "Freedom of personal choice",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Music and commercial leadership",
+          "spoiler": false
+        },
+        "constraints": {
+          "text": "Religious divisions and patriarchy",
+          "spoiler": false
+        },
+        "internal-conflict": {
+          "text": "Freedom versus responsibility",
+          "spoiler": true
+        },
+        "external-conflict": {
+          "text": "Communal hostility and coercion",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Estate management",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Asserts freedom to choose her partner",
+          "spoiler": false
+        },
+        "partition": {
+          "text": "Cross-border migration and confinement",
+          "spoiler": true
+        },
+        "independence": {
+          "text": "Economic leadership and autonomy",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "amit",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "amit",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "The contradictions of protective masculinity",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Heir to the Chowdhury estate",
+          "spoiler": false
+        },
+        "aspiration": {
+          "text": "Romantic fulfilment and fulfilment of familial duties",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Generosity and willingness to assist others",
+          "spoiler": true
+        },
+        "internal-conflict": {
+          "text": "Personal affection versus obligation",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Inherited landowning privilege",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Affection constrained by conventional gender expectations",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Opposes communal retaliation and assists in the rescue",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "The contradictions of protective masculinity",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "nabakumar",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "nabakumar",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Ethical care across communal boundaries and the persistence of memory",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Physician and father of the three sisters",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Medical expertise and public service",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Medical practice and charitable healthcare",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Cross-communal care in a climate of political violence",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Ethical care across communal boundaries and the persistence of memory",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "bina",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "bina",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "The tension between care and control",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Mother of the three sisters and kantha embroiderer",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Embroidery and household management",
+          "spoiler": true
+        },
+        "constraints": {
+          "text": "Gender conventions and communal expectations",
+          "spoiler": true
+        },
+        "internal-conflict": {
+          "text": "Familial protection versus daughters’ autonomy",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Income from embroidered kanthas",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Loss and familial estrangement followed by reconstruction",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "The tension between care and control",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "somnath",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "somnath",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Social privilege as an enabling condition of independence",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Zamindar and businessman",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Intellectual companionship and material patronage",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Landownership and commercial resources",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Social privilege as an enabling condition of independence",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "manorama",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "manorama",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Women’s participation in maintaining and accommodating gender conventions",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Somnath’s widowed sister and Amit’s paternal aunt",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Household management and social negotiation",
+          "spoiler": true
+        },
+        "constraints": {
+          "text": "Conventions of marriage and familial reputation",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Domestic financial management and later cooperation with Deepa",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Emphasises marital security and respectability",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Women’s participation in maintaining and accommodating gender conventions",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "raza",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "raza",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Religious coexistence, ethical governance and supportive masculinity",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Physician and Abdullah’s nephew",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Medical expertise and public service",
+          "spoiler": true
+        },
+        "constraints": {
+          "text": "Communal expectations and political pressures",
+          "spoiler": true
+        },
+        "external-conflict": {
+          "text": "Opposition to corruption and linguistic imposition",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Supports Deepa’s creativity; their publicly presented marriage is not formally established",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Public healthcare and Bengali cultural identity in East Bengal",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Religious coexistence, ethical governance and supportive masculinity",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "abdullah",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "abdullah",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "The tension between communal expectations and professional solidarity",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Physician and Raza’s maternal uncle",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Medical expertise and professional cooperation",
+          "spoiler": true
+        },
+        "internal-conflict": {
+          "text": "Professional solidarity alongside concerns about communal identity",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Continuity of medical care despite familial estrangement",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "The tension between communal expectations and professional solidarity",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "mamoon",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "mamoon",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "The conversion of political authority and protection into coercion",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Military officer",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Access to political and institutional resources",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "The conversion of political authority and protection into coercion",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "sharif",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "sharif",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Individual ethical action against institutional abuse",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Raza’s professional assistant",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Administrative knowledge and confidential cooperation",
+          "spoiler": true
+        },
+        "external-conflict": {
+          "text": "Political corruption and restrictions on Deepa’s freedom",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Resistance through cross-border networks of trust",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Individual ethical action against institutional abuse",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "pari",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "pari",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "The agency of domestic workers and everyday networks of care",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Domestic worker in Deepa’s household",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Practical care and loyalty",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Domestic employment",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Care and solidarity across religious and national divisions",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "The agency of domestic workers and everyday networks of care",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "hamid",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "hamid",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Reciprocity and the value of practical knowledge",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Boatman and Fatima’s husband",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Knowledge of Bengal’s waterways",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Livelihood through boat work",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Practical assistance in the rescue across borders",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Reciprocity and the value of practical knowledge",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "fatima",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "fatima",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Maternal healthcare and reciprocal care across communal boundaries",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Hamid’s wife",
+          "spoiler": false
+        },
+        "theme": {
+          "text": "Maternal healthcare and reciprocal care across communal boundaries",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "arthur-manchester",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "arthur-manchester",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Transnational intimacy and professional compatibility without obligatory marriage",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Medical professional encountered by Priya in America",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Professional guidance and companionship",
+          "spoiler": true
+        },
+        "marriage": {
+          "text": "Offers a supportive partnership, but Priya declines his proposal",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Transnational intimacy and professional compatibility without obligatory marriage",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "sameera",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "sameera",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Intergenerational continuity and belonging across religious boundaries",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Daughter of Deepa and Raza",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Emerging intellectual curiosity and interest in chess",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Intergenerational continuity and belonging across religious boundaries",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "tapan",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "tapan",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Memory, grief and renewal through the next generation",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Son of Jamini and Amit",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Memory, grief and renewal through the next generation",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "arshad",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "arshad",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Practical expertise and the agency of socially peripheral workers",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Chauffeur in Deepa’s household",
+          "spoiler": true
+        },
+        "abilities": {
+          "text": "Local route knowledge and practical resourcefulness",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Employment as a chauffeur",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Facilitates resistance to confinement through rescue logistics",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Practical expertise and the agency of socially peripheral workers",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "nadia",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "nadia",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Domestic labour as a foundation of everyday stability",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Cook in Deepa’s household",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Domestic employment",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Domestic labour as a foundation of everyday stability",
+          "spoiler": true
+        }
+      }
+    },
+    {
+      "characterId": "salima",
+      "source": {
+        "document": "supporting.json",
+        "characterId": "salima",
+        "basis": "interpretive synthesis"
+      },
+      "overview": {
+        "text": "Professional care and female solidarity",
+        "spoiler": true
+      },
+      "values": {
+        "role": {
+          "text": "Nurse associated with the Calcutta clinic",
+          "spoiler": false
+        },
+        "abilities": {
+          "text": "Clinical care and practical assistance",
+          "spoiler": true
+        },
+        "economic-agency": {
+          "text": "Professional nursing work",
+          "spoiler": true
+        },
+        "partition": {
+          "text": "Supports the sisters amid displacement and communal divisions",
+          "spoiler": true
+        },
+        "theme": {
+          "text": "Professional care and female solidarity",
+          "spoiler": true
+        }
+      }
+    }
+  ]
+}
