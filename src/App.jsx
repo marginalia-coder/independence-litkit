@@ -9,7 +9,6 @@ import {
   Users,
   Landmark,
   Layers,
-  Feather,
   Brain,
 } from 'lucide-react'
 
@@ -44,13 +43,6 @@ const sections = [
   },
   {
     number: '05',
-    slug: 'literary-analysis',
-    title: 'Literary Analysis',
-    description: 'Explore critical perspectives and theoretical frameworks.',
-    icon: Feather,
-  },
-  {
-    number: '06',
     slug: 'test-yourself',
     title: 'Test Yourself',
     description: 'Revisit the novel through quizzes and flashcards.',

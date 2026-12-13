@@ -11,7 +11,6 @@ const CharacterExplorer = lazy(() => import('./CharacterExplorer'))
 const PlotExplorer = lazy(() => import('./PlotExplorer'))
 const HistoryTimeline = lazy(() => import('./HistoryTimeline'))
 const ThemeExplorer = lazy(() => import('./ThemeExplorer'))
-const LiteraryAnalysis = lazy(() => import('./LiteraryAnalysis'))
 const RevisionCentre = lazy(() => import('./RevisionCentre'))
 
 export default function SectionPage({ section, onBack }) {
@@ -82,8 +81,6 @@ export default function SectionPage({ section, onBack }) {
           ) : section.number === '04' ? (
             <ThemeExplorer />
           ) : section.number === '05' ? (
-            <LiteraryAnalysis />
-          ) : section.number === '06' ? (
             <RevisionCentre />
           ) : (
             <div className="bg-[#fffaf1] border border-[#dfd2bf] rounded-lg p-12 text-center">

@@ -81,6 +81,32 @@ function run() {
     if (r.overview) spoiler(r.overview,`${r.characterId} overview`)
     for (const [id,v] of Object.entries(r.values || {})) { entries++; check(dimensionIds.has(id),`${r.characterId}: unknown dimension ${id}`); spoiler(v,`${r.characterId}/${id}`); check(text(v.text),`${r.characterId}/${id}: empty text`) }
   }
+  const themes = array(load('themes.json'), 'Themes')
+  unique(themes.map(t => t.id), 'Theme IDs')
+  let themeCharacters = 0, themeEvents = 0, motifs = 0, questions = 0
+  for (const t of themes) {
+    const label = `Theme ${t.id}`
+    check(text(t.title) && text(t.overview), `${label}: missing title/overview`)
+    const chars = array(t.characterIds, `${label} characterIds`)
+    unique(chars, `${label} characterIds`)
+    for (const id of chars) check(personIds.has(id), `${label}: unknown character ${id}`)
+    const links = array(t.plotEventIds, `${label} plotEventIds`)
+    unique(links, `${label} plotEventIds`)
+    references(links, `${label} plotEventIds`)
+    const motifList = array(t.motifs, `${label} motifs`)
+    const questionList = array(t.discussionQuestions, `${label} discussionQuestions`)
+    for (const [name, values] of [['motifs', motifList], ['discussion questions', questionList]]) {
+      check(values.length > 0, `${label}: empty ${name}`)
+      for (const value of values) check(text(value), `${label}: invalid ${name} text`)
+      check(new Set(values.map(normalise)).size === values.length, `${label}: duplicate ${name}`)
+    }
+    themeCharacters += chars.length; themeEvents += links.length
+    motifs += motifList.length; questions += questionList.length
+  }
+  for (const [label, actual, expected] of [['Themes', themes.length, 8], ['Theme character associations', themeCharacters, 49], ['Theme Plot associations', themeEvents, 40], ['Theme motifs', motifs, 32], ['Theme discussion questions', questions, 24]]) {
+    log.log(`${label}: ${actual} (baseline ${expected})`)
+    warn(actual === expected, `${label}: baseline changed`)
+  }
   const counts = [['Plot events',events.length,189],['Character profiles',people.length,66],['Relationship edges',edges.length,142],['Relationship attributes',attributes,164],['Relationship developments',developments,13],['Comparison characters',rows.length,21],['Comparison entries',entries,111],['Comparison dimensions',dimensions.length,11]]
   for (const [label,actual,expected] of counts) { log.log(`${label}: ${actual} (baseline ${expected})`); warn(actual===expected,`${label}: baseline changed`) }
 }

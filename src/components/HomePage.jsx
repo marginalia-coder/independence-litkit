@@ -6,37 +6,37 @@ import './HomePage.css'
 const fragments = [
   {
     number: '01',
+    slug: 'plot',
     title: 'Plot',
     subtitle: 'A world interrupted',
   },
   {
     number: '02',
+    slug: 'characters',
     title: 'Characters',
     subtitle: 'Three lives, three freedoms',
   },
   {
     number: '03',
+    slug: 'history',
     title: 'History',
     subtitle: 'A nation divided',
   },
   {
     number: '04',
+    slug: 'themes',
     title: 'Themes',
     subtitle: 'Threads of belonging',
   },
   {
     number: '05',
-    title: 'Literary Analysis',
-    subtitle: 'Ways of reading',
-  },
-  {
-    number: '06',
+    slug: 'test-yourself',
     title: 'Test Yourself',
     subtitle: 'Reassemble the fragments',
   },
 ]
 
-export default function ExhibitionHome({
+export default function HomePage({
   sections,
   onSelect,
 }) {
@@ -92,7 +92,7 @@ export default function ExhibitionHome({
     const fragment = fragments[index]
 
     const section = sections.find(
-      item => item.number === fragment.number
+      item => item.slug === fragment.slug
     )
 
     if (section) {
@@ -133,10 +133,6 @@ export default function ExhibitionHome({
           <h1 className="metallic-text hero-metal">
             Independence
           </h1>
-
-          <p className="exhibition-tagline metallic-text">
-            Three sisters. A world divided.
-          </p>
         </div>
 
         <nav
@@ -146,7 +142,7 @@ export default function ExhibitionHome({
           {fragments.map((fragment, index) => (
             <button
               type="button"
-              key={fragment.number}
+              key={fragment.slug}
               className={
                 `exhibition-fragment fragment-${fragment.number}` +
                 (active === index ? ' is-active' : '')
@@ -169,17 +165,6 @@ export default function ExhibitionHome({
             </button>
           ))}
         </nav>
-      </div>
-
-      <div className="exhibition-footer">
-        <p
-          className="exhibition-hint"
-          aria-live="polite"
-        >
-          {active === -1
-            ? 'Explore without a fixed path'
-            : fragments[active].subtitle}
-        </p>
       </div>
     </main>
   )
