@@ -1,0 +1,393 @@
+[
+  {
+    "id": "first-partition-of-bengal",
+    "period": "16 October 1905",
+    "group": "The historical background",
+    "title": "First Partition of Bengal",
+    "description": "The British colonial administration under Lord Curzon divided Bengal, creating the province of Eastern Bengal and Assam. The decision provoked considerable opposition, including the Swadeshi movement, although reactions varied among Bengal's communities.",
+    "connection": "Establishes an earlier history of territorial division, political mobilisation and contested Bengali identity.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-01"
+    ],
+    "plotEventIds": [],
+    "characterIds": [],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "annulment-of-bengal-s-partition",
+    "period": "12 December 1911",
+    "group": "The historical background",
+    "title": "Annulment of Bengal's Partition",
+    "description": "Following sustained political opposition, the British government announced the reversal of Bengal's division. The new arrangement took effect in 1912. Political and religious groups responded differently.",
+    "connection": "Demonstrates that Bengal's territorial and political identity had been contested long before 1947.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-02"
+    ],
+    "plotEventIds": [],
+    "characterIds": [],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "lahore-resolution",
+    "period": "March 1940",
+    "group": "The historical background",
+    "title": "Lahore Resolution",
+    "description": "The All-India Muslim League adopted a resolution proposing independent political entities in Muslim-majority regions of British India. Bengal's political leadership played an important role in this development. The resolution became a major milestone in the movement for Pakistan.",
+    "connection": "Provides background to the competing visions of national independence and religious belonging.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-23"
+    ],
+    "plotEventIds": [
+      "p1-05",
+      "p1-06"
+    ],
+    "characterIds": [
+      "muhammad-ali-jinnah",
+      "raza"
+    ],
+    "themeIds": [
+      "independence",
+      "religion"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "quit-india-movement",
+    "period": "August 1942",
+    "group": "The historical background",
+    "title": "Quit India Movement",
+    "description": "During the Second World War, the Indian National Congress demanded an end to British rule. The colonial government's arrest of nationalist leaders was followed by widespread protests and repression.",
+    "connection": "Establishes the atmosphere of anti-colonial resistance preceding the events of the narrative.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-03"
+    ],
+    "plotEventIds": [],
+    "characterIds": [],
+    "themeIds": [
+      "independence"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "bengal-famine",
+    "period": "1943",
+    "group": "The historical background",
+    "title": "Bengal Famine",
+    "description": "Bengal experienced a devastating famine during the Second World War. Wartime disruption, failures of colonial administration, rising food prices and unequal access to essential supplies contributed to widespread suffering.",
+    "connection": "Provides socioeconomic background to questions of poverty, medical care and vulnerability.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-04"
+    ],
+    "plotEventIds": [
+      "p1-04"
+    ],
+    "characterIds": [
+      "nabakumar",
+      "abdullah"
+    ],
+    "themeIds": [
+      "care"
+    ],
+    "relationshipType": "direct"
+  },
+  {
+    "id": "cabinet-mission",
+    "period": "March–May 1946",
+    "group": "The road to Partition",
+    "title": "Cabinet Mission",
+    "description": "British ministers travelled to India to negotiate the country's constitutional future. Their proposals sought to preserve an Indian union while accommodating demands for regional autonomy. Disagreements between political leaders prevented a lasting settlement.",
+    "connection": "Explains why the form of independence remained uncertain even as British withdrawal approached.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-05",
+      "source-06"
+    ],
+    "plotEventIds": [
+      "p3-07"
+    ],
+    "characterIds": [
+      "mahatma-gandhi",
+      "jawaharlal-nehru"
+    ],
+    "themeIds": [
+      "independence"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "direct-action-day",
+    "period": "16 August 1946",
+    "group": "The road to Partition",
+    "title": "Direct Action Day",
+    "description": "The Muslim League called for political mobilisation in support of its demand for Pakistan. Severe communal violence erupted in Calcutta, involving attacks against Hindu and Muslim communities.",
+    "connection": "Provides essential historical context for the disruption of ordinary family life and the communal conflict depicted in the narrative.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-07"
+    ],
+    "plotEventIds": [
+      "p1-10",
+      "p1-11",
+      "p1-12",
+      "p1-13"
+    ],
+    "characterIds": [
+      "nabakumar",
+      "bina",
+      "priya",
+      "deepa",
+      "jamini"
+    ],
+    "themeIds": [
+      "religion",
+      "resilience"
+    ],
+    "relationshipType": "direct"
+  },
+  {
+    "id": "noakhali-violence",
+    "period": "October 1946",
+    "group": "The road to Partition",
+    "title": "Noakhali Violence",
+    "description": "Communal violence spread through parts of eastern Bengal, particularly Noakhali. Hindu communities experienced attacks and displacement. Historical research also documents ties of trust and cooperation between Hindu and Muslim neighbours that persisted despite violence and displacement.",
+    "connection": "Contextualises both religious insecurity and acts of solidarity across communal boundaries.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-08",
+      "source-09"
+    ],
+    "plotEventIds": [
+      "p3-19",
+      "p3-20"
+    ],
+    "characterIds": [
+      "mahendra",
+      "bela",
+      "amit"
+    ],
+    "themeIds": [
+      "religion",
+      "partition"
+    ],
+    "relationshipType": "direct"
+  },
+  {
+    "id": "gandhi-s-peace-mission",
+    "period": "November 1946–March 1947",
+    "group": "The road to Partition",
+    "title": "Gandhi's Peace Mission",
+    "description": "Following the violence in Noakhali, Mahatma Gandhi travelled through the affected region, advocating nonviolence and reconciliation between Hindu and Muslim communities.",
+    "connection": "Provides historical context for resistance to communal hatred and the ethical importance of protecting others.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-10",
+      "source-11"
+    ],
+    "plotEventIds": [
+      "p3-07",
+      "p3-20"
+    ],
+    "characterIds": [
+      "mahatma-gandhi"
+    ],
+    "themeIds": [
+      "religion",
+      "care"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "the-united-bengal-proposal",
+    "period": "April–June 1947",
+    "group": "The road to Partition",
+    "title": "The United Bengal Proposal",
+    "description": "Political leaders including Huseyn Shaheed Suhrawardy and Sarat Chandra Bose advocated an independent, undivided Bengal as an alternative to Partition. The proposal failed to secure sufficient political support.",
+    "connection": "Demonstrates that the division of Bengal was neither universally desired nor the only political future imagined by its inhabitants.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-12",
+      "source-13"
+    ],
+    "plotEventIds": [],
+    "characterIds": [
+      "huseyn-shaheed-suhrawardy"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "announcement-of-the-partition-plan",
+    "period": "3 June 1947",
+    "group": "Independence and Partition",
+    "title": "Announcement of the Partition Plan",
+    "description": "Lord Mountbatten announced a plan for British withdrawal and the creation of separate Indian and Pakistani states. The plan established procedures through which Bengal and Punjab could be divided.",
+    "connection": "Explains how uncertainty about the country's political future increasingly became uncertainty about people's homes and communities.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-14"
+    ],
+    "plotEventIds": [
+      "p4-09"
+    ],
+    "characterIds": [
+      "jawaharlal-nehru",
+      "muhammad-ali-jinnah"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "indian-independence-act",
+    "period": "18 July 1947",
+    "group": "Independence and Partition",
+    "title": "Indian Independence Act",
+    "description": "The British Parliament's Indian Independence Act received royal assent. It established the legal framework for the creation of the independent dominions of India and Pakistan.",
+    "connection": "Provides an important contrast between independence as a legal and political achievement and freedom as an individual experience.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-15"
+    ],
+    "plotEventIds": [],
+    "characterIds": [],
+    "themeIds": [
+      "independence"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "independence-and-partition",
+    "period": "14–15 August 1947",
+    "group": "Independence and Partition",
+    "title": "Independence and Partition",
+    "description": "British rule ended on 15 August 1947, the legal date for both dominions. Pakistan marks independence on 14 August and India on 15 August. Bengal was divided into West Bengal (India) and East Bengal (Pakistan).",
+    "connection": "Establishes the central historical tension between national liberation and the personal losses associated with Partition.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-14",
+      "source-16",
+      "source-15"
+    ],
+    "plotEventIds": [
+      "p4-12",
+      "p4-13",
+      "p4-30",
+      "p4-37"
+    ],
+    "characterIds": [
+      "jamini",
+      "priya",
+      "jawaharlal-nehru"
+    ],
+    "themeIds": [
+      "independence",
+      "partition"
+    ],
+    "relationshipType": "direct"
+  },
+  {
+    "id": "publication-of-the-radcliffe-award",
+    "period": "17 August 1947",
+    "group": "Independence and Partition",
+    "title": "Publication of the Radcliffe Award",
+    "description": "The boundary decisions for Bengal and Punjab were made public after independence. The new borders divided regions with longstanding economic, cultural and familial connections.",
+    "connection": "Explains how newly established international boundaries could transform familiar places into foreign territory and complicate personal relationships.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-14"
+    ],
+    "plotEventIds": [
+      "p4-02",
+      "p5-24"
+    ],
+    "characterIds": [
+      "hamid"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "migration-across-bengal",
+    "period": "1947 onwards",
+    "group": "Living with Partition",
+    "title": "Migration across Bengal",
+    "description": "Hindu and Muslim populations crossed Bengal's new international border in different directions. Migration continued over subsequent years, shaped by insecurity, economic circumstances, family connections and individual decisions.",
+    "connection": "Contextualises the experiences of displacement, separation, home and belonging.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-17",
+      "source-18"
+    ],
+    "plotEventIds": [
+      "p4-03",
+      "p4-09",
+      "p5-06"
+    ],
+    "characterIds": [
+      "deepa",
+      "banno"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "mixed"
+  },
+  {
+    "id": "renewed-displacement",
+    "period": "Early 1950",
+    "group": "Living with Partition",
+    "title": "Renewed Displacement",
+    "description": "Renewed communal tensions and violence in East and West Bengal prompted further migration. Displaced populations faced difficulties securing housing, employment, food, education and rehabilitation.",
+    "connection": "Demonstrates that surviving Partition also involved the long-term challenge of rebuilding everyday life.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-19",
+      "source-20"
+    ],
+    "plotEventIds": [],
+    "characterIds": [],
+    "themeIds": [
+      "partition",
+      "resilience"
+    ],
+    "relationshipType": "background"
+  },
+  {
+    "id": "nehru-liaquat-pact",
+    "period": "8 April 1950",
+    "group": "Living with Partition",
+    "title": "Nehru–Liaquat Pact",
+    "description": "Indian Prime Minister Jawaharlal Nehru and Pakistani Prime Minister Liaquat Ali Khan concluded an agreement intended to protect minority communities, restore confidence and address problems arising from communal violence and displacement.",
+    "connection": "Highlights the continuing political and humanitarian consequences of Partition after formal independence.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-21",
+      "source-22"
+    ],
+    "plotEventIds": [],
+    "characterIds": [
+      "jawaharlal-nehru"
+    ],
+    "themeIds": [
+      "partition",
+      "religion"
+    ],
+    "relationshipType": "background"
+  }
+]

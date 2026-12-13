@@ -1,0 +1,259 @@
+[
+  {
+    "id": "the-british-raj",
+    "title": "The British Raj",
+    "subtitle": "Colonial rule · 1858–1947",
+    "description": "The British Raj refers to the period of direct British Crown rule over India, beginning in 1858 after the administration of the East India Company ended. British authorities controlled the subcontinent through colonial institutions, while numerous princely states retained varying degrees of internal autonomy under British supremacy. The struggle to end this political system developed into a wider movement for national independence. British rule ended in 1947 with the establishment of India and Pakistan as independent dominions.",
+    "connection": "Understanding colonial rule helps readers distinguish the struggle for national freedom from the sisters' individual struggles for independence.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-24",
+      "source-25"
+    ],
+    "plotEventIds": [
+      "p1-06",
+      "p4-37"
+    ],
+    "characterIds": [
+      "mahatma-gandhi"
+    ],
+    "themeIds": [
+      "independence"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "indian-nationalism",
+    "title": "Indian nationalism",
+    "subtitle": "Political resistance · National freedom",
+    "description": "Indian nationalism encompassed diverse movements seeking political self-determination and an end to colonial rule. These movements employed different methods, including constitutional negotiation, economic boycotts, civil disobedience and revolutionary resistance. Bengal became an important centre of nationalist mobilisation, particularly through the Swadeshi movement that emerged in opposition to its partition in 1905. Although nationalist organisations shared opposition to colonial rule, their visions of an independent country's political structure and national identity were not always compatible.",
+    "connection": "Provides background for understanding political commitment, patriotism and competing interpretations of freedom.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-01",
+      "source-26"
+    ],
+    "plotEventIds": [
+      "p1-06",
+      "p1-07",
+      "p3-07"
+    ],
+    "characterIds": [
+      "nabakumar",
+      "mahatma-gandhi"
+    ],
+    "themeIds": [
+      "independence"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "congress-and-the-muslim-league",
+    "title": "Congress and the Muslim League",
+    "subtitle": "Political organisations · Competing visions",
+    "description": "Founded in 1885, the Indian National Congress became a major organisation in the struggle against British rule. The All-India Muslim League, founded in Dhaka in 1906, emerged as an organisation representing Muslim political interests. By the 1940s, negotiations increasingly centred on disagreements concerning political representation, constitutional safeguards and the demand for Pakistan. Neither organisation represented a completely uniform religious community. Political loyalties and opinions about Partition varied within both Hindu and Muslim populations.",
+    "connection": "Helps explain the political disagreements surrounding the characters without reducing every individual to their religious identity.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-27",
+      "source-26"
+    ],
+    "plotEventIds": [
+      "p1-05",
+      "p3-07",
+      "p3-14"
+    ],
+    "characterIds": [
+      "raza",
+      "mahatma-gandhi",
+      "jawaharlal-nehru",
+      "muhammad-ali-jinnah"
+    ],
+    "themeIds": [
+      "religion"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "the-two-nation-theory",
+    "title": "The two-nation theory",
+    "subtitle": "National identity · Political ideology",
+    "description": "The two-nation theory was a political argument that Hindus and Muslims constituted distinct nations with separate political interests. Under Muhammad Ali Jinnah's leadership, the Muslim League increasingly advocated Muslim political self-determination. The Lahore Resolution of 1940 became an important milestone in the movement that eventually led to Pakistan. However, the proposition that religious identity should determine nationhood was contested. Alternative visions of independence and political organisation continued to exist.",
+    "connection": "Provides context for exploring the tensions between religious identity, personal relationships and national belonging.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-27",
+      "source-28"
+    ],
+    "plotEventIds": [
+      "p1-05",
+      "p3-15",
+      "p4-42"
+    ],
+    "characterIds": [
+      "muhammad-ali-jinnah",
+      "raza"
+    ],
+    "themeIds": [
+      "religion"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "communalism",
+    "title": "Communalism",
+    "subtitle": "Religious identity · Political mobilisation",
+    "description": "In South Asian historical discussions, communalism commonly refers to political and social attitudes that treat religious communities as groups with distinct, and sometimes opposing, collective interests. In colonial Bengal, political representation and competition for power contributed to the increasing significance of religious affiliations. These divisions interacted with existing social and economic inequalities. Communalism should not be confused with religious belief itself. Religious devotion does not necessarily entail hostility towards other communities.",
+    "connection": "Helps distinguish personal faith from the political mobilisation of religious identity and the communal hostility depicted in the narrative.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-28",
+      "source-29"
+    ],
+    "plotEventIds": [
+      "p2-12",
+      "p2-14",
+      "p3-19"
+    ],
+    "characterIds": [
+      "deepa",
+      "mahendra"
+    ],
+    "themeIds": [
+      "religion"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "partition-and-the-radcliffe-line",
+    "title": "Partition and the Radcliffe Line",
+    "subtitle": "Territorial division · International borders",
+    "description": "The Partition of British India in 1947 established India and Pakistan as separate independent states. Bengal and Punjab were divided between them. Boundary commissions chaired by the British lawyer Sir Cyril Radcliffe were responsible for determining the new territorial boundaries. Their decisions were publicly announced on 17 August 1947, after the independence celebrations. The division separated communities with longstanding social, cultural and economic connections. In Bengal, places that had previously belonged to the same province became separated by an international border.",
+    "connection": "Explains how political boundaries transform the characters' relationships with familiar places, communities and people.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-14",
+      "source-28"
+    ],
+    "plotEventIds": [
+      "p4-02",
+      "p5-24"
+    ],
+    "characterIds": [
+      "hamid",
+      "deepa"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "bengali-identity",
+    "title": "Bengali identity",
+    "subtitle": "Language · Culture · Regional belonging",
+    "description": "Bengali identity extends beyond religious and national boundaries. Language, literature, music and regional cultural traditions have provided connections between different communities across Bengal. These shared traditions coexist with differences in religion, caste, class and political affiliation. Bengali identity has therefore never been entirely uniform. The Partition of 1947 introduced an international boundary across this cultural region, complicating the relationship between regional belonging and national identity.",
+    "connection": "Helps readers understand why cultural attachment to Bengal can remain significant despite religious differences and political borders.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-30",
+      "source-31"
+    ],
+    "plotEventIds": [
+      "p3-28",
+      "p4-26",
+      "p4-42"
+    ],
+    "characterIds": [
+      "rabindranath-tagore",
+      "kazi-nazrul-islam",
+      "sheikh-mujibur-rahman",
+      "raza"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "refugees-and-displacement",
+    "title": "Refugees and displacement",
+    "subtitle": "Migration · Resettlement · Home",
+    "description": "Partition forced many people to leave their homes because of violence, insecurity and changing political circumstances. In Bengal, migration was not confined to the immediate aftermath of independence. People continued crossing the new borders over subsequent years. Others remained in their original communities. Migration decisions were influenced by available resources, family connections, social position and personal circumstances. Refugees also faced challenges associated with resettlement, economic security and establishing their place within newly independent countries.",
+    "connection": "Provides historical context for the experiences of displacement, separation, survival and rebuilding a sense of home.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-17",
+      "source-32",
+      "source-33"
+    ],
+    "plotEventIds": [
+      "p4-03",
+      "p4-09",
+      "p5-06"
+    ],
+    "characterIds": [
+      "deepa",
+      "banno"
+    ],
+    "themeIds": [
+      "partition"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "women-and-partition",
+    "title": "Women and Partition",
+    "subtitle": "Gender · Violence · Agency",
+    "description": "Women's experiences of Partition included gender-specific forms of violence, displacement and insecurity. Their experiences were also shaped by family expectations, economic circumstances and social position. In post-Partition Bengal, women encountered difficulties associated with employment, shelter and rehabilitation. Government policies could disadvantage women who were unmarried, widowed or without recognised family support. However, women were not simply passive victims. Historical scholarship also examines their efforts to secure livelihoods, rebuild families and negotiate the institutions responsible for refugee rehabilitation.",
+    "connection": "Contextualises the decision to explore independence and Partition through the lives of three women.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-34",
+      "source-35",
+      "source-36"
+    ],
+    "plotEventIds": [
+      "p4-16",
+      "p4-18",
+      "p5-06"
+    ],
+    "characterIds": [
+      "jamini",
+      "bina",
+      "banno"
+    ],
+    "themeIds": [
+      "gender"
+    ],
+    "relationshipType": "context"
+  },
+  {
+    "id": "religious-coexistence",
+    "title": "Religious coexistence",
+    "subtitle": "Shared traditions · Solidarity · Community",
+    "description": "Although communal violence is central to the history of Partition, it does not represent the entirety of Hindu–Muslim relations in Bengal. Shared cultural practices and everyday relationships continued alongside religious differences. Bengal's Baul musical tradition, for example, draws upon several religious and spiritual traditions. Historical research on Noakhali also documents relationships of trust and cooperation between Hindu and Muslim neighbours that persisted despite violence and displacement. Recognising these experiences helps avoid portraying religious communities as inherently antagonistic or Bengal's past as uniformly harmonious.",
+    "connection": "Provides historical grounding for the novel's exploration of solidarity, friendship and human relationships across religious boundaries.",
+    "connectionSpoiler": false,
+    "sourceIds": [
+      "source-37",
+      "source-09"
+    ],
+    "plotEventIds": [
+      "p1-03",
+      "p2-19",
+      "p3-20",
+      "p5-07"
+    ],
+    "characterIds": [
+      "nabakumar",
+      "abdullah",
+      "hamid"
+    ],
+    "themeIds": [
+      "religion",
+      "care"
+    ],
+    "relationshipType": "context"
+  }
+]
