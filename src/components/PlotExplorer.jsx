@@ -1,3 +1,4 @@
+import HistoryLinks from './HistoryLinks.jsx'
 import { getThemesForEvent } from '../utils/themeNavigation.js'
 import './ThemeLinks.css'
 import FilterDropdown from './FilterDropdown'
@@ -131,6 +132,7 @@ function PlotEvent({ event, showSpoilers, targetEventId }) {
                     </div>
                 </div>
             )}
+            <HistoryLinks kind="event" id={event.id} showSpoilers={showSpoilers} className="plot-event-profiles" heading="h5" />
         </details>
     )
 }
@@ -204,7 +206,7 @@ function PartGroup({ part, events, expanded, showSpoilers, targetEventId }) {
                     </p>
                 )}
 
-                {part.description && (
+                {(showSpoilers || part.id === 'part1') && part.description && (
                     <p className="plot-part-description">
                         {part.description}
                     </p>

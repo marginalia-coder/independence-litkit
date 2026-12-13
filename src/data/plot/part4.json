@@ -13,7 +13,7 @@
       "location": "CALCUTTA",
       "title": "Deepa prepares to leave for Dacca",
       "summary": "On the night before her departure, Deepa rereads letters from Priya and Jamini. Priya describes her journey to America, the assistance she received from Marianne and her experiences at medical college. Jamini reports the family's commercial progress but has been unable to persuade Bina to meet Deepa. Fearing that correspondence with her Hindu sisters could compromise Raza's position, Deepa prepares farewell letters for Abdullah to send under a false sender's name.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",
@@ -78,7 +78,7 @@
       "location": "DACCA",
       "title": "Adjusting to unfamiliar social expectations",
       "summary": "During their first meal in Dacca, Deepa becomes uncomfortable dining with Mamoon and Sharif. She withdraws and returns wearing her burkha. Raza explains her behaviour through her supposedly conservative upbringing, which Mamoon approves of. Deepa begins negotiating the expectations attached to her public identity as Aliya Begum.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",
@@ -159,7 +159,7 @@
       "location": "WOMAN'S HOSPITAL, PHILADELPHIA",
       "title": "Priya assists in a caesarean delivery",
       "summary": "When Dr. Manchester asks for a volunteer to assist during a caesarean delivery, Priya steps forward. Drawing on her experience assisting Nabakumar in Ranipur, she successfully participates in the procedure and earns the respect of her classmates. Afterwards, she tells Dr. Manchester about her father's medical work and death.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Priya",
         "Arthur Manchester",
@@ -427,7 +427,7 @@
       "location": "DACCA",
       "title": "Deepa grows accustomed to life in East Bengal",
       "summary": "As her pregnancy progresses, Deepa develops affectionate relationships with her maid Pari, the cook Nadia and the chauffeur Arshad. Accompanied by members of her household, she explores Dacca and discovers that she enjoys its quieter atmosphere. Although concerned about reports of Partition violence, she attempts to concentrate on her pregnancy and domestic life.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",
@@ -449,7 +449,7 @@
       "location": "DACCA",
       "title": "Deepa discovers her singing abilities",
       "summary": "Away from the restrictions she experienced while living with Jamini, Deepa begins singing regularly and develops an appreciation for the compositions of Kazi Nazrul Islam. Raza is impressed by her voice and suggests that she consider performing on the radio. Although Deepa initially dismisses the idea because of her pregnancy, his encouragement increases her confidence.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",
@@ -551,7 +551,7 @@
       "location": "KORAIL BASTI, DACCA",
       "title": "Deepa participates in community healthcare",
       "summary": "Accompanied by Pari, Deepa visits an impoverished neighbourhood to encourage women to have themselves and their children vaccinated. Her pregnancy helps establish a connection with the women, who discuss their own experiences and concerns. Deepa attempts to overcome their reluctance by explaining the importance of preventive healthcare.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Pari",
@@ -573,7 +573,7 @@
       "location": "KORAIL BASTI, DACCA",
       "title": "The vaccination campaign succeeds",
       "summary": "Pari and her aunt volunteer to receive vaccinations, encouraging other residents to participate. The campaign attracts enough people to exhaust its medical supplies. Deepa promises to return but subsequently experiences pregnancy-related pain and is placed on strict bed rest. Raza continues the campaign without her.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",
@@ -637,7 +637,7 @@
       "location": "PHILADELPHIA",
       "title": "Priya grows closer to Arthur Manchester",
       "summary": "Dr. Manchester invites Priya to dinner at a local restaurant run by Charley, whose daughter's life he previously saved. During their conversation, he asks Priya to call him Arthur and shares how his own father inspired his medical career. Priya speaks about her family, her ambitions and the circumstances of Nabakumar's death. Arthur's sympathetic response allows her to express her grief.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Priya",
         "Arthur Manchester",
@@ -907,7 +907,7 @@
       "location": "DACCA",
       "title": "Deepa performs before a live audience",
       "summary": "Members of the Muslim League invite Deepa to perform at a celebration honouring Suhrawardy. She initially resists because his name recalls the Calcutta riots and Nabakumar's death. Raza persuades her to accept, explaining that refusal could have political consequences for him. Despite her apprehension, Deepa discovers that she enjoys performing before an appreciative audience.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Raza",

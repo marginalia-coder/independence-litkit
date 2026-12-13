@@ -1,3 +1,4 @@
+import HistoryLinks from './HistoryLinks.jsx'
 import { getThemesForCharacter } from '../utils/themeNavigation.js'
 import './ThemeLinks.css'
 import FilterDropdown from './FilterDropdown'
@@ -154,6 +155,7 @@ export default function CharacterExplorer() {
                     </div>
                   </section>
                 )}
+                <HistoryLinks kind="character" id={selected.id} showSpoilers={showSpoilers} className="ce-profile-section" />
                 {showSpoilers && !!selected.themes?.length && <section className="ce-profile-section"><h3>Additional thematic notes</h3><div className="ce-tags">{selected.themes.map((theme, i) => <span key={i}>{theme}</span>)}</div></section>}
                 <section className="ce-profile-section">
                   <h3>Structured relationships</h3>

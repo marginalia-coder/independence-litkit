@@ -1,0 +1,145 @@
+{
+  "views": [
+    {
+      "id": "before-partition",
+      "title": "Before Partition — The Indian subcontinent",
+      "description": "Before independence in 1947, the Indian subcontinent contained territories administered directly by Britain alongside princely states governed by local rulers under British supremacy. Bengal was a province in the eastern part of British India. Its administrative capital, Calcutta, was an important centre of commerce, education and political activity. Understanding this earlier geography helps explain the scale of the territorial transformations accompanying independence.",
+      "mapIds": [
+        "map-1946"
+      ]
+    },
+    {
+      "id": "bengal-divided",
+      "title": "Bengal divided — 1947",
+      "description": "The Partition of 1947 divided Bengal between two newly independent countries. West Bengal became part of India, while East Bengal became the eastern part of Pakistan. The new boundary separated communities that had previously shared regional transport networks, economic relationships and cultural traditions. For many inhabitants, independence therefore involved a profound transformation of their relationship with familiar places, communities and homes.",
+      "mapIds": [
+        "map-partition",
+        "map-bengal-1948",
+        "map-archives-1948"
+      ]
+    },
+    {
+      "id": "novel-geography",
+      "title": "The geography of Independence",
+      "description": "Present-day geographical reference. This map does not represent the historical boundaries of 1947.",
+      "mapIds": []
+    }
+  ],
+  "maps": [
+    {
+      "id": "map-1946",
+      "title": "Political Subdivisions of India, 1946",
+      "sourceId": "source-38",
+      "usage": "external-only",
+      "rights": "US public domain; international rights uncertain",
+      "note": "National Geographic, 1946."
+    },
+    {
+      "id": "map-bengal-1948",
+      "title": "Map of the partition boundaries in Bengal and Assam",
+      "sourceId": "source-39",
+      "usage": "external-only",
+      "rights": "Public domain marking; US documentation incomplete",
+      "note": "British Foreign Office Research Department, September 1948."
+    },
+    {
+      "id": "map-partition",
+      "title": "Partition of India, 1947",
+      "sourceId": "source-40",
+      "usage": "licensed-candidate",
+      "rights": "CC BY-SA 4.0",
+      "note": "Modern explanatory map; some princely-state boundaries simplified. Confirm attribution before bundling."
+    },
+    {
+      "id": "map-archives-1948",
+      "title": "Map of the Partition of British India",
+      "sourceId": "source-41",
+      "usage": "external-only",
+      "rights": "No known copyright restrictions",
+      "note": "Archival map associated with integration of Indian states in 1948; not an exact August 1947 snapshot."
+    }
+  ],
+  "locations": [
+    {
+      "id": "ranipur",
+      "name": "Ranipur",
+      "type": "fictional",
+      "description": "The fictional village at the centre of the novel.",
+      "plotEventIds": [
+        "p1-01"
+      ]
+    },
+    {
+      "id": "calcutta-kolkata",
+      "name": "Calcutta (Kolkata)",
+      "type": "real",
+      "description": "A major urban setting in the narrative and the site of the communal violence of August 1946.",
+      "plotEventIds": [
+        "p1-10"
+      ]
+    },
+    {
+      "id": "dacca-dhaka",
+      "name": "Dacca (Dhaka)",
+      "type": "real",
+      "description": "An important geographical reference in eastern Bengal.",
+      "plotEventIds": [
+        "p4-02",
+        "p4-03"
+      ]
+    },
+    {
+      "id": "noakhali",
+      "name": "Noakhali",
+      "type": "real",
+      "description": "The region affected by communal violence in October 1946.",
+      "plotEventIds": [
+        "p3-19"
+      ]
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "type": "real",
+      "description": "The American setting of part of the novel.",
+      "plotEventIds": [
+        "p4-06"
+      ]
+    },
+    {
+      "id": "river-sarasi",
+      "name": "River Sarasi",
+      "type": "unverified",
+      "description": "The river associated with Ranipur in the fictional narrative.",
+      "plotEventIds": [
+        "p4-40"
+      ]
+    }
+  ],
+  "terminology": [
+    {
+      "historical": "Calcutta",
+      "modern": "Kolkata, India"
+    },
+    {
+      "historical": "Dacca",
+      "modern": "Dhaka, Bangladesh"
+    },
+    {
+      "historical": "East Bengal (after Partition)",
+      "modern": "Largely present-day Bangladesh"
+    },
+    {
+      "historical": "West Bengal",
+      "modern": "West Bengal, India"
+    },
+    {
+      "historical": "Chittagong",
+      "modern": "Chattogram, Bangladesh"
+    },
+    {
+      "historical": "British India",
+      "modern": "Historical colonial territories, not a present-day country"
+    }
+  ]
+}

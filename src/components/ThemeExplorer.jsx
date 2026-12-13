@@ -1,3 +1,4 @@
+import HistoryLinks from './HistoryLinks.jsx'
 import { useState } from 'react'
 import { Eye, EyeOff, ArrowUpRight, ShieldCheck } from 'lucide-react'
 import themes from '../data/themes.json'
@@ -64,6 +65,7 @@ export default function ThemeExplorer() {
               <li key={event.id}><a href={`#/plot?event=${encodeURIComponent(event.id)}`}><span>{event.title}<small>{event.chapter == null ? 'Epilogue' : `Chapter ${event.chapter}`}</small></span><ArrowUpRight size={16} aria-hidden="true" /></a></li>
             ))}</ul> : <p>No associated Plot events are available under the current spoiler settings.</p>}
           </section>
+          <HistoryLinks kind="theme" id={selected.id} showSpoilers={showSpoilers} />
           <section>
             <h3>Symbols and motifs</h3>
             <ul className="te-motifs">{selected.motifs.map(motif => <li key={motif}>{motif}</li>)}</ul>

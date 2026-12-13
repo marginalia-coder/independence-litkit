@@ -139,7 +139,7 @@
       "location": "CALCUTTA",
       "title": "Priya returns to her father's clinic",
       "summary": "Priya visits Abdullah's clinic and discovers that its condition has deteriorated considerably since Nabakumar's death. Abdullah appears physically diminished, and Salima struggles to manage the patients. Priya immediately assists with their treatment. Abdullah subsequently explains that he withdrew from the Muslim League after its leaders attempted to prevent him from treating Hindu patients, resulting in the loss of financial sponsorship.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Priya",
         "Abdullah",
@@ -226,7 +226,7 @@
       "location": "RANIPUR",
       "title": "Jamini identifies Hamid as a possible intermediary",
       "summary": "The family concludes that establishing communication with Sharif is essential. However, the trusted Hindu associates of the Chowdhurys would risk detection when crossing into East Bengal. Jamini suggests approaching Hamid, the Muslim fisherman whose family Nabakumar and Priya previously helped. Amit recognises the value of her suggestion.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Jamini",
         "Hamid",
@@ -270,7 +270,7 @@
       "location": "RANIPUR",
       "title": "The family anxiously awaits further news",
       "summary": "Weeks pass without another message from Sharif. Priya becomes increasingly frustrated by her inability to help Deepa, her accumulating missed classes and her uncomfortable position in the Chowdhury household. She attempts to assist at the village clinic, but the new doctor is uneasy about her presence. She deliberately avoids Amit and increasingly spends her evenings with Somnath.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Priya",
         "Somnath",
@@ -341,7 +341,7 @@
       "location": "DACCA",
       "title": "Deepa persuades Mamoon to arrange military concerts",
       "summary": "Hoping to gain greater freedom of movement, Deepa proposes performing without payment for soldiers stationed around East Bengal. She deliberately adopts a charming and deferential manner towards Mamoon, who agrees to arrange a concert at Kurmitola Cantonment. Deepa conceals the underlying purpose of her proposal.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Mamoon",
@@ -474,7 +474,7 @@
       "location": "RANIPUR",
       "title": "Amit and Hamid prepare the rescue expedition",
       "summary": "Amit consults a map of undivided Bengal and prepares to travel with Hamid along the interconnected rivers towards East Bengal. Hamid has already agreed to undertake the dangerous journey, asking Somnath to care for Fatima and their child if anything happens to him. Manorama prepares provisions for the expedition.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Amit",
         "Hamid",
@@ -518,7 +518,7 @@
       "location": "SARASI AND ICHAMATI RIVERS",
       "title": "The expedition crosses into East Bengal",
       "summary": "Amit, Hamid, Priya and Jamini depart at dawn. Although Jamini cannot swim and initially fears the journey, she becomes fascinated by the river and its wildlife. By evening, they reach the East Bengal side of the Ichamati, where they wait for news from Sharif and Arshad.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Amit",
         "Hamid",
@@ -672,7 +672,7 @@
       "location": "SATKHIRA MILITARY CAMP",
       "title": "Deepa performs despite her despair",
       "summary": "Believing that her opportunity to escape has disappeared, Deepa begins her scheduled concert. Her opening patriotic song evokes conflicting feelings about homeland and belonging. She subsequently sings a song associated with her memories of Raza. Mamoon mistakenly interprets the romantic performance as an expression of affection towards him.",
-      "spoiler": false,
+      "spoiler": true,
       "characters": [
         "Deepa",
         "Mamoon",

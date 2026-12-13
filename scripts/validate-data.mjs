@@ -109,6 +109,88 @@ function run() {
   }
   const counts = [['Plot events',events.length,189],['Character profiles',people.length,66],['Relationship edges',edges.length,142],['Relationship attributes',attributes,164],['Relationship developments',developments,13],['Comparison characters',rows.length,21],['Comparison entries',entries,111],['Comparison dimensions',dimensions.length,11]]
   for (const [label,actual,expected] of counts) { log.log(`${label}: ${actual} (baseline ${expected})`); warn(actual===expected,`${label}: baseline changed`) }
+  // History: validate the canonical datasets and reciprocal association targets.
+  const historyTimeline = array(load('history/timeline.json'), 'History timeline')
+  const historyContext = array(load('history/context.json'), 'History context')
+  const historySources = array(load('history/sources.json'), 'History sources')
+  const geography = load('history/geography.json')
+  const historyViews = array(geography.views, 'History geography views')
+  const historyMaps = array(geography.maps, 'History maps')
+  const historyLocations = array(geography.locations, 'History locations')
+  const historyTerms = array(geography.terminology, 'History terminology')
+  const sourceIds = unique(historySources.map(s => s.id), 'History source IDs')
+  const mapIds = unique(historyMaps.map(m => m.id), 'History map IDs')
+  const historyThemeIds = new Set(themes.map(t => t.id))
+  unique([...historyTimeline, ...historyContext].map(e => e.id), 'History entry IDs')
+  unique(historyViews.map(v => v.id), 'History view IDs')
+  unique(historyLocations.map(l => l.id), 'History location IDs')
+  unique(historyTerms.map(t => t.historical), 'History terminology labels')
+  function historyRefs(values, targets, label) {
+    const ids = array(values, label)
+    unique(ids, label)
+    for (const id of ids) check(targets.has(id), `${label}: unknown reference ${id}`)
+    return ids.length
+  }
+  for (const s of historySources) {
+    check(text(s.name), `${s.id}: missing source name`)
+    let validUrl = false
+    try { validUrl = text(s.url) && ['https:', 'http:'].includes(new URL(s.url).protocol) } catch { /* Invalid URL */ }
+    check(validUrl, `${s.id}: invalid source URL`)
+  }
+  unique(historySources.map(s => s.url), 'History source URLs')
+  const periodCounts = new Map([
+    ['The historical background', 5], ['The road to Partition', 5],
+    ['Independence and Partition', 4], ['Living with Partition', 3]
+  ])
+  for (const e of historyTimeline) {
+    check(text(e.period), `${e.id}: missing period`)
+    check(periodCounts.has(e.group), `${e.id}: unknown timeline group ${e.group}`)
+  }
+  for (const [group, expected] of periodCounts) {
+    check(historyTimeline.filter(e => e.group === group).length === expected, `History group ${group}: expected ${expected} entries`)
+  }
+  for (const e of historyContext) check(text(e.subtitle), `${e.id}: missing subtitle`)
+  let historyPlotLinks = 0, historyCharacterLinks = 0, historyThemeLinks = 0, historySourceLinks = 0
+  for (const e of [...historyTimeline, ...historyContext]) {
+    const label = `History ${e.id}`
+    check(text(e.title) && text(e.description) && text(e.connection), `${label}: missing content`)
+    check(typeof e.connectionSpoiler === 'boolean', `${label}: invalid connectionSpoiler`)
+    check(['direct', 'context', 'background', 'mixed'].includes(e.relationshipType), `${label}: invalid relationshipType`)
+    const n = historyRefs(e.sourceIds, sourceIds, `${label} sourceIds`)
+    check(n > 0, `${label}: no sources`)
+    historySourceLinks += n
+    historyPlotLinks += historyRefs(e.plotEventIds, eventIds, `${label} plotEventIds`)
+    historyCharacterLinks += historyRefs(e.characterIds, personIds, `${label} characterIds`)
+    historyThemeLinks += historyRefs(e.themeIds, historyThemeIds, `${label} themeIds`)
+  }
+  for (const v of historyViews) {
+    check(text(v.title) && text(v.description), `${v.id}: missing view content`)
+    historyRefs(v.mapIds, mapIds, `${v.id} mapIds`)
+  }
+  for (const m of historyMaps) {
+    check(text(m.title) && text(m.rights) && text(m.note), `${m.id}: missing map metadata`)
+    check(sourceIds.has(m.sourceId), `${m.id}: unknown source ${m.sourceId}`)
+    check(['external-only', 'licensed-candidate'].includes(m.usage), `${m.id}: invalid map usage`)
+  }
+  for (const l of historyLocations) {
+    check(text(l.name) && text(l.description), `${l.id}: missing location content`)
+    check(['real', 'fictional', 'unverified'].includes(l.type), `${l.id}: invalid location type`)
+    historyRefs(l.plotEventIds, eventIds, `${l.id} plotEventIds`)
+    if (l.type !== 'real') check(!['lat', 'lng', 'lon', 'long', 'latitude', 'longitude', 'coordinates'].some(k => l[k] != null), `${l.id}: unverified location must not have coordinates`)
+  }
+  for (const t of historyTerms) check(text(t.modern), `${t.historical}: missing modern terminology`)
+  for (const id of ['p5-07', 'p5-24']) check(events.find(e => e.id === id)?.spoiler === true, `${id}: expected central spoiler protection`)
+  for (const [label, actual, expected] of [
+    ['History timeline entries', historyTimeline.length, 17], ['History context explainers', historyContext.length, 10],
+    ['History geographical views', historyViews.length, 3], ['History map resources', historyMaps.length, 4],
+    ['History locations', historyLocations.length, 6], ['History terminology', historyTerms.length, 6],
+    ['History sources', historySources.length, 41], ['History Plot associations', historyPlotLinks, 51],
+    ['History character associations', historyCharacterLinks, 50], ['History theme associations', historyThemeLinks, 35],
+    ['History entry source references', historySourceLinks, 48]
+  ]) {
+    log.log(`${label}: ${actual} (baseline ${expected})`)
+    warn(actual === expected, `${label}: baseline changed`)
+  }
 }
 try { run() } catch (error) { errors.push(error.message) }
 for (const w of warnings) log.warn(`WARNING: ${w}`)
