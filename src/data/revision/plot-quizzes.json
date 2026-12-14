@@ -1,0 +1,632 @@
+[
+  {
+    "id": "quiz-plot-001",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What game does Priya play with Somnath at the beginning of the novel?",
+    "options": [
+      "Carrom",
+      "Cards",
+      "Badminton",
+      "Chess"
+    ],
+    "correctAnswer": "Chess",
+    "explanation": "Their chess game introduces the friendship between Priya and Somnath.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-01"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-002",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Where does Jamini stop to pray on the way home with Priya?",
+    "options": [
+      "New Market",
+      "The Chowdhury mansion",
+      "The shrine of Pir Moyinuddin",
+      "The charitable clinic"
+    ],
+    "correctAnswer": "The shrine of Pir Moyinuddin",
+    "explanation": "Jamini stops at the shrine while discussing Priya’s behaviour with Amit.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-02"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-003",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What emergency does Priya assist her father with in the fishermen’s neighbourhood?",
+    "options": [
+      "A broken leg",
+      "A fever outbreak",
+      "A snakebite",
+      "Complicated childbirth"
+    ],
+    "correctAnswer": "Complicated childbirth",
+    "explanation": "Fatima requires an emergency caesarean delivery.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-03"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-004",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why does Nabakumar approach Somnath for financial support?",
+    "options": [
+      "To purchase farmland",
+      "To establish a textile shop",
+      "To add a waiting room to the charitable clinic",
+      "To renovate his family home"
+    ],
+    "correctAnswer": "To add a waiting room to the charitable clinic",
+    "explanation": "A patient had collapsed while waiting outside the clinic.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-04"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-005",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which political organisation is Raza involved in when Deepa first encounters him?",
+    "options": [
+      "Indian National Congress",
+      "A medical association",
+      "A village council",
+      "Muslim League"
+    ],
+    "correctAnswer": "Muslim League",
+    "explanation": "Raza is a doctor and an active participant in the Muslim League.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-05"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-006",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why did Nabakumar and Abdullah establish their own clinic after imprisonment?",
+    "options": [
+      "They wished to abandon medicine",
+      "They were transferred by a hospital",
+      "They inherited a hospital",
+      "They could not obtain hospital employment"
+    ],
+    "correctAnswer": "They could not obtain hospital employment",
+    "explanation": "Their inability to find hospital employment led them to open a clinic.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-06"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-007",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What does Bina emphasise when the men recall the freedom struggle?",
+    "options": [
+      "The cost of a new house",
+      "The profits from their clinic",
+      "The hardship experienced by their family",
+      "The success of their medical examinations"
+    ],
+    "correctAnswer": "The hardship experienced by their family",
+    "explanation": "She recalls caring for three young daughters while Nabakumar participated in the movement.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-07"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-008",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What is Priya permitted to do during the family’s visit to the charitable clinic?",
+    "options": [
+      "Manage the clinic’s accounts",
+      "Recruit nurses",
+      "Diagnose patients",
+      "Purchase equipment"
+    ],
+    "correctAnswer": "Diagnose patients",
+    "explanation": "Her successful identification of medical conditions impresses the doctors.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-08"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-009",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What does Bina seek a commercial outlet for at New Market?",
+    "options": [
+      "Handcrafted kanthas",
+      "Gold jewellery",
+      "Medical books",
+      "Paintings"
+    ],
+    "correctAnswer": "Handcrafted kanthas",
+    "explanation": "She hopes to sell her embroidery.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-09"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-010",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Where does Nabakumar go when violence erupts on Direct Action Day?",
+    "options": [
+      "The Chowdhury estate",
+      "New Market",
+      "His clinic",
+      "The railway station"
+    ],
+    "correctAnswer": "His clinic",
+    "explanation": "He goes to the clinic to attend to injured patients.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-10"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-011",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "How do the sisters challenge convention at Nabakumar’s funeral?",
+    "options": [
+      "They organise a large public gathering",
+      "They appoint a different priest",
+      "They move the funeral to Calcutta",
+      "They light the pyre with Amit’s assistance"
+    ],
+    "correctAnswer": "They light the pyre with Amit’s assistance",
+    "explanation": "Priya challenges the insistence that a man must light the pyre.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-01"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-012",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Who helps Deepa secretly correspond with Raza?",
+    "options": [
+      "Leela’s Ma",
+      "Shefali",
+      "Manorama",
+      "Malini"
+    ],
+    "correctAnswer": "Malini",
+    "explanation": "Deepa uses her friend Malini as an intermediary.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-03"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-013",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "Where does Jamini discover Priya’s hidden gold bangles?",
+    "options": [
+      "In a drawer at the Chowdhury mansion",
+      "Inside a medical textbook",
+      "Behind a loose brick in the storeroom",
+      "Under a quilt in New Market"
+    ],
+    "correctAnswer": "Behind a loose brick in the storeroom",
+    "explanation": "Jamini discovers the bangles and returns them to their hiding place.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-06"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-014",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "How does Priya initially respond to Amit’s marriage proposal?",
+    "options": [
+      "She asks him to arrange the wedding that day",
+      "She says she feels no affection for him",
+      "She immediately accepts",
+      "She asks for time"
+    ],
+    "correctAnswer": "She asks for time",
+    "explanation": "Her family responsibilities and wish for financial independence make her hesitate.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-08"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-015",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What condition does Somnath attach to his offer to finance Priya’s medical education?",
+    "options": [
+      "Gaining admission to medical college",
+      "Moving to Dacca",
+      "Taking charge of the estate",
+      "Selling her medical books"
+    ],
+    "correctAnswer": "Gaining admission to medical college",
+    "explanation": "He promises to pay her fees if she gains admission.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-10"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-016",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does Agarwal refuse to do business with the sisters?",
+    "options": [
+      "He finds the quilts damaged",
+      "He discovers that Raza is Muslim",
+      "He has no money to pay",
+      "He dislikes the embroidery"
+    ],
+    "correctAnswer": "He discovers that Raza is Muslim",
+    "explanation": "His refusal follows the discovery of Raza’s religious identity.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-14"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-017",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Where do the families ultimately agree to hold Priya and Amit’s engagement?",
+    "options": [
+      "The Chowdhury mansion",
+      "The village clinic",
+      "A Calcutta hotel",
+      "The Ganguly home"
+    ],
+    "correctAnswer": "The Ganguly home",
+    "explanation": "Amit negotiates a compromise that keeps the ceremony at the Ganguly home.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-01"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-018",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What does Jamini discover about herself on her business trip with Amit?",
+    "options": [
+      "She prefers studying medicine",
+      "She wants to abandon embroidery",
+      "She can negotiate successfully with shopkeepers",
+      "She cannot travel outside Ranipur"
+    ],
+    "correctAnswer": "She can negotiate successfully with shopkeepers",
+    "explanation": "She gains confidence through her negotiations at New Market.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-04"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-019",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "Whose vision of a united India does Priya support in her discussions with Somnath?",
+    "options": [
+      "Raza’s Muslim League position",
+      "Vallabhbhai Patel’s pragmatic approach",
+      "Nehru’s pragmatic approach",
+      "Gandhi’s"
+    ],
+    "correctAnswer": "Gandhi’s",
+    "explanation": "Her political sympathies contrast with Somnath’s support for Nehru and Patel.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-07"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-020",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What is the result of Priya’s medical entrance examination in India?",
+    "options": [
+      "She is unsuccessful",
+      "She receives a scholarship",
+      "She is admitted immediately",
+      "She withdraws before the examination"
+    ],
+    "correctAnswer": "She is unsuccessful",
+    "explanation": "Somnath offers to challenge the result, but Priya doubts an appeal would succeed.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-08"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-021",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What geographical observation does Deepa make on the train to Dacca?",
+    "options": [
+      "She cannot distinguish East Bengal from West Bengal",
+      "The train crosses a desert",
+      "The landscape becomes mountainous",
+      "The two regions have completely different vegetation"
+    ],
+    "correctAnswer": "She cannot distinguish East Bengal from West Bengal",
+    "explanation": "The landscape does not visibly distinguish the two regions for her.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-02"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-022",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Who previously occupied the mansion provided to Deepa and Raza in Dacca?",
+    "options": [
+      "A Hindu family that fled to Calcutta",
+      "A group of fishermen",
+      "Somnath’s relatives",
+      "A British medical committee"
+    ],
+    "correctAnswer": "A Hindu family that fled to Calcutta",
+    "explanation": "The family’s displacement is part of the background to their new accommodation.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-03"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-023",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Which area of medicine particularly interests Priya during her training?",
+    "options": [
+      "Dentistry",
+      "Dermatology",
+      "Ophthalmology",
+      "Childbirth and maternal healthcare"
+    ],
+    "correctAnswer": "Childbirth and maternal healthcare",
+    "explanation": "She develops this enthusiasm during obstetrics training.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-07"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-024",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": true,
+    "question": "What do the guests listen to at the Chowdhury independence celebration?",
+    "options": [
+      "A radio play",
+      "A cricket commentary",
+      "Nehru’s independence address",
+      "A medical lecture"
+    ],
+    "correctAnswer": "Nehru’s independence address",
+    "explanation": "The gathering listens to the address and its Bengali translation.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-12"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-025",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Whom does Amit defend against collective accusations at the independence gathering?",
+    "options": [
+      "Calcutta shopkeepers",
+      "Muslims whom guests wanted to leave India",
+      "British officials",
+      "American students"
+    ],
+    "correctAnswer": "Muslims whom guests wanted to leave India",
+    "explanation": "He challenges guests who question the continued presence of Muslims in India.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-13"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-026",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "Why does Abdullah withdraw from the Muslim League?",
+    "options": [
+      "He decides to stop practising medicine",
+      "He takes over the Chowdhury estate",
+      "Its leaders try to prevent him treating Hindu patients",
+      "He accepts a teaching post in America"
+    ],
+    "correctAnswer": "Its leaders try to prevent him treating Hindu patients",
+    "explanation": "His refusal to discriminate costs him financial sponsorship.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-07"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-027",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does Priya cancel her travel arrangements and request additional leave?",
+    "options": [
+      "To visit Marianne in New York",
+      "To attend a university ceremony",
+      "To expand Bina’s quilt business",
+      "To help Deepa and Sameera"
+    ],
+    "correctAnswer": "To help Deepa and Sameera",
+    "explanation": "She prioritises her sister’s and niece’s safety over returning to college.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-09"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-028",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "How does Hamid help the family communicate across the border?",
+    "options": [
+      "Through a newspaper advertisement",
+      "Through an estate auction",
+      "Through fishermen’s networks",
+      "Through the American medical college"
+    ],
+    "correctAnswer": "Through fishermen’s networks",
+    "explanation": "Fishermen maintain connections along the interconnected rivers.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-12"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-029",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "To whom does Sarojini Naidu address her recommendation for Priya?",
+    "options": [
+      "Dr. Manchester",
+      "Somnath Chowdhury",
+      "Bidhan Chandra Roy",
+      "Vallabhbhai Patel"
+    ],
+    "correctAnswer": "Bidhan Chandra Roy",
+    "explanation": "She asks that Priya receive a fair opportunity to enter Calcutta Medical College.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-59"
+      }
+    ]
+  },
+  {
+    "id": "quiz-plot-030",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "How does Priya’s eventual medical practice balance income and charity?",
+    "options": [
+      "Patients who can afford treatment pay; others receive free care",
+      "All patients pay the same fee",
+      "All treatment is funded by the Muslim League",
+      "She treats only wealthy patients"
+    ],
+    "correctAnswer": "Patients who can afford treatment pay; others receive free care",
+    "explanation": "Her earnings help finance the village clinic while she continues free care for those unable to pay.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "ep-05"
+      }
+    ]
+  }
+]

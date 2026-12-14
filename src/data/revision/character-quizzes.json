@@ -1,0 +1,527 @@
+[
+  {
+    "id": "quiz-characters-001",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What business does Somnath own in addition to his landed property?",
+    "options": [
+      "A textile mill",
+      "A railway company",
+      "A publishing house",
+      "A shipping business"
+    ],
+    "correctAnswer": "A shipping business",
+    "explanation": "His wealth comes from land and shipping.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "somnath"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-002",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "How is Manorama related to Somnath?",
+    "options": [
+      "His sister",
+      "His daughter",
+      "His wife",
+      "His mother"
+    ],
+    "correctAnswer": "His sister",
+    "explanation": "She manages her brother’s household.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "manorama"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-003",
+    "category": "characters",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "How much older than Priya is Jamini?",
+    "options": [
+      "Two years",
+      "Thirteen months",
+      "Three years",
+      "Six months"
+    ],
+    "correctAnswer": "Thirteen months",
+    "explanation": "The opening chapter specifies the age gap.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "jamini"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-004",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What nickname does Amit use for Priya?",
+    "options": [
+      "Bina",
+      "Aliya",
+      "Pia",
+      "Deepu"
+    ],
+    "correctAnswer": "Pia",
+    "explanation": "He gave her this nickname in childhood.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-005",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which sister matriculated after studying independently at home?",
+    "options": [
+      "None of the sisters",
+      "Priya",
+      "Jamini",
+      "Deepa"
+    ],
+    "correctAnswer": "Priya",
+    "explanation": "She continued studying with materials her father supplied.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "priya"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-006",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How did Bina and Nabakumar marry?",
+    "options": [
+      "Through an arrangement by Abdullah",
+      "Without family permission",
+      "With a match arranged by Manorama",
+      "Through an arrangement by Somnath"
+    ],
+    "correctAnswer": "Without family permission",
+    "explanation": "They fell in love and married against family expectations.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "bina"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-007",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which sister is Bina’s favourite at the beginning of the novel?",
+    "options": [
+      "Jamini",
+      "Priya",
+      "Deepa",
+      "No favourite is identified"
+    ],
+    "correctAnswer": "Deepa",
+    "explanation": "The opening narrative identifies Deepa as her preferred daughter.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-008",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What does Nabakumar suggest Hamid bring instead of cash?",
+    "options": [
+      "Medical textbooks",
+      "Rice",
+      "A quilt",
+      "Fish"
+    ],
+    "correctAnswer": "Fish",
+    "explanation": "He declines the coins without humiliating Hamid.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "nabakumar"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-009",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What was Abdullah’s relationship to Nabakumar before their shared clinic?",
+    "options": [
+      "Schoolteacher",
+      "Brother",
+      "Landlord",
+      "College friend"
+    ],
+    "correctAnswer": "College friend",
+    "explanation": "They had known one another since college.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "abdullah"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-010",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Who persuades Nabakumar to let Priya sit the medical entrance examination?",
+    "options": [
+      "Somnath",
+      "Hamid",
+      "Raza",
+      "Manorama"
+    ],
+    "correctAnswer": "Somnath",
+    "explanation": "Somnath argues that Priya deserves an opportunity.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "somnath"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-011",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why did Priya originally become Amit’s friend, according to her recollection?",
+    "options": [
+      "He was lonely",
+      "He was her cousin",
+      "He was her music teacher",
+      "He was her medical tutor"
+    ],
+    "correctAnswer": "He was lonely",
+    "explanation": "She remembers his isolation in the large house.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-012",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How did Amit pay for the ruby bangles he gives Priya?",
+    "options": [
+      "He saved his allowance",
+      "He sold his horse",
+      "He received a medical scholarship",
+      "He borrowed from Nabakumar"
+    ],
+    "correctAnswer": "He saved his allowance",
+    "explanation": "He explains that he avoided parties to save money.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-013",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does Jamini learn music despite the family’s limited finances?",
+    "options": [
+      "She listens to friends taking lessons",
+      "She pays a private teacher",
+      "She studies in America",
+      "She attends a conservatory"
+    ],
+    "correctAnswer": "She listens to friends taking lessons",
+    "explanation": "She listens while others receive formal instruction.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "jamini"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-014",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why was Raza brought up by Abdullah?",
+    "options": [
+      "He was apprenticed to Somnath",
+      "His parents moved abroad",
+      "His mother died when he was young",
+      "He was sent away to school"
+    ],
+    "correctAnswer": "His mother died when he was young",
+    "explanation": "The novel explains his uncle’s role in raising him.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "raza"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-015",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which political organisation occupies much of Raza’s time?",
+    "options": [
+      "Indian Medical Association",
+      "British Parliament",
+      "Muslim League",
+      "Indian National Congress"
+    ],
+    "correctAnswer": "Muslim League",
+    "explanation": "Abdullah describes Raza’s work as a youth leader.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "raza"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-016",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why did Abdullah and Nabakumar establish their own clinic?",
+    "options": [
+      "They wanted to abandon medicine",
+      "Hospitals would not hire them after their activism",
+      "They inherited a hospital",
+      "They were ordered to by the British"
+    ],
+    "correctAnswer": "Hospitals would not hire them after their activism",
+    "explanation": "Their political history made employment difficult.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "abdullah"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-017",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does Bina describe the effect of Nabakumar joining the Salt March on her?",
+    "options": [
+      "Excitement at travelling with him",
+      "Relief at moving abroad",
+      "Fear and hardship while caring for their daughters",
+      "Pride in a new business"
+    ],
+    "correctAnswer": "Fear and hardship while caring for their daughters",
+    "explanation": "Her account foregrounds the costs borne by the family.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "bina"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-018",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What makes Deepa unusually eager to visit the clinic despite her dislike of blood?",
+    "options": [
+      "Her interest in nursing lessons",
+      "Her ambition to become a surgeon",
+      "Her interest in Raza",
+      "Her desire to buy medical books"
+    ],
+    "correctAnswer": "Her interest in Raza",
+    "explanation": "Her reaction changes when Raza proposes the visit.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-019",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Where is Mrs. Kelly originally from?",
+    "options": [
+      "France",
+      "India",
+      "Ireland",
+      "Canada"
+    ],
+    "correctAnswer": "Ireland",
+    "explanation": "Priya describes her landlady as an Irish widow.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mrs-kelly"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-020",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What subject is Dr. Manchester teaching when Priya observes deliveries at the Woman’s Hospital?",
+    "options": [
+      "Cardiology",
+      "Neurology",
+      "Obstetrics",
+      "Dermatology"
+    ],
+    "correctAnswer": "Obstetrics",
+    "explanation": "His teaching gives Priya clinical exposure to childbirth.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "arthur-manchester"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-021",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why is Charley especially grateful to Dr. Manchester?",
+    "options": [
+      "He financed the diner",
+      "He saved Charley’s daughter at birth",
+      "He taught Charley to cook",
+      "He paid for Charley’s education"
+    ],
+    "correctAnswer": "He saved Charley’s daughter at birth",
+    "explanation": "Charley explains the doctor’s role in delivering and saving his child.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "charley"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-022",
+    "category": "characters",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "What dessert does Mrs. Thackeray reserve for people she especially likes?",
+    "options": [
+      "Apple pie",
+      "Mango sorbet",
+      "Rice pudding",
+      "Chocolate cake"
+    ],
+    "correctAnswer": "Apple pie",
+    "explanation": "Arthur explains the significance of her pie.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mrs-thackeray"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-023",
+    "category": "characters",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "What name do Deepa and Raza choose for a possible son?",
+    "options": [
+      "Bashir",
+      "Tapan",
+      "Kamal",
+      "Amit"
+    ],
+    "correctAnswer": "Kamal",
+    "explanation": "They select names shared across religious communities.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-024",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "How old is Tapan in the 1954 epilogue?",
+    "options": [
+      "Five",
+      "Two",
+      "Ten",
+      "Seven"
+    ],
+    "correctAnswer": "Five",
+    "explanation": "The epilogue introduces him as a five-year-old.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "tapan"
+      }
+    ]
+  },
+  {
+    "id": "quiz-characters-025",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What responsibility does Deepa assume by the epilogue?",
+    "options": [
+      "Running a medical college",
+      "Teaching at the village school",
+      "Managing the estate and household finances",
+      "Managing a newspaper"
+    ],
+    "correctAnswer": "Managing the estate and household finances",
+    "explanation": "She takes over estate management and improves its condition.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  }
+]

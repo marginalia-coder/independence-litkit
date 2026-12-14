@@ -1,0 +1,890 @@
+.revision-centre {
+  --revision-surface: #192531;
+  --revision-border: #31414f;
+  --revision-text: #e5e9ed;
+  --revision-muted: #9baebd;
+  --revision-accent: #83c9c4;
+  --revision-active: #233c43;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: var(--revision-text);
+}
+
+/* Activity navigation */
+
+.revision-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.revision-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.15rem 0.75rem;
+  min-height: 120px;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.75rem;
+  background: var(--revision-surface);
+  color: var(--revision-muted);
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.revision-tab:hover {
+  border-color: var(--revision-accent);
+  color: var(--revision-text);
+}
+
+.revision-tab.is-active {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+  color: var(--revision-accent);
+}
+
+.revision-tab:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 3px;
+}
+
+.revision-tab-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.revision-tab-count {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+/* Activity panel */
+
+.revision-activity-panel {
+  background: var(--revision-surface);
+  border: 1px solid var(--revision-border);
+  border-radius: 0.85rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.revision-activity-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--revision-border);
+}
+
+.revision-activity-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: var(--revision-active);
+  color: var(--revision-accent);
+  border-radius: 0.75rem;
+}
+
+.revision-activity-header h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 0.35rem;
+}
+
+.revision-activity-header p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--revision-muted);
+  margin: 0;
+}
+
+.revision-placeholder {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--revision-muted);
+  font-size: 0.9rem;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+  .revision-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .revision-tab {
+    min-height: 100px;
+  }
+
+  .revision-activity-header {
+    align-items: flex-start;
+  }
+
+  .revision-activity-header h2 {
+    font-size: 1.7rem;
+  }
+}
+
+/* Activity filters */
+
+.revision-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.5rem 0 1rem;
+}
+
+.revision-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 180px;
+}
+
+.revision-filter label {
+  color: var(--revision-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.revision-filter select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.75rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.5rem;
+  background: #111923;
+  color: var(--revision-text);
+  font-family: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+  color-scheme: dark;
+  transition: border-color 180ms ease;
+}
+
+.revision-filter select:hover {
+  border-color: var(--revision-accent);
+}
+
+.revision-filter select:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 2px;
+}
+
+/* Exercise availability */
+
+.revision-availability {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--revision-border);
+  color: var(--revision-muted);
+  font-size: 0.75rem;
+}
+
+.revision-availability span:first-child {
+  color: var(--revision-accent);
+}
+
+@media (max-width: 500px) {
+  .revision-filters {
+    flex-direction: column;
+  }
+
+  .revision-filter {
+    min-width: 0;
+  }
+}
+
+/* Shared activity elements */
+
+.revision-eyebrow,
+.revision-question-meta {
+  color: var(--revision-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.revision-session-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: var(--revision-muted);
+}
+
+.revision-progress-track {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #111923;
+}
+
+.revision-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--revision-accent);
+  transition: width 250ms ease;
+}
+
+.revision-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--revision-accent);
+  border-radius: 0.5rem;
+  background: var(--revision-active);
+  color: var(--revision-accent);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 180ms ease;
+}
+
+.revision-primary-button:hover {
+  background: #2d4b52;
+}
+
+.revision-primary-button:focus-visible,
+.revision-answer-option:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 3px;
+}
+
+/* Quiz activity */
+
+.revision-quiz {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+
+.revision-question-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--revision-border);
+  border-radius: 0.75rem;
+  background: #111923;
+}
+
+.revision-question-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.revision-question-title {
+  margin: 1rem 0 1.75rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.revision-answer-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.revision-answer-option {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.5rem;
+  background: var(--revision-surface);
+  color: var(--revision-text);
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.revision-answer-option:not(:disabled):hover {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+}
+
+.revision-answer-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.revision-option-letter {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.35rem;
+  color: var(--revision-muted);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+}
+
+.revision-option-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.revision-answer-option svg {
+  flex-shrink: 0;
+}
+
+.revision-answer-option.is-correct {
+  background: #203b32;
+  border-color: #83bca0;
+  color: #b7e0c8;
+}
+
+.revision-answer-option.is-incorrect {
+  background: #402b30;
+  border-color: #c98686;
+  color: #edb5b5;
+}
+
+/* Answer feedback */
+
+.revision-answer-feedback {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--revision-border);
+}
+
+.revision-answer-feedback h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}
+
+.feedback-correct {
+  color: #b7e0c8;
+}
+
+.feedback-incorrect {
+  color: #edb5b5;
+}
+
+.revision-answer-feedback p {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--revision-muted);
+}
+
+.revision-answer-feedback .revision-primary-button {
+  width: 100%;
+}
+
+/* Session results */
+
+.revision-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.revision-results > svg {
+  color: #c6a575;
+}
+
+.revision-result-score {
+  color: var(--revision-accent);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: 500;
+  line-height: 1;
+  margin: 0;
+}
+
+.revision-result-message {
+  color: var(--revision-muted);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Shared secondary controls */
+
+.revision-text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  border: none;
+  background: transparent;
+  color: var(--revision-accent);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.revision-text-button:hover {
+  text-decoration: underline;
+}
+
+.revision-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.5rem;
+  background: #111923;
+  color: var(--revision-text);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.revision-secondary-button:not(:disabled):hover {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+}
+
+.revision-secondary-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.revision-secondary-button:focus-visible,
+.revision-text-button:focus-visible,
+.revision-flashcard:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 3px;
+}
+
+/* Flashcard activity */
+
+.revision-flashcards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+
+.revision-flashcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  width: 100%;
+  min-height: 320px;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid var(--revision-border);
+  border-radius: 0.85rem;
+  background: #111923;
+  color: var(--revision-text);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background 220ms ease,
+    border-color 220ms ease;
+}
+
+.revision-flashcard:hover {
+  border-color: var(--revision-accent);
+}
+
+.revision-flashcard.is-flipped {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+}
+
+.revision-flashcard-side {
+  color: var(--revision-accent);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.revision-flashcard-content {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.revision-flashcard-hint {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  color: var(--revision-muted);
+  font-size: 0.75rem;
+}
+
+/* Flashcard explanation */
+
+.revision-flashcard-explanation {
+  padding: 1.25rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.65rem;
+  background: #111923;
+}
+
+.revision-flashcard-explanation p {
+  margin: 0.65rem 0 0;
+  color: var(--revision-muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* Flashcard navigation */
+
+.revision-flashcard-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.revision-flashcard-position {
+  color: var(--revision-muted);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 500px) {
+  .revision-flashcard {
+    min-height: 280px;
+  }
+
+  .revision-flashcard-navigation {
+    gap: 0.5rem;
+  }
+
+  .revision-secondary-button {
+    padding: 0.65rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Timeline activity */
+
+.revision-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+
+.revision-timeline-instruction {
+  margin: -0.5rem 0 1.5rem;
+  color: var(--revision-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.revision-timeline-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.revision-timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 76px;
+  padding: 0.9rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.6rem;
+  background: var(--revision-surface);
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.revision-timeline-number {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.35rem;
+  color: var(--revision-accent);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+}
+
+.revision-timeline-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.revision-timeline-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.revision-timeline-controls button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 32px;
+  border: 1px solid var(--revision-border);
+  border-radius: 0.35rem;
+  background: #111923;
+  color: var(--revision-accent);
+  cursor: pointer;
+}
+
+.revision-timeline-controls button:not(:disabled):hover {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+}
+
+.revision-timeline-controls button:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 2px;
+}
+
+.revision-timeline-controls button:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.revision-timeline-item.is-ordered {
+  background: #203b32;
+  border-color: #83bca0;
+}
+
+.revision-timeline-check {
+  flex-shrink: 0;
+  color: #b7e0c8;
+}
+
+.revision-timeline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.revision-timeline-actions .revision-primary-button {
+  flex: 1;
+}
+
+.revision-timeline .revision-answer-feedback h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 500px) {
+  .revision-timeline-item {
+    gap: 0.6rem;
+    padding: 0.75rem;
+  }
+
+  .revision-timeline-label {
+    font-size: 0.8rem;
+  }
+
+  .revision-timeline-actions {
+    flex-direction: column;
+  }
+}
+
+/* Related-content navigation */
+
+.revision-related {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.revision-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.revision-related-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 999px;
+  background: var(--revision-surface);
+  color: var(--revision-accent);
+  font-size: 0.78rem;
+  text-decoration: none;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.revision-related-links a:hover {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+}
+
+.revision-related-links a:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 3px;
+}
+
+/* Responsive refinements */
+
+.revision-centre,
+.revision-activity-panel,
+.revision-question-card {
+  min-width: 0;
+}
+
+.revision-question-title,
+.revision-flashcard-content,
+.revision-answer-feedback p {
+  overflow-wrap: anywhere;
+}
+
+.revision-centre button,
+.revision-centre select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 500px) {
+  .revision-centre {
+    gap: 1rem;
+  }
+
+  .revision-activity-panel {
+    padding: 1rem;
+  }
+
+  .revision-question-card {
+    padding: 1rem;
+  }
+
+  .revision-tab-label {
+    font-size: 0.8rem;
+  }
+
+  .revision-answer-option {
+    gap: 0.65rem;
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .revision-option-letter {
+    width: 26px;
+    height: 26px;
+  }
+
+  .revision-timeline-controls button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .revision-result-score {
+    font-size: 3.5rem;
+  }
+
+  .revision-related-links a {
+    min-height: 36px;
+  }
+
+  .revision-activity-header p {
+    font-size: 0.8rem;
+  }
+}
+
+/* Reduced-motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .revision-centre *,
+  .revision-centre *::before,
+  .revision-centre *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Shared spoiler preference */
+
+.revision-spoiler-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 36px;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--revision-border);
+  border-radius: 999px;
+  background: #111923;
+  color: #c6a575;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.revision-spoiler-toggle.is-protected {
+  background: var(--revision-active);
+  border-color: var(--revision-accent);
+  color: var(--revision-accent);
+}
+
+.revision-spoiler-toggle:hover {
+  border-color: currentColor;
+}
+
+.revision-spoiler-toggle:focus-visible {
+  outline: 2px solid var(--revision-accent);
+  outline-offset: 3px;
+}

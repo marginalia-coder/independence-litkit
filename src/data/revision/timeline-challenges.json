@@ -1,0 +1,836 @@
+[
+  {
+    "id": "timeline-plot-001",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "title": "Opening encounters",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p1-08",
+        "label": "Priya visits the charitable clinic with her family"
+      },
+      {
+        "id": "p1-05",
+        "label": "Deepa meets Raza in Calcutta"
+      },
+      {
+        "id": "p1-03",
+        "label": "Priya assists her father during Fatima’s difficult delivery"
+      },
+      {
+        "id": "p1-01",
+        "label": "Priya plays chess with Somnath"
+      }
+    ],
+    "correctOrder": [
+      "p1-01",
+      "p1-03",
+      "p1-05",
+      "p1-08"
+    ],
+    "explanation": "Priya plays chess with Somnath (chapter 1) → Priya assists her father during Fatima’s difficult delivery (chapter 1) → Deepa meets Raza in Calcutta (chapter 2) → Priya visits the charitable clinic with her family (chapter 3).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-01"
+      },
+      {
+        "module": "plot",
+        "id": "p1-03"
+      },
+      {
+        "module": "plot",
+        "id": "p1-05"
+      },
+      {
+        "module": "plot",
+        "id": "p1-08"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-002",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "title": "The quilt business",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p2-09",
+        "label": "Deepa proposes taking quilts to Calcutta to find buyers"
+      },
+      {
+        "id": "p2-18",
+        "label": "Jamini suggests a harvest design for a new quilt"
+      },
+      {
+        "id": "p2-14",
+        "label": "Agarwal refuses to buy the sisters’ quilts"
+      },
+      {
+        "id": "p2-15",
+        "label": "Another shopkeeper buys some of their embroidery"
+      }
+    ],
+    "correctOrder": [
+      "p2-09",
+      "p2-14",
+      "p2-15",
+      "p2-18"
+    ],
+    "explanation": "Deepa proposes taking quilts to Calcutta to find buyers (chapter 7) → Agarwal refuses to buy the sisters’ quilts (chapter 8) → Another shopkeeper buys some of their embroidery (chapter 8) → Jamini suggests a harvest design for a new quilt (chapter 9).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-09"
+      },
+      {
+        "module": "plot",
+        "id": "p2-14"
+      },
+      {
+        "module": "plot",
+        "id": "p2-15"
+      },
+      {
+        "module": "plot",
+        "id": "p2-18"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-003",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "title": "Priya’s medical ambitions",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p3-17",
+        "label": "Priya receives an offer of probationary admission"
+      },
+      {
+        "id": "p3-12",
+        "label": "Priya writes her American application"
+      },
+      {
+        "id": "p3-29",
+        "label": "Priya boards the ship to America"
+      },
+      {
+        "id": "p3-10",
+        "label": "Somnath suggests that Priya apply abroad"
+      },
+      {
+        "id": "p3-08",
+        "label": "Priya learns that she failed the entrance examination"
+      }
+    ],
+    "correctOrder": [
+      "p3-08",
+      "p3-10",
+      "p3-12",
+      "p3-17",
+      "p3-29"
+    ],
+    "explanation": "Priya learns that she failed the entrance examination (chapter 12) → Somnath suggests that Priya apply abroad (chapter 12) → Priya writes her American application (chapter 12) → Priya receives an offer of probationary admission (chapter 14) → Priya boards the ship to America (chapter 16).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-08"
+      },
+      {
+        "module": "plot",
+        "id": "p3-10"
+      },
+      {
+        "module": "plot",
+        "id": "p3-12"
+      },
+      {
+        "module": "plot",
+        "id": "p3-17"
+      },
+      {
+        "module": "plot",
+        "id": "p3-29"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-004",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "title": "Deepa in Dacca",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p4-05",
+        "label": "Deepa learns she is pregnant"
+      },
+      {
+        "id": "p4-03",
+        "label": "Deepa arrives at the house provided by the League"
+      },
+      {
+        "id": "p4-02",
+        "label": "Deepa and Raza travel by train to Dacca"
+      },
+      {
+        "id": "p4-26",
+        "label": "Deepa sings Tagore for Mujib"
+      }
+    ],
+    "correctOrder": [
+      "p4-02",
+      "p4-03",
+      "p4-05",
+      "p4-26"
+    ],
+    "explanation": "Deepa and Raza travel by train to Dacca (chapter 17) → Deepa arrives at the house provided by the League (chapter 17) → Deepa learns she is pregnant (chapter 17) → Deepa sings Tagore for Mujib (chapter 20).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-02"
+      },
+      {
+        "module": "plot",
+        "id": "p4-03"
+      },
+      {
+        "module": "plot",
+        "id": "p4-05"
+      },
+      {
+        "module": "plot",
+        "id": "p4-26"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-005",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "title": "Changes in Deepa’s life",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p4-47",
+        "label": "Deepa is prevented from attending Raza’s funeral"
+      },
+      {
+        "id": "p4-29",
+        "label": "Deepa gives birth to Sameera"
+      },
+      {
+        "id": "p4-43",
+        "label": "Dacca Radio invites Deepa to sing"
+      },
+      {
+        "id": "p4-46",
+        "label": "Deepa receives news of Raza’s death"
+      }
+    ],
+    "correctOrder": [
+      "p4-29",
+      "p4-43",
+      "p4-46",
+      "p4-47"
+    ],
+    "explanation": "Deepa gives birth to Sameera (chapter 20) → Dacca Radio invites Deepa to sing (chapter 22) → Deepa receives news of Raza’s death (chapter 22) → Deepa is prevented from attending Raza’s funeral (chapter 22).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-29"
+      },
+      {
+        "module": "plot",
+        "id": "p4-43"
+      },
+      {
+        "module": "plot",
+        "id": "p4-46"
+      },
+      {
+        "module": "plot",
+        "id": "p4-47"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-006",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "title": "News from Deepa",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p5-08",
+        "label": "Abdullah gives Priya Deepa’s letter"
+      },
+      {
+        "id": "p5-15",
+        "label": "Deepa receives a message from her family"
+      },
+      {
+        "id": "p5-11",
+        "label": "Jamini suggests contacting Hamid"
+      },
+      {
+        "id": "p5-21",
+        "label": "Deepa’s letter announces her upcoming concert in Satkhira"
+      }
+    ],
+    "correctOrder": [
+      "p5-08",
+      "p5-11",
+      "p5-15",
+      "p5-21"
+    ],
+    "explanation": "Abdullah gives Priya Deepa’s letter (chapter 24) → Jamini suggests contacting Hamid (chapter 24) → Deepa receives a message from her family (chapter 25) → Deepa’s letter announces her upcoming concert in Satkhira (chapter 26).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-08"
+      },
+      {
+        "module": "plot",
+        "id": "p5-11"
+      },
+      {
+        "module": "plot",
+        "id": "p5-15"
+      },
+      {
+        "module": "plot",
+        "id": "p5-21"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-007",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "title": "The sisters reunite",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p5-24",
+        "label": "The rescue party crosses into East Bengal"
+      },
+      {
+        "id": "p5-34",
+        "label": "Deepa leaves with Pari and Sameera"
+      },
+      {
+        "id": "p5-32",
+        "label": "Deepa finds Jamini backstage"
+      },
+      {
+        "id": "p5-39",
+        "label": "Priya discovers Amit has been seriously wounded"
+      }
+    ],
+    "correctOrder": [
+      "p5-24",
+      "p5-32",
+      "p5-34",
+      "p5-39"
+    ],
+    "explanation": "The rescue party crosses into East Bengal (chapter 26) → Deepa finds Jamini backstage (chapter 27) → Deepa leaves with Pari and Sameera (chapter 27) → Priya discovers Amit has been seriously wounded (chapter 28).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-24"
+      },
+      {
+        "module": "plot",
+        "id": "p5-32"
+      },
+      {
+        "module": "plot",
+        "id": "p5-34"
+      },
+      {
+        "module": "plot",
+        "id": "p5-39"
+      }
+    ]
+  },
+  {
+    "id": "timeline-plot-008",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "title": "Priya’s path forward",
+    "question": "Arrange the events in the order they are presented in the novel.",
+    "orderType": "narrative",
+    "items": [
+      {
+        "id": "p5-45",
+        "label": "Somnath and the sisters light Amit’s funeral pyre"
+      },
+      {
+        "id": "p5-58",
+        "label": "Priya meets Sarojini Naidu"
+      },
+      {
+        "id": "p5-43",
+        "label": "Amit dies before reaching Ranipur"
+      },
+      {
+        "id": "p5-55",
+        "label": "Priya hears news of Gandhi’s death"
+      },
+      {
+        "id": "p5-49",
+        "label": "Priya posts her refusal of Arthur’s marriage proposal"
+      }
+    ],
+    "correctOrder": [
+      "p5-43",
+      "p5-45",
+      "p5-49",
+      "p5-55",
+      "p5-58"
+    ],
+    "explanation": "Amit dies before reaching Ranipur (chapter 28) → Somnath and the sisters light Amit’s funeral pyre (chapter 28) → Priya posts her refusal of Arthur’s marriage proposal (chapter 28) → Priya hears news of Gandhi’s death (chapter 28) → Priya meets Sarojini Naidu (chapter 28).",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-43"
+      },
+      {
+        "module": "plot",
+        "id": "p5-45"
+      },
+      {
+        "module": "plot",
+        "id": "p5-49"
+      },
+      {
+        "module": "plot",
+        "id": "p5-55"
+      },
+      {
+        "module": "plot",
+        "id": "p5-58"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-001",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "title": "Early political milestones",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "annulment-of-bengal-s-partition",
+        "label": "Annulment of Bengal’s Partition is announced"
+      },
+      {
+        "id": "quit-india-movement",
+        "label": "Quit India Movement begins"
+      },
+      {
+        "id": "lahore-resolution",
+        "label": "Lahore Resolution"
+      },
+      {
+        "id": "bengal-famine",
+        "label": "Wartime Bengal Famine"
+      },
+      {
+        "id": "first-partition-of-bengal",
+        "label": "First Partition of Bengal takes effect"
+      }
+    ],
+    "correctOrder": [
+      "first-partition-of-bengal",
+      "annulment-of-bengal-s-partition",
+      "lahore-resolution",
+      "quit-india-movement",
+      "bengal-famine"
+    ],
+    "explanation": "First Partition of Bengal takes effect (16 October 1905) → Annulment of Bengal’s Partition is announced (12 December 1911) → Lahore Resolution (March 1940) → Quit India Movement begins (August 1942) → Wartime Bengal Famine (1943).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "first-partition-of-bengal"
+      },
+      {
+        "module": "history",
+        "id": "annulment-of-bengal-s-partition"
+      },
+      {
+        "module": "history",
+        "id": "lahore-resolution"
+      },
+      {
+        "module": "history",
+        "id": "quit-india-movement"
+      },
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-002",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "title": "The wartime and postwar transition",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "cabinet-mission",
+        "label": "Cabinet Mission visits India"
+      },
+      {
+        "id": "quit-india-movement",
+        "label": "Quit India Movement begins"
+      },
+      {
+        "id": "lahore-resolution",
+        "label": "Lahore Resolution"
+      },
+      {
+        "id": "bengal-famine",
+        "label": "Wartime Bengal Famine"
+      }
+    ],
+    "correctOrder": [
+      "lahore-resolution",
+      "quit-india-movement",
+      "bengal-famine",
+      "cabinet-mission"
+    ],
+    "explanation": "Lahore Resolution (March 1940) → Quit India Movement begins (August 1942) → Wartime Bengal Famine (1943) → Cabinet Mission visits India (1946, before August).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "lahore-resolution"
+      },
+      {
+        "module": "history",
+        "id": "quit-india-movement"
+      },
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      },
+      {
+        "module": "history",
+        "id": "cabinet-mission"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-003",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "title": "Bengal in 1946",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "gandhi-s-peace-mission",
+        "label": "Gandhi begins his Noakhali peace mission"
+      },
+      {
+        "id": "noakhali-violence",
+        "label": "Noakhali violence"
+      },
+      {
+        "id": "direct-action-day",
+        "label": "Direct Action Day"
+      },
+      {
+        "id": "cabinet-mission",
+        "label": "Cabinet Mission visits India"
+      }
+    ],
+    "correctOrder": [
+      "cabinet-mission",
+      "direct-action-day",
+      "noakhali-violence",
+      "gandhi-s-peace-mission"
+    ],
+    "explanation": "Cabinet Mission visits India (1946, before August) → Direct Action Day (16 August 1946) → Noakhali violence (October 1946) → Gandhi begins his Noakhali peace mission (November 1946).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "cabinet-mission"
+      },
+      {
+        "module": "history",
+        "id": "direct-action-day"
+      },
+      {
+        "module": "history",
+        "id": "noakhali-violence"
+      },
+      {
+        "module": "history",
+        "id": "gandhi-s-peace-mission"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-004",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "title": "From crisis to transfer of power",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "direct-action-day",
+        "label": "Direct Action Day"
+      },
+      {
+        "id": "announcement-of-the-partition-plan",
+        "label": "Partition Plan announced"
+      },
+      {
+        "id": "noakhali-violence",
+        "label": "Noakhali violence"
+      },
+      {
+        "id": "gandhi-s-peace-mission",
+        "label": "Gandhi begins his Noakhali peace mission"
+      }
+    ],
+    "correctOrder": [
+      "direct-action-day",
+      "noakhali-violence",
+      "gandhi-s-peace-mission",
+      "announcement-of-the-partition-plan"
+    ],
+    "explanation": "Direct Action Day (16 August 1946) → Noakhali violence (October 1946) → Gandhi begins his Noakhali peace mission (November 1946) → Partition Plan announced (3 June 1947).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "direct-action-day"
+      },
+      {
+        "module": "history",
+        "id": "noakhali-violence"
+      },
+      {
+        "module": "history",
+        "id": "gandhi-s-peace-mission"
+      },
+      {
+        "module": "history",
+        "id": "announcement-of-the-partition-plan"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-005",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "title": "The legal milestones of Partition",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "independence-and-partition",
+        "label": "India and Pakistan established as independent dominions under the Act"
+      },
+      {
+        "id": "announcement-of-the-partition-plan",
+        "label": "Partition Plan announced"
+      },
+      {
+        "id": "publication-of-the-radcliffe-award",
+        "label": "Radcliffe Award published"
+      },
+      {
+        "id": "indian-independence-act",
+        "label": "Indian Independence Act receives royal assent"
+      }
+    ],
+    "correctOrder": [
+      "announcement-of-the-partition-plan",
+      "indian-independence-act",
+      "independence-and-partition",
+      "publication-of-the-radcliffe-award"
+    ],
+    "explanation": "Partition Plan announced (3 June 1947) → Indian Independence Act receives royal assent (18 July 1947) → India and Pakistan established as independent dominions under the Act (15 August 1947) → Radcliffe Award published (17 August 1947).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "announcement-of-the-partition-plan"
+      },
+      {
+        "module": "history",
+        "id": "indian-independence-act"
+      },
+      {
+        "module": "history",
+        "id": "independence-and-partition"
+      },
+      {
+        "module": "history",
+        "id": "publication-of-the-radcliffe-award"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-006",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "title": "Partition and its aftermath",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "indian-independence-act",
+        "label": "Indian Independence Act receives royal assent"
+      },
+      {
+        "id": "independence-and-partition",
+        "label": "India and Pakistan established as independent dominions under the Act"
+      },
+      {
+        "id": "nehru-liaquat-pact",
+        "label": "Nehru–Liaquat Pact signed"
+      },
+      {
+        "id": "renewed-displacement",
+        "label": "Renewed refugee crisis in Bengal documented by Nehru"
+      },
+      {
+        "id": "publication-of-the-radcliffe-award",
+        "label": "Radcliffe Award published"
+      }
+    ],
+    "correctOrder": [
+      "indian-independence-act",
+      "independence-and-partition",
+      "publication-of-the-radcliffe-award",
+      "renewed-displacement",
+      "nehru-liaquat-pact"
+    ],
+    "explanation": "Indian Independence Act receives royal assent (18 July 1947) → India and Pakistan established as independent dominions under the Act (15 August 1947) → Radcliffe Award published (17 August 1947) → Renewed refugee crisis in Bengal documented by Nehru (5 April 1950) → Nehru–Liaquat Pact signed (8 April 1950).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "indian-independence-act"
+      },
+      {
+        "module": "history",
+        "id": "independence-and-partition"
+      },
+      {
+        "module": "history",
+        "id": "publication-of-the-radcliffe-award"
+      },
+      {
+        "module": "history",
+        "id": "renewed-displacement"
+      },
+      {
+        "module": "history",
+        "id": "nehru-liaquat-pact"
+      }
+    ]
+  },
+  {
+    "id": "timeline-history-007",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "title": "A longer view of Bengal",
+    "question": "Arrange the events from earliest to latest.",
+    "orderType": "chronological",
+    "items": [
+      {
+        "id": "annulment-of-bengal-s-partition",
+        "label": "Annulment of Bengal’s Partition is announced"
+      },
+      {
+        "id": "bengal-famine",
+        "label": "Wartime Bengal Famine"
+      },
+      {
+        "id": "publication-of-the-radcliffe-award",
+        "label": "Radcliffe Award published"
+      },
+      {
+        "id": "first-partition-of-bengal",
+        "label": "First Partition of Bengal takes effect"
+      },
+      {
+        "id": "noakhali-violence",
+        "label": "Noakhali violence"
+      },
+      {
+        "id": "nehru-liaquat-pact",
+        "label": "Nehru–Liaquat Pact signed"
+      }
+    ],
+    "correctOrder": [
+      "first-partition-of-bengal",
+      "annulment-of-bengal-s-partition",
+      "bengal-famine",
+      "noakhali-violence",
+      "publication-of-the-radcliffe-award",
+      "nehru-liaquat-pact"
+    ],
+    "explanation": "First Partition of Bengal takes effect (16 October 1905) → Annulment of Bengal’s Partition is announced (12 December 1911) → Wartime Bengal Famine (1943) → Noakhali violence (October 1946) → Radcliffe Award published (17 August 1947) → Nehru–Liaquat Pact signed (8 April 1950).",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "first-partition-of-bengal"
+      },
+      {
+        "module": "history",
+        "id": "annulment-of-bengal-s-partition"
+      },
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      },
+      {
+        "module": "history",
+        "id": "noakhali-violence"
+      },
+      {
+        "module": "history",
+        "id": "publication-of-the-radcliffe-award"
+      },
+      {
+        "module": "history",
+        "id": "nehru-liaquat-pact"
+      }
+    ]
+  }
+]

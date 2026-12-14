@@ -1,0 +1,302 @@
+[
+  {
+    "id": "flashcard-history-001",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What new province was created by the 1905 division?",
+    "answer": "Eastern Bengal and Assam",
+    "explanation": "The division reorganised Bengal under colonial administration.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "first-partition-of-bengal"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-002",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "In which year did Bengal’s reunification formally take effect?",
+    "answer": "1912",
+    "explanation": "The reversal had been announced in 1911.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "annulment-of-bengal-s-partition"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-003",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which movement emerged in opposition to the 1905 Partition of Bengal?",
+    "answer": "Swadeshi movement",
+    "explanation": "Boycott and promotion of indigenous goods became important forms of opposition.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "indian-nationalism"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-004",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "In which city was the All-India Muslim League founded in 1906?",
+    "answer": "Dhaka (Dacca)",
+    "explanation": "The organisation emerged in the context of political mobilisation in Bengal.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "congress-and-the-muslim-league"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-005",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Which Bengali political leader moved the Lahore Resolution?",
+    "answer": "A. K. Fazlul Huq",
+    "explanation": "He presented the resolution on the Muslim League platform.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "lahore-resolution"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-006",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What was the central demand of the Quit India Movement?",
+    "answer": "An end to British rule in India",
+    "explanation": "Congress adopted the resolution during the Second World War.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "quit-india-movement"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-007",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "During which global conflict did the 1943 Bengal Famine occur?",
+    "answer": "Second World War",
+    "explanation": "The crisis took place in wartime Bengal.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-008",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "In which year did the Cabinet Mission arrive in India?",
+    "answer": "1946",
+    "explanation": "British ministers sought agreement on India’s constitutional future.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "cabinet-mission"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-009",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Why did the Cabinet Mission not achieve a lasting constitutional settlement?",
+    "answer": "Political leaders could not reach a lasting agreement",
+    "explanation": "The mission failed to reconcile the principal parties’ constitutional positions.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "cabinet-mission"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-010",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "In which city did severe communal violence erupt in August 1946 around Direct Action Day?",
+    "answer": "Calcutta (Kolkata)",
+    "explanation": "The violence became a major episode in Bengal’s pre-Partition history.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "direct-action-day"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-011",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What principle guided Gandhi’s response to communal violence in Noakhali?",
+    "answer": "Nonviolence and reconciliation",
+    "explanation": "His peace mission sought to rebuild trust between communities.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "gandhi-s-peace-mission"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-012",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Name the two leaders associated with the United Bengal proposal.",
+    "answer": "Huseyn Shaheed Suhrawardy and Sarat Chandra Bose",
+    "explanation": "They advocated an independent Bengal without partitioning it.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "the-united-bengal-proposal"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-013",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why did the United Bengal proposal fail politically?",
+    "answer": "It lacked sufficient support from the major political parties",
+    "explanation": "The alternative did not secure a majority within any major party.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "the-united-bengal-proposal"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-014",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which two dominions were established under the Indian Independence Act?",
+    "answer": "India and Pakistan",
+    "explanation": "The law provided the legal basis for their independence.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "indian-independence-act"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-015",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which country did West Bengal become part of in 1947?",
+    "answer": "India",
+    "explanation": "Bengal was divided between the new dominions.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "independence-and-partition"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-016",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What present-day country corresponds to the eastern part of Pakistan formed in 1947?",
+    "answer": "Bangladesh",
+    "explanation": "East Bengal became part of Pakistan before Bangladesh emerged as an independent country.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "partition-and-the-radcliffe-line"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-017",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Was migration from East Bengal into India confined to August 1947?",
+    "answer": "No. It continued in subsequent years.",
+    "explanation": "The movement of refugees and their resettlement were prolonged processes.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "refugees-and-displacement"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-018",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which year saw renewed minority insecurity and displacement addressed by the Nehru–Liaquat agreement?",
+    "answer": "1950",
+    "explanation": "The agreement addressed minority security and the needs of migrants.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "renewed-displacement"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-019",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "In which year was the Nehru–Liaquat Pact concluded?",
+    "answer": "1950",
+    "explanation": "Nehru’s cable records the conclusion of the agreement on 8 April.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "nehru-liaquat-pact"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-history-020",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which two present-day regions are home to the Baul musical tradition?",
+    "answer": "Bangladesh and West Bengal, India",
+    "explanation": "The tradition crosses the international boundary within the Bengali cultural region.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "religious-coexistence"
+      }
+    ]
+  }
+]

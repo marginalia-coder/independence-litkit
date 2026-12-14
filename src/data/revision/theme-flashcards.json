@@ -1,0 +1,186 @@
+[
+  {
+    "id": "flashcard-themes-001",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What distinction underlies Freedom and Independence in LitKit?",
+    "answer": "National liberation and individual freedom.",
+    "explanation": "Political freedom does not automatically remove personal restrictions.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "independence"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-002",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Name the four motifs listed in Gender and Agency.",
+    "answer": "Medicine, embroidery, music and marriage.",
+    "explanation": "The list connects professional, creative and social dimensions of agency.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "gender"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-003",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does LitKit describe the family’s dual role?",
+    "answer": "A source of support and a source of conflict.",
+    "explanation": "Affection and shared obligations coexist with competing desires.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "sisterhood"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-004",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Name two non-object commitments or constraints that complicate love in LitKit’s reading.",
+    "answer": "Professional aspirations and social expectations (religious divisions are also valid).",
+    "explanation": "The theme situates romance within other commitments and pressures.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "love"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-005",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What contrast structures Religion and Communal Identity?",
+    "answer": "Communal hostility and solidarity across religious boundaries.",
+    "explanation": "The reading distinguishes antagonism from cooperation.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "religion"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-006",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What three possible bases of belonging does LitKit’s Partition theme ask readers to consider?",
+    "answer": "Geography, community and personal relationships.",
+    "explanation": "The theme questions whether national territory alone defines belonging.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "partition"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-007",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Name three forms of care identified in LitKit’s overview.",
+    "answer": "Medical treatment, domestic labour and financial assistance (emotional support is also valid).",
+    "explanation": "The theme includes practical, economic and emotional forms of support.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "care"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-008",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which four motifs are listed under Loss, Survival and Resilience?",
+    "answer": "Kanthas, music, chess and personal possessions.",
+    "explanation": "These are the motifs selected in LitKit’s thematic reading.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "resilience"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-009",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does Priya respond when her schooling is curtailed?",
+    "answer": "She studies independently and matriculates with high marks.",
+    "explanation": "Her response illustrates educational agency despite gendered expectations.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "gender"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-010",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which textile motif in Sisterhood and Family is also a motif in Loss, Survival and Resilience?",
+    "answer": "Kanthas.",
+    "explanation": "Both theme records list kanthas; the opening establishes the importance of Bina’s quiltmaking.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "sisterhood"
+      },
+      {
+        "module": "themes",
+        "id": "resilience"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-011",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What does Nabakumar and Abdullah’s recollection of the freedom struggle illustrate?",
+    "answer": "Cooperation across communal boundaries.",
+    "explanation": "Their shared memories describe participation by people from different communities.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "religion"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-themes-012",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Which language does Raza defend against the proposed imposition of Urdu in East Bengal?",
+    "answer": "Bengali.",
+    "explanation": "Raza explicitly associates his mother tongue with identity, illustrating a cultural dimension of belonging.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "partition"
+      }
+    ]
+  }
+]

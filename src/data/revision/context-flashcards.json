@@ -1,0 +1,122 @@
+[
+  {
+    "id": "flashcard-context-001",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Where did Divakaruni pursue her master’s degree?",
+    "answer": "Wright State University in Dayton, Ohio.",
+    "explanation": "The Rice University biographical profile identifies this as the institution for her master’s studies.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "author"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-002",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which organisation supporting survivors of domestic violence did Divakaruni co-found?",
+    "answer": "Maitri.",
+    "explanation": "Her involvement in Maitri reflects her work supporting South Asian women.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "author"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-003",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Name two types of visual material Divakaruni uses in her writing research.",
+    "answer": "Any two of paintings, photographs and maps.",
+    "explanation": "She describes these materials as aids to imagining the settings of her fiction.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-004",
+    "category": "context",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Why did Divakaruni give the openings of the novel’s sections a folktale-like quality?",
+    "answer": "To give a story rooted in a particular historical period a timeless quality.",
+    "explanation": "She explains this formal choice in her February 2023 interview.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-005",
+    "category": "context",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What two kinds of independence does the novel’s title bring together?",
+    "answer": "National liberation and individual freedom.",
+    "explanation": "Divakaruni describes exploring the struggle for freedom through the sisters’ different understandings of independence.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-006",
+    "category": "context",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Which publishers issued Independence in India and the United States?",
+    "answer": "HarperCollins India and William Morrow/HarperCollins, respectively.",
+    "explanation": "The author’s official book page identifies the publishers in both markets.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-007",
+    "category": "context",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Whose perspective shapes The Forest of Enchantments?",
+    "answer": "Sita’s.",
+    "explanation": "This novel retells the Ramayana with Sita as its central voice.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-context-008",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which related novel centres on the bond between two cousins?",
+    "answer": "Sister of My Heart.",
+    "explanation": "The official description introduces Anju and Sudha as women bound by a close familial friendship.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "beyond"
+      }
+    ]
+  }
+]

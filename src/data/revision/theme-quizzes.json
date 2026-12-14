@@ -1,0 +1,317 @@
+[
+  {
+    "id": "quiz-themes-001",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which two levels of freedom does LitKit’s Freedom and Independence theme distinguish?",
+    "options": [
+      "National and personal freedom",
+      "Religious and linguistic freedom only",
+      "Freedom of travel and trade only",
+      "Freedom from all personal relationships"
+    ],
+    "correctAnswer": "National and personal freedom",
+    "explanation": "The theme contrasts national liberation with the sisters’ individual aspirations.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "independence"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-002",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "In LitKit’s Gender and Agency reading, which issue is illustrated by Bina’s objection to further schooling for her daughters?",
+    "options": [
+      "A lack of interest in education among all three sisters",
+      "Gendered expectations about education",
+      "A prohibition on village schools",
+      "A disagreement about national borders"
+    ],
+    "correctAnswer": "Gendered expectations about education",
+    "explanation": "Bina worries that educated women may struggle to find husbands; Priya continues studying independently.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "gender"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-003",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which tension is central to LitKit’s Sisterhood and Family theme?",
+    "options": [
+      "Rural farming versus industrial production",
+      "Colonial administration versus provincial government",
+      "Shared responsibilities versus individual desires",
+      "Medical diagnosis versus surgical treatment"
+    ],
+    "correctAnswer": "Shared responsibilities versus individual desires",
+    "explanation": "The theme treats family as a source of both support and conflict.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "sisterhood"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-004",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which early scene best illustrates care without an expectation of financial reward?",
+    "options": [
+      "Somnath owning a shipping business",
+      "Priya playing chess with Somnath",
+      "Deepa admiring the Chowdhury mansion",
+      "Nabakumar treating patients who cannot pay"
+    ],
+    "correctAnswer": "Nabakumar treating patients who cannot pay",
+    "explanation": "Nabakumar’s willingness to treat patients without payment is established at the beginning.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "care"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-005",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which example supports LitKit’s emphasis on solidarity across religious boundaries?",
+    "options": [
+      "Nabakumar and Abdullah remembering their joint freedom struggle",
+      "Bina saving for dowries",
+      "Somnath teaching Priya chess",
+      "The sisters listening to romantic music"
+    ],
+    "correctAnswer": "Nabakumar and Abdullah remembering their joint freedom struggle",
+    "explanation": "Their recollection describes people from different communities joining the struggle against colonial rule.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "religion"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-006",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which motif pair is explicitly listed under Partition, Home and Belonging?",
+    "options": [
+      "Chess and personal possessions",
+      "Rivers and borders",
+      "Medicine and childbirth",
+      "Letters and the kadam tree"
+    ],
+    "correctAnswer": "Rivers and borders",
+    "explanation": "The theme uses rivers and borders to explore how Partition transforms familiar landscapes.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "partition"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-007",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What tension does LitKit’s Love and Desire theme emphasise?",
+    "options": [
+      "Romantic fulfilment versus agricultural policy",
+      "Political independence versus colonial taxation",
+      "Romantic fulfilment versus other commitments",
+      "Medical treatment versus charitable funding"
+    ],
+    "correctAnswer": "Romantic fulfilment versus other commitments",
+    "explanation": "Romantic relationships are shaped by competing ambitions, expectations and obligations.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "love"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-008",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which combination appears in LitKit’s account of how resilience emerges?",
+    "options": [
+      "Wealth, status, isolation and forgetting",
+      "Borders, taxation, elections and trade",
+      "Marriage, obedience, silence and withdrawal",
+      "Work, creativity, relationships and memory"
+    ],
+    "correctAnswer": "Work, creativity, relationships and memory",
+    "explanation": "The theme identifies work, creativity, relationships and preserving memories as ways of rebuilding life.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "resilience"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-009",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which early detail connects Bina’s embroidery to women’s economic agency?",
+    "options": [
+      "Her wedding quilts help support the household",
+      "She makes quilts exclusively for political rallies",
+      "She refuses to sell any needlework",
+      "She buys quilts from Somnath’s shipping company"
+    ],
+    "correctAnswer": "Her wedding quilts help support the household",
+    "explanation": "The opening describes Bina as a sought-after quiltmaker whose work supports the family.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "gender"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-010",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which question is explicitly posed in LitKit’s Freedom and Independence discussion section?",
+    "options": [
+      "What makes a place feel like home?",
+      "Does national independence necessarily lead to individual freedom?",
+      "When does love become possessiveness?",
+      "What role does creative work play in recovery?"
+    ],
+    "correctAnswer": "Does national independence necessarily lead to individual freedom?",
+    "explanation": "The question distinguishes political change from the freedoms available to individuals.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "independence"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-011",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What does the sisters’ shared response to the radio song in Calcutta suggest in LitKit’s thematic framework?",
+    "options": [
+      "The sisters have identical musical tastes",
+      "The sisters reject all forms of music",
+      "Shared aspirations can coexist with differences between the sisters",
+      "The sisters have no interest in life beyond Ranipur"
+    ],
+    "correctAnswer": "Shared aspirations can coexist with differences between the sisters",
+    "explanation": "Despite different musical preferences, the sisters are drawn into shared dreams of travel and crossing boundaries.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "sisterhood"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-012",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which aspect of Priya’s assistance at a difficult childbirth best connects with Care and Sacrifice?",
+    "options": [
+      "The pursuit of a profitable shipping business",
+      "A competition for a marriage alliance",
+      "A debate about provincial borders",
+      "Practical medical care for another person"
+    ],
+    "correctAnswer": "Practical medical care for another person",
+    "explanation": "Priya follows her father’s instructions during an emergency delivery, helping care for mother and child.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "care"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-013",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Which motif listed under Love and Desire is a tree?",
+    "options": [
+      "The kadam tree",
+      "The banyan tree",
+      "The neem tree",
+      "The mango tree"
+    ],
+    "correctAnswer": "The kadam tree",
+    "explanation": "The kadam tree appears in a scene of romantic intimacy and is listed in the theme’s motifs.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "love"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-014",
+    "category": "themes",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which question appears in LitKit’s Partition, Home and Belonging discussion section?",
+    "options": [
+      "Can caring for others become a form of independence?",
+      "Can someone belong to more than one nation or community?",
+      "When does familial responsibility become a burden?",
+      "Is Jamini’s agency less visible than Priya’s?"
+    ],
+    "correctAnswer": "Can someone belong to more than one nation or community?",
+    "explanation": "The question explores belonging beyond a single national or communal identity.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "partition"
+      }
+    ]
+  },
+  {
+    "id": "quiz-themes-015",
+    "category": "themes",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Which later development illustrates economic independence through the sisters’ textile work?",
+    "options": [
+      "Purchasing Somnath’s shipping company",
+      "Opening a government hospital together",
+      "Supplying four Calcutta stores with quilts and embroidered bedcovers",
+      "Ending all commercial activity"
+    ],
+    "correctAnswer": "Supplying four Calcutta stores with quilts and embroidered bedcovers",
+    "explanation": "The novel describes their supply arrangements and Deepa’s skill in negotiating prices.",
+    "relatedLinks": [
+      {
+        "module": "themes",
+        "id": "independence"
+      }
+    ]
+  }
+]

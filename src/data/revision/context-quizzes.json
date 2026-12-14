@@ -1,0 +1,212 @@
+[
+  {
+    "id": "quiz-context-001",
+    "category": "context",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "In which Indian city was Chitra Banerjee Divakaruni born?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "Delhi",
+      "Chennai"
+    ],
+    "correctAnswer": "Kolkata",
+    "explanation": "The Rice University archive identifies Kolkata as her birthplace.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "author"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-002",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "At which university did Divakaruni complete her doctorate?",
+    "options": [
+      "Wright State University",
+      "Rice University",
+      "University of Houston",
+      "University of California, Berkeley"
+    ],
+    "correctAnswer": "University of California, Berkeley",
+    "explanation": "Her doctoral degree was awarded by UC Berkeley.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "author"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-003",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which award did Independence receive in 2024?",
+    "options": [
+      "American Book Award",
+      "PEN/Faulkner Award",
+      "Booker Prize",
+      "Pulitzer Prize for Fiction"
+    ],
+    "correctAnswer": "American Book Award",
+    "explanation": "Both her official biography and university profile record the 2024 award.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "author"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-004",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which novel did Divakaruni finish before beginning to develop the idea for Independence?",
+    "options": [
+      "Sister of My Heart",
+      "The Palace of Illusions",
+      "The Last Queen",
+      "Before We Visit the Goddess"
+    ],
+    "correctAnswer": "The Last Queen",
+    "explanation": "She wanted to follow her account of resistance to British expansion with a novel about the achievement of independence.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-005",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which 1946 event did Divakaruni say her mother experienced in Calcutta?",
+    "options": [
+      "The Cabinet Mission negotiations",
+      "Direct Action Day",
+      "The Lahore Resolution",
+      "The announcement of the Mountbatten Plan"
+    ],
+    "correctAnswer": "Direct Action Day",
+    "explanation": "Her mother’s recollections of the violence contributed to the author’s research.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-006",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why did Divakaruni choose Bengal as the setting for Independence?",
+    "options": [
+      "She wanted to recreate the history of the Sikh kingdom",
+      "She had no personal connection to the region",
+      "She intended to focus on the western border of India",
+      "Her personal ties to Bengal and its comparatively underrepresented Partition experience in English"
+    ],
+    "correctAnswer": "Her personal ties to Bengal and its comparatively underrepresented Partition experience in English",
+    "explanation": "She identified both her regional background and the relative scarcity of English-language accounts of eastern Partition.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-007",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which storytelling tradition inspired the three-sister structure of Independence?",
+    "options": [
+      "Bengali folktales",
+      "Greek tragedies",
+      "Arthurian romances",
+      "Norse sagas"
+    ],
+    "correctAnswer": "Bengali folktales",
+    "explanation": "Divakaruni discusses the recurring trio of sisters in Bengali oral storytelling.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-008",
+    "category": "context",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "Which novel by Rabindranath Tagore did Divakaruni specifically mention in connection with writing Independence?",
+    "options": [
+      "Gora",
+      "Chokher Bali",
+      "The Home and the World",
+      "The Wreck"
+    ],
+    "correctAnswer": "The Home and the World",
+    "explanation": "In her January 2023 interview she identifies this particular novel as an influence.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "making"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-009",
+    "category": "context",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which epic does The Palace of Illusions reinterpret?",
+    "options": [
+      "The Ramayana",
+      "The Mahabharata",
+      "The Iliad",
+      "The Odyssey"
+    ],
+    "correctAnswer": "The Mahabharata",
+    "explanation": "The novel retells the Mahabharata through Panchaali (Draupadi).",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "beyond"
+      }
+    ]
+  },
+  {
+    "id": "quiz-context-010",
+    "category": "context",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which related novel follows three generations of women across India and the United States?",
+    "options": [
+      "The Last Queen",
+      "The Forest of Enchantments",
+      "The Palace of Illusions",
+      "Before We Visit the Goddess"
+    ],
+    "correctAnswer": "Before We Visit the Goddess",
+    "explanation": "The official description identifies a multigenerational story spanning Bengal and Houston.",
+    "relatedLinks": [
+      {
+        "module": "context",
+        "id": "beyond"
+      }
+    ]
+  }
+]
