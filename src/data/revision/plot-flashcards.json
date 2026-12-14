@@ -1,0 +1,302 @@
+[
+  {
+    "id": "flashcard-plot-001",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Who summons Priya home after Nabakumar returns unexpectedly from Calcutta?",
+    "answer": "Jamini.",
+    "explanation": "She interrupts Priya’s visit to the Chowdhury household.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-01"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-002",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Who asks Nabakumar to help Fatima during childbirth?",
+    "answer": "Hamid, a fisherman.",
+    "explanation": "He seeks medical assistance for his wife.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-03"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-003",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What historical crisis strengthened Nabakumar’s commitment to treating the urban poor?",
+    "answer": "The Bengal Famine.",
+    "explanation": "The suffering he witnessed motivates his charitable medical work.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-04"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-004",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which year’s civil disobedience movement do Nabakumar and Abdullah recall joining?",
+    "answer": "1930.",
+    "explanation": "They recount their participation and imprisonment by the British.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-06"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-005",
+    "category": "plot",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Where does Bina buy embroidery materials during the Calcutta outing?",
+    "answer": "New Market.",
+    "explanation": "She also seeks buyers for her kanthas.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-09"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-006",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What does Jamini do in response to Nabakumar’s final request?",
+    "answer": "She sings a patriotic Tagore song celebrating Bengal as mother.",
+    "explanation": "She understands his request when he struggles to speak.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p1-13"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-007",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What does Shibani Talukdar demand when cancelling her bridal quilt order?",
+    "answer": "The return of her advance.",
+    "explanation": "Bina insists on repaying her despite the family’s financial difficulties.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-04"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-008",
+    "category": "plot",
+    "difficulty": "hard",
+    "spoiler": true,
+    "question": "What does Bina reenact during her sleepwalking journey to the Sarasi?",
+    "answer": "The scattering of Nabakumar’s ashes.",
+    "explanation": "She uses an imaginary vessel, and her daughters accompany her home.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-07"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-009",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What alternative to selling the family’s remaining jewellery does Deepa propose?",
+    "answer": "Travelling to Calcutta with Priya to find buyers for their quilts.",
+    "explanation": "Jamini volunteers to stay home and care for Bina.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-09"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-010",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What two medical problems does Priya identify in Somnath during her examination?",
+    "answer": "An irregular heartbeat and elevated blood pressure.",
+    "explanation": "She recommends medication, exercise and dietary changes.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-11"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-011",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What study materials does Raza bring Priya?",
+    "answer": "Medical textbooks, previous examination questions and notes.",
+    "explanation": "He wants to help her prepare for the entrance examination.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p2-13"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-012",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "How does Jamini secretly damage Priya’s engagement sari?",
+    "answer": "She punctures it with Bina’s embroidery scissors.",
+    "explanation": "She conceals the damage in a place where it will not be apparent.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-02"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-013",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does the film Amit takes Jamini to see upset her?",
+    "answer": "Its portrayal of romantic jealousy reminds her of her own feelings.",
+    "explanation": "Amit misunderstands the reason for her tears.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p3-05"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-014",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Who telephones Priya every Saturday during her studies in America?",
+    "answer": "Marianne.",
+    "explanation": "Marianne lives in New York while Priya studies at the Woman’s Medical College.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-06"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-015",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What earlier experience helps Priya assist in a caesarean delivery during medical training?",
+    "answer": "Helping her father perform an emergency delivery in Ranipur.",
+    "explanation": "The procedure earns her the respect of her classmates.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p4-08"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-016",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Whose help does Jamini suggest seeking to contact Sharif?",
+    "answer": "Hamid’s.",
+    "explanation": "She remembers that Nabakumar and Priya previously helped his family.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-11"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-017",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does Priya lose her place at the American medical college?",
+    "answer": "The committee refuses to extend her leave after prolonged absence and missed classes.",
+    "explanation": "Arthur unsuccessfully attempts to persuade the committee to reconsider.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-48"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-018",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does Priya miss Sarojini Naidu’s speech at the Maidan?",
+    "answer": "She treats a child with a serious leg fracture and accompanies him to a better-equipped clinic.",
+    "explanation": "She pays for his operation with money intended for a donation.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "p5-57"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-019",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Who takes over management of the deteriorating Chowdhury estate?",
+    "answer": "Deepa.",
+    "explanation": "She oversees expenditure, rent collection and business matters.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "ep-03"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-plot-020",
+    "category": "plot",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What encourages Bina to resume embroidery in the epilogue?",
+    "answer": "Making a quilt for Sameera.",
+    "explanation": "She and Jamini subsequently rebuild their quilt business.",
+    "relatedLinks": [
+      {
+        "module": "plot",
+        "id": "ep-06"
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+.revision-dashboard { display: flex; flex-direction: column; gap: .75rem; min-width: 0; }
+.revision-dashboard-overview, .revision-stat-card { border: 1px solid var(--revision-border); background: var(--revision-surface); border-radius: .75rem; padding: 1rem; min-width: 0; }
+.revision-dashboard-overview { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .75rem; }
+.revision-dashboard-overview h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.65rem; line-height: 1.2; margin: 0 0 .25rem; font-weight: 500; }
+.revision-dashboard-overview p, .revision-stat-card p, .revision-storage-controls p { font-size: .78rem; color: var(--revision-muted); line-height: 1.5; margin: 0; }
+.revision-dashboard-meter { display: flex; align-items: center; gap: .75rem; flex-basis: 100%; color: var(--revision-accent); font-size: .75rem; }
+.revision-dashboard-meter .revision-progress-track { flex: 1; }
+.revision-dashboard-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+.revision-stat-card { display: flex; flex-direction: column; gap: .65rem; }
+.revision-stat-heading { display: flex; align-items: center; gap: .5rem; color: var(--revision-muted); }
+.revision-stat-heading svg { flex-shrink: 0; color: var(--revision-accent); }
+.revision-stat-heading h3 { margin: 0; font-size: .85rem; font-weight: 500; }
+.revision-stat-value { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--revision-accent); font-size: 2rem; font-weight: 500; line-height: 1.1; }
+.revision-stat-card dl { display: flex; flex-direction: column; gap: .35rem; margin: 0; font-size: .72rem; color: var(--revision-muted); }
+.revision-stat-card dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .5rem; }
+.revision-stat-card dd { margin: 0; color: var(--revision-text); font-variant-numeric: tabular-nums; }
+.revision-mastery-button.is-mastered { color: #b7e0c8; background: #203b32; border-color: #83bca0; }
+.revision-storage-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding: 1rem 0; border-top: 1px solid var(--revision-border); }
+@media (max-width: 850px) { .revision-dashboard-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 380px) { .revision-dashboard-grid { grid-template-columns: minmax(0, 1fr); } }

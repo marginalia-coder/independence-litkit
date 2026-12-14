@@ -7,6 +7,7 @@ import themes from '../data/themes.json'
 import { readShowSpoilers } from '../utils/plotNavigation.js'
 import './ContextExplorer.css'
 
+
 const icons = { author: UserRound, making: Feather, beyond: LibraryBig }
 
 function ExternalLink({ url, children, title }) {
@@ -182,7 +183,19 @@ function BeyondView({ content }) {
 }
 
 export default function ContextExplorer() {
-  const [activeId, setActiveId] = useState('author')
+  const [activeId, setActiveId] = useState(() => {
+    const params = new URLSearchParams(
+      window.location.hash.split('?')[1] ?? ''
+    );
+
+    const requestedTab = params.get('tab');
+
+    return contextTabs.some(
+      (tab) => tab.id === requestedTab
+    )
+      ? requestedTab
+      : 'author';
+  });
   const [showSpoilers] = useState(readShowSpoilers)
   const active = contextTabs.find(tab => tab.id === activeId) || contextTabs[0]
   return <div className="context-explorer">
@@ -190,7 +203,7 @@ export default function ContextExplorer() {
       const Icon = icons[tab.id]
       return <button key={tab.id} type="button" aria-pressed={active.id === tab.id} onClick={() => setActiveId(tab.id)}><Icon size={20} aria-hidden="true" /><span>{tab.label}</span></button>
     })}</nav>
-    <p className="ctx-intro">Explore the author, inspirations and literary world behind <em>Independence</em>. External sources may contain spoilers.</p>
+    <p className="ctx-intro">External sources may contain spoilers.</p>
     {active.id === 'beyond' ? <BeyondView content={active.content} /> : <ReadingView key={active.id} content={active.content} showSpoilers={showSpoilers} isAuthor={active.id === 'author'} />}
   </div>
 }

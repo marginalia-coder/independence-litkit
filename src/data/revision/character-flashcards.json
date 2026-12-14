@@ -1,0 +1,302 @@
+[
+  {
+    "id": "flashcard-characters-001",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What specialised craft helps Bina support her family?",
+    "answer": "Making wedding kanthas",
+    "explanation": "She is a skilled quiltmaker.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "bina"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-002",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What is Somnath’s social position in Ranipur?",
+    "answer": "A zamindar",
+    "explanation": "He owns much of the village’s farmland.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "somnath"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-003",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What is Priya’s full given name as Jamini calls it?",
+    "answer": "Bishnupriya",
+    "explanation": "Jamini uses her full name in the opening chapter.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "priya"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-004",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which physical difference affects Jamini’s gait?",
+    "answer": "Her left leg is slightly shorter.",
+    "explanation": "The novel describes her uneven walk.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "jamini"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-005",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How much older is Amit than Priya?",
+    "answer": "Two years.",
+    "explanation": "The opening chapter states their age difference.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-006",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What is the name of Amit’s horse?",
+    "answer": "Sultan.",
+    "explanation": "He names Sultan when speaking of handing the horse to the groom.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-007",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which poet’s songs does Nabakumar teach his daughters?",
+    "answer": "Rabindranath Tagore.",
+    "explanation": "He shares many of Tagore’s songs with them.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "nabakumar"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-008",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which sister cannot sing despite knowing the lyrics?",
+    "answer": "Priya.",
+    "explanation": "She shares this limitation with Bina.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "priya"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-009",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What design appears on the kantha Deepa selects for New Market?",
+    "answer": "A bridal procession.",
+    "explanation": "Deepa chooses the quilt depicting a bride travelling in a palanquin.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-010",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What does Bina pack for the emergency childbirth visit?",
+    "answer": "Old clean saris and a baby quilt.",
+    "explanation": "She provides supplies despite concerns about the late-night call.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "bina"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-011",
+    "category": "characters",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "What is the pattern on the baby quilt given to Hamid?",
+    "answer": "Butterflies.",
+    "explanation": "Priya gives him one of Bina’s simpler quilts.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "hamid"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-012",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Why does Deepa stop practising singing?",
+    "answer": "Jamini asks her to let singing be her special accomplishment.",
+    "explanation": "Deepa yields this activity to her sister.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-013",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "What profession does Raza practise alongside his political work?",
+    "answer": "Medicine.",
+    "explanation": "Abdullah describes him as a talented doctor.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "raza"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-014",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What epithet does Abdullah use for Sarojini Naidu?",
+    "answer": "The Nightingale of India.",
+    "explanation": "He recalls her poetry and courage during the independence struggle.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "sarojini-naidu"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-015",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does Deepa comfort Bina during the discussion of the Salt March?",
+    "answer": "She takes her mother’s hand under the table.",
+    "explanation": "The gesture follows Bina’s account of her distress.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-016",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "How does Amit propose fitting the clinic, shopping and cinema into one day?",
+    "answer": "By taking the car and leaving early.",
+    "explanation": "His plan resolves the disagreement over the itinerary.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-017",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Why does Mrs. Kelly favour porridge?",
+    "answer": "It is cheap and filling.",
+    "explanation": "Her economical approach shapes the boardinghouse meals.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mrs-kelly"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-018",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "Which aspect of medicine does Priya expect to enjoy most?",
+    "answer": "Delivering babies.",
+    "explanation": "Observing childbirth reinforces her interest.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "priya"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-019",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What game does Sameera play with Somnath in the epilogue?",
+    "answer": "Chess.",
+    "explanation": "Their game recalls Priya’s childhood with Somnath.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "sameera"
+      }
+    ]
+  },
+  {
+    "id": "flashcard-characters-020",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "What familiar accessory does Manorama still carry in the epilogue?",
+    "answer": "Her keys.",
+    "explanation": "The keys remain a visible sign of her household role.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "manorama"
+      }
+    ]
+  }
+]

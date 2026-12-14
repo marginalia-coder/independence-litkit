@@ -283,6 +283,82 @@ function run() {
     log.log(`${label}: ${actual} (baseline ${expected})`)
     warn(actual === expected, `${label}: baseline changed`)
   }
+  // Revision: validate all activity datasets and internal navigation targets.
+  const revisionFiles = [
+    ['plot-quizzes', 'quiz', 'plot', 30],
+    ['plot-flashcards', 'flashcard', 'plot', 20],
+    ['character-quizzes', 'quiz', 'characters', 25],
+    ['character-flashcards', 'flashcard', 'characters', 20],
+    ['character-challenges', 'character', 'characters', 30],
+    ['history-quizzes', 'quiz', 'history', 20],
+    ['history-flashcards', 'flashcard', 'history', 20],
+    ['theme-quizzes', 'quiz', 'themes', 15],
+    ['theme-flashcards', 'flashcard', 'themes', 12],
+    ['context-quizzes', 'quiz', 'context', 10],
+    ['context-flashcards', 'flashcard', 'context', 8],
+    ['timeline-challenges', 'timeline', null, 15]
+  ]
+  const revisionTargets = {
+    plot: eventIds, characters: personIds, history: contextHistoryIds,
+    themes: historyThemeIds, context: new Set(['author', 'making', 'beyond'])
+  }
+  const revisionIds = []
+  const revisionTotals = { quiz: 0, flashcard: 0, character: 0, timeline: 0 }
+  let revisionSafe = 0, revisionProtected = 0, timelinePlot = 0, timelineHistory = 0
+  for (const [file, kind, category, expected] of revisionFiles) {
+    const records = array(load(`revision/${file}.json`), file)
+    check(records.length === expected, `${file}: expected ${expected}, found ${records.length}`)
+    revisionTotals[kind] += records.length
+    for (const e of records) {
+      const label = `${file}/${e.id}`
+      revisionIds.push(e.id)
+      spoiler(e, label)
+      if (e.spoiler === false) revisionSafe++
+      if (e.spoiler === true) revisionProtected++
+      check(category ? e.category === category : ['plot', 'history'].includes(e.category), `${label}: invalid category`)
+      check(['easy', 'medium', 'hard'].includes(e.difficulty), `${label}: invalid difficulty`)
+      check(text(e.question) && text(e.explanation), `${label}: missing question or explanation`)
+      const links = array(e.relatedLinks, `${label} relatedLinks`)
+      check(links.length > 0, `${label}: no related links`)
+      unique(links.map(l => `${l.module}:${l.id}`), `${label} related links`)
+      for (const l of links) {
+        check(Object.hasOwn(revisionTargets, l.module) && revisionTargets[l.module].has(l.id), `${label}: invalid link ${l.module}/${l.id}`)
+      }
+      if (kind === 'quiz' || kind === 'character') {
+        const options = array(e.options, `${label} options`)
+        check(options.length === 4 && options.every(text), `${label}: expected four non-empty options`)
+        unique(options.map(normalise), `${label} options`)
+        check(text(e.correctAnswer) && options.filter(o => o === e.correctAnswer).length === 1, `${label}: invalid correct answer`)
+      } else if (kind === 'flashcard') {
+        check(text(e.answer), `${label}: missing answer`)
+      } else {
+        if (e.category === 'plot') timelinePlot++
+        if (e.category === 'history') timelineHistory++
+        check(text(e.title), `${label}: missing title`)
+        check(e.orderType === (e.category === 'plot' ? 'narrative' : 'chronological'), `${label}: invalid order type`)
+        const items = array(e.items, `${label} items`)
+        const order = array(e.correctOrder, `${label} correctOrder`)
+        const ids = unique(items.map(item => item.id), `${label} items`)
+        unique(order, `${label} correctOrder`)
+        check(items.length >= 4 && items.length <= 6, `${label}: expected 4–6 items`)
+        check(order.length === items.length && order.every(id => ids.has(id)), `${label}: order must be a permutation of items`)
+        const targets = e.category === 'plot' ? eventIds : new Set(historyTimeline.map(h => h.id))
+        for (const item of items) {
+          check(text(item.label) && targets.has(item.id), `${label}: invalid timeline item ${item.id}`)
+          check(links.some(l => l.module === e.category && l.id === item.id), `${label}: missing timeline item link ${item.id}`)
+        }
+      }
+    }
+  }
+  unique(revisionIds, 'Revision exercise IDs')
+  for (const [kind, expected] of Object.entries({ quiz: 100, flashcard: 80, character: 30, timeline: 15 })) {
+    check(revisionTotals[kind] === expected, `Revision ${kind}: expected ${expected}`)
+    log.log(`Revision ${kind}: ${revisionTotals[kind]} (expected ${expected})`)
+  }
+  check(timelinePlot === 8 && timelineHistory === 7, 'Revision timeline: expected 8 Plot and 7 History challenges')
+  check(revisionIds.length === 225, 'Revision: expected 225 exercises')
+  log.log(`Revision total: ${revisionIds.length} (expected 225)`)
+  log.log(`Revision spoilers: ${revisionSafe} safe, ${revisionProtected} protected`)
 }
 try { run() } catch (error) { errors.push(error.message) }
 for (const w of warnings) log.warn(`WARNING: ${w}`)

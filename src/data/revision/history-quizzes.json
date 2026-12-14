@@ -1,0 +1,422 @@
+[
+  {
+    "id": "quiz-history-001",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "In which year did the first Partition of Bengal take effect?",
+    "options": [
+      "1947",
+      "1911",
+      "1940",
+      "1905"
+    ],
+    "correctAnswer": "1905",
+    "explanation": "The colonial division took effect in October 1905.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "first-partition-of-bengal"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-002",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "When was the reversal of the 1905 Partition announced?",
+    "options": [
+      "1911",
+      "1906",
+      "1912",
+      "1919"
+    ],
+    "correctAnswer": "1911",
+    "explanation": "The announcement preceded the formal reunification in 1912.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "annulment-of-bengal-s-partition"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-003",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which organisation adopted the Lahore Resolution in 1940?",
+    "options": [
+      "Indian National Congress",
+      "Cabinet Mission",
+      "All-India Muslim League",
+      "British Parliament"
+    ],
+    "correctAnswer": "All-India Muslim League",
+    "explanation": "The resolution became a milestone in the movement for Pakistan.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "lahore-resolution"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-004",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "In which year did the Quit India Movement begin?",
+    "options": [
+      "1939",
+      "1942",
+      "1940",
+      "1946"
+    ],
+    "correctAnswer": "1942",
+    "explanation": "The Congress resolution brought the movement into confrontation with colonial rule.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "quit-india-movement"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-005",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which year is associated with the major wartime Bengal Famine?",
+    "options": [
+      "1946",
+      "1943",
+      "1950",
+      "1935"
+    ],
+    "correctAnswer": "1943",
+    "explanation": "The food crisis became severe across Bengal in 1943.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-006",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What constitutional arrangement did the Cabinet Mission seek in 1946?",
+    "options": [
+      "Restoration of East India Company rule",
+      "Immediate creation of three independent countries",
+      "An independent Bengal alone",
+      "An Indian union with regional autonomy"
+    ],
+    "correctAnswer": "An Indian union with regional autonomy",
+    "explanation": "Its proposals sought a shared union rather than immediate division into separate sovereign states.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "cabinet-mission"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-007",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Which organisation called Direct Action Day in 1946?",
+    "options": [
+      "Cabinet Mission",
+      "British Parliament",
+      "All-India Muslim League",
+      "Indian National Congress"
+    ],
+    "correctAnswer": "All-India Muslim League",
+    "explanation": "The League called for political mobilisation in pursuit of Pakistan.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "direct-action-day"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-008",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "In which month and year did the communal violence in Noakhali occur?",
+    "options": [
+      "April 1950",
+      "August 1947",
+      "October 1946",
+      "March 1940"
+    ],
+    "correctAnswer": "October 1946",
+    "explanation": "Violence in the Noakhali region preceded Gandhi’s peace mission.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "noakhali-violence"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-009",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Who undertook a peace mission in Noakhali after the 1946 violence?",
+    "options": [
+      "Stafford Cripps",
+      "Cyril Radcliffe",
+      "Mahatma Gandhi",
+      "Lord Curzon"
+    ],
+    "correctAnswer": "Mahatma Gandhi",
+    "explanation": "Gandhi visited affected communities to promote reconciliation.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "gandhi-s-peace-mission"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-010",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What was the aim of the United Bengal proposal?",
+    "options": [
+      "An independent, undivided Bengal",
+      "A merger of Bengal and Punjab",
+      "A Bengal ruled by the East India Company",
+      "A Bengal divided into two separate provinces within India"
+    ],
+    "correctAnswer": "An independent, undivided Bengal",
+    "explanation": "The proposal offered an alternative to dividing Bengal between India and Pakistan.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "the-united-bengal-proposal"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-011",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "When was the British transfer-of-power plan announced in June 1947?",
+    "options": [
+      "17 August 1947",
+      "3 June 1946",
+      "18 July 1947",
+      "3 June 1947"
+    ],
+    "correctAnswer": "3 June 1947",
+    "explanation": "The June announcement outlined arrangements for the transfer of power and possible provincial divisions.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "announcement-of-the-partition-plan"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-012",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which legislation established the two independent dominions?",
+    "options": [
+      "Government of India Act 1919",
+      "Government of India Act 1935",
+      "Indian Independence Act 1947",
+      "Indian Councils Act 1909"
+    ],
+    "correctAnswer": "Indian Independence Act 1947",
+    "explanation": "Section 1 established India and Pakistan as independent dominions.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "indian-independence-act"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-013",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What was the legal appointed day for both dominions under the Indian Independence Act?",
+    "options": [
+      "14 August 1947",
+      "17 August 1947",
+      "15 August 1947",
+      "3 June 1947"
+    ],
+    "correctAnswer": "15 August 1947",
+    "explanation": "The Act specifies 15 August for both dominions, distinct from Pakistan’s commemorative date.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "independence-and-partition"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-014",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "On which date were the Bengal and Punjab boundary awards made public?",
+    "options": [
+      "3 June 1947",
+      "15 August 1947",
+      "17 August 1947",
+      "14 August 1947"
+    ],
+    "correctAnswer": "17 August 1947",
+    "explanation": "The reports were published after the independence celebrations.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "publication-of-the-radcliffe-award"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-015",
+    "category": "history",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "Who chaired the boundary commissions responsible for Bengal and Punjab?",
+    "options": [
+      "Cyril Radcliffe",
+      "Sarat Chandra Bose",
+      "Lord Curzon",
+      "Liaquat Ali Khan"
+    ],
+    "correctAnswer": "Cyril Radcliffe",
+    "explanation": "Radcliffe chaired the commissions that determined the new boundaries.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "partition-and-the-radcliffe-line"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-016",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which statement best describes migration across Bengal after Partition?",
+    "options": [
+      "Some migrated while others remained in their homes",
+      "Migration was exclusively overseas",
+      "All migration ended in August 1947",
+      "Everyone migrated immediately"
+    ],
+    "correctAnswer": "Some migrated while others remained in their homes",
+    "explanation": "Migration choices varied under pressures and constraints.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "migration-across-bengal"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-017",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "What was a central purpose of the Nehru–Liaquat Pact?",
+    "options": [
+      "Annulment of the 1905 division",
+      "Creation of a united Bengal",
+      "Protection of minority communities",
+      "Establishment of the Cabinet Mission"
+    ],
+    "correctAnswer": "Protection of minority communities",
+    "explanation": "The agreement aimed to improve security and equality of citizenship for minorities.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "nehru-liaquat-pact"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-018",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which musical tradition exemplifies shared spiritual influences across Bengal?",
+    "options": [
+      "Flamenco",
+      "Baul songs",
+      "Gregorian chant",
+      "Viennese waltz"
+    ],
+    "correctAnswer": "Baul songs",
+    "explanation": "Baul traditions draw on several religious and spiritual influences.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "religious-coexistence"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-019",
+    "category": "history",
+    "difficulty": "hard",
+    "spoiler": false,
+    "question": "According to scholarship on refugee rehabilitation, which groups could be marginalised by official policies?",
+    "options": [
+      "Only people with government jobs",
+      "Only wealthy landowners",
+      "Single and widowed women",
+      "Only railway employees"
+    ],
+    "correctAnswer": "Single and widowed women",
+    "explanation": "Uditi Sen identifies disadvantages faced by women without recognised family support.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "women-and-partition"
+      }
+    ]
+  },
+  {
+    "id": "quiz-history-020",
+    "category": "history",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "Which economic development contributed to hunger during the 1943 famine?",
+    "options": [
+      "Food became freely available to everyone",
+      "Rice prices fell steadily throughout the crisis",
+      "Wages universally exceeded rising food prices",
+      "Food prices rose beyond many people’s purchasing power"
+    ],
+    "correctAnswer": "Food prices rose beyond many people’s purchasing power",
+    "explanation": "Access to food deteriorated as prices outpaced the resources of poorer households.",
+    "relatedLinks": [
+      {
+        "module": "history",
+        "id": "bengal-famine"
+      }
+    ]
+  }
+]

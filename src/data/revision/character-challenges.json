@@ -1,0 +1,632 @@
+[
+  {
+    "id": "challenge-characters-001",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I am the eldest Ganguly sister, admired for my beauty. Who am I?",
+    "options": [
+      "Priya",
+      "Manorama",
+      "Deepa",
+      "Jamini"
+    ],
+    "correctAnswer": "Deepa",
+    "explanation": "The opening chapter identifies Deepa as the oldest sister.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "deepa"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-002",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I am the middle Ganguly sister. Who am I?",
+    "options": [
+      "Deepa",
+      "Jamini",
+      "Priya",
+      "Bina"
+    ],
+    "correctAnswer": "Jamini",
+    "explanation": "Jamini is introduced as Priya’s middle sister.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "jamini"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-003",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I explicitly tell my father that becoming a doctor is my dream. Who am I?",
+    "options": [
+      "Bina",
+      "Deepa",
+      "Jamini",
+      "Priya"
+    ],
+    "correctAnswer": "Priya",
+    "explanation": "Priya asks to attend medical college.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "priya"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-004",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I treat patients even when they cannot afford to pay. I am the sisters’ father. Who am I?",
+    "options": [
+      "Abdullah",
+      "Nabakumar",
+      "Raza",
+      "Somnath"
+    ],
+    "correctAnswer": "Nabakumar",
+    "explanation": "His generosity contributes to the family’s financial difficulties.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "nabakumar"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-005",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I save money in a lockbox for my three daughters’ dowries. Who am I?",
+    "options": [
+      "Manorama",
+      "Shefali",
+      "Bina",
+      "Fatima"
+    ],
+    "correctAnswer": "Bina",
+    "explanation": "Priya describes her mother’s efforts to save.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "bina"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-006",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I taught Priya chess when she was eight. Who am I?",
+    "options": [
+      "Nabakumar",
+      "Abdullah",
+      "Amit",
+      "Somnath"
+    ],
+    "correctAnswer": "Somnath",
+    "explanation": "He has played chess with Priya for years.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "somnath"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-007",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I manage my brother’s household and wear a large silver key ring. Who am I?",
+    "options": [
+      "Shefali",
+      "Manorama",
+      "Fatima",
+      "Bina"
+    ],
+    "correctAnswer": "Manorama",
+    "explanation": "She oversees Somnath’s household.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "manorama"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-008",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I return from studying in Calcutta and ride a black stallion into the Chowdhury compound. Who am I?",
+    "options": [
+      "Somnath",
+      "Raza",
+      "Hamid",
+      "Amit"
+    ],
+    "correctAnswer": "Amit",
+    "explanation": "Amit is introduced as an accomplished horseman.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "amit"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-009",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I am a doctor and youth leader who spends much of his time at Muslim League headquarters. Who am I?",
+    "options": [
+      "Nabakumar",
+      "Raza",
+      "Somnath",
+      "Abdullah"
+    ],
+    "correctAnswer": "Raza",
+    "explanation": "Abdullah describes his nephew’s political commitments.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "raza"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-010",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "My surname is Khan and I run a Calcutta clinic with Nabakumar. Who am I?",
+    "options": [
+      "Abdullah",
+      "Raza",
+      "Amit",
+      "Hamid"
+    ],
+    "correctAnswer": "Abdullah",
+    "explanation": "The opening chapter introduces Dr. Abdullah Khan.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "abdullah"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-011",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I am the fisherman who leads Nabakumar and Priya to my wife during a difficult delivery. Who am I?",
+    "options": [
+      "Raza",
+      "Hamid",
+      "Amit",
+      "Somnath"
+    ],
+    "correctAnswer": "Hamid",
+    "explanation": "Hamid seeks urgent help for his wife.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "hamid"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-012",
+    "category": "characters",
+    "difficulty": "easy",
+    "spoiler": false,
+    "question": "I am Hamid’s wife, recovering after the birth of our baby. Who am I?",
+    "options": [
+      "Deepa",
+      "Bina",
+      "Fatima",
+      "Manorama"
+    ],
+    "correctAnswer": "Fatima",
+    "explanation": "Priya recalls checking on Fatima after the delivery.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "fatima"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-013",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": false,
+    "question": "I welcome the Ganguly family into the Chowdhurys’ Calcutta home and have worked for the family for decades. Who am I?",
+    "options": [
+      "Shefali",
+      "Fatima",
+      "Bina",
+      "Manorama"
+    ],
+    "correctAnswer": "Shefali",
+    "explanation": "Shefali is introduced as the housekeeper.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "shefali"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-014",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the young neighbour who brings Jamini potato curry, claiming I cooked too much. Who am I?",
+    "options": [
+      "Shibani Talukdar",
+      "Leela’s Ma",
+      "Malini",
+      "Bela"
+    ],
+    "correctAnswer": "Leela’s Ma",
+    "explanation": "Her gesture is described as discreet kindness.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "leela-s-ma"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-015",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the two-year-old sometimes left with the Ganguly family while my mother goes out. Who am I?",
+    "options": [
+      "Bela",
+      "Priya",
+      "Leela",
+      "Malini"
+    ],
+    "correctAnswer": "Leela",
+    "explanation": "The neighbour’s young daughter is named Leela.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "leela"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-016",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "My husband owns the grandest sari shop in Ranipur, and I order a quilt for my daughter’s trousseau. Who am I?",
+    "options": [
+      "Shibani Talukdar",
+      "Manorama",
+      "Malini",
+      "Shefali"
+    ],
+    "correctAnswer": "Shibani Talukdar",
+    "explanation": "Bina counts her among her customers.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "shibani"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-017",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I agree to keep Deepa’s correspondence secret and let her receive a reply at my home. Who am I?",
+    "options": [
+      "Bela",
+      "Manorama",
+      "Shefali",
+      "Malini"
+    ],
+    "correctAnswer": "Malini",
+    "explanation": "Deepa trusts her friend with the arrangement.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "malini"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-018",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I deliver a large envelope to Priya in the village. I am the postman. Who am I?",
+    "options": [
+      "Ganesh",
+      "Kashiram",
+      "Munshiji",
+      "Kesto"
+    ],
+    "correctAnswer": "Kashiram",
+    "explanation": "The novel identifies Kashiram as the postman.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "kashiram"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-019",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the Chowdhury cook, with assistants and cooking pots. Who am I?",
+    "options": [
+      "Ganesh",
+      "Kesto",
+      "Munshiji",
+      "Kashiram"
+    ],
+    "correctAnswer": "Kesto",
+    "explanation": "The preparations identify Kesto as the cook.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "kesto"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-020",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am Bela’s father and call a meeting at my home after relatives escape from Noakhali. Who am I?",
+    "options": [
+      "Nabakumar",
+      "Abdullah",
+      "Mahendra",
+      "Somnath"
+    ],
+    "correctAnswer": "Mahendra",
+    "explanation": "Jamini hears about the meeting at Bela’s house.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mahendra"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-021",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the librarian Priya approaches to learn about medical colleges in America. Who am I?",
+    "options": [
+      "Mrs. Kelly",
+      "Mrs. Thackeray",
+      "Manorama",
+      "Mrs. Avery"
+    ],
+    "correctAnswer": "Mrs. Avery",
+    "explanation": "Priya seeks her assistance in the library.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mrs-avery"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-022",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "My parents help Priya reach Grand Central Station after her arrival in New York. Who am I?",
+    "options": [
+      "Marianne",
+      "Mrs. Avery",
+      "Mrs. Thackeray",
+      "Mrs. Kelly"
+    ],
+    "correctAnswer": "Marianne",
+    "explanation": "Marianne’s family helps Priya navigate the city.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "marianne"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-023",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I come from Dacca to escort Raza and Deepa on their journey. Who am I?",
+    "options": [
+      "Sharif",
+      "Mamoon",
+      "Hamid",
+      "Arshad"
+    ],
+    "correctAnswer": "Mamoon",
+    "explanation": "Raza introduces Mamoon as their escort.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "mamoon"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-024",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the younger of the two men who join Raza and Deepa’s train compartment, and I have recently joined the League. Who am I?",
+    "options": [
+      "Mamoon",
+      "Hamid",
+      "Arshad",
+      "Sharif"
+    ],
+    "correctAnswer": "Sharif",
+    "explanation": "The introduction distinguishes Sharif from Mamoon.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "sharif"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-025",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the older chauffeur whom Deepa addresses as Chacha. Who am I?",
+    "options": [
+      "Sharif",
+      "Mamoon",
+      "Ganesh",
+      "Arshad"
+    ],
+    "correctAnswer": "Arshad",
+    "explanation": "The respectful form of address helps win him over.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "arshad"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-026",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the older cook in Deepa’s Dacca household and prepare mustard fish. Who am I?",
+    "options": [
+      "Pari",
+      "Salima",
+      "Nadia",
+      "Zaahira"
+    ],
+    "correctAnswer": "Nadia",
+    "explanation": "Nadia prepares the household’s luncheon.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "nadia"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-027",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am Deepa’s personal maid and give her back massages and foot rubs. Who am I?",
+    "options": [
+      "Nadia",
+      "Zaahira",
+      "Pari",
+      "Salima"
+    ],
+    "correctAnswer": "Pari",
+    "explanation": "The novel identifies Pari as her personal maid.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "pari"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-028",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "My burkhas are borrowed to help the women travel through a Muslim neighbourhood. I work as a nurse. Who am I?",
+    "options": [
+      "Zaahira",
+      "Fatima",
+      "Nadia",
+      "Salima"
+    ],
+    "correctAnswer": "Salima",
+    "explanation": "Raza brings garments belonging to Nurse Salima.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "salima"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-029",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I welcome Deepa to the alcove where the women work at the League office. Who am I?",
+    "options": [
+      "Pari",
+      "Zaahira",
+      "Nadia",
+      "Salima"
+    ],
+    "correctAnswer": "Zaahira",
+    "explanation": "Deepa describes Zaahira as kind and motherly.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "zaahira"
+      }
+    ]
+  },
+  {
+    "id": "challenge-characters-030",
+    "category": "characters",
+    "difficulty": "medium",
+    "spoiler": true,
+    "question": "I am the gatekeeper who accompanies Deepa when she collects overdue rents. Who am I?",
+    "options": [
+      "Kesto",
+      "Arshad",
+      "Ganesh",
+      "Kashiram"
+    ],
+    "correctAnswer": "Ganesh",
+    "explanation": "Deepa takes Ganesh along on collection visits.",
+    "relatedLinks": [
+      {
+        "module": "characters",
+        "id": "ganesh"
+      }
+    ]
+  }
+]
