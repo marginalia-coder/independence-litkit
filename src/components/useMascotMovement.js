@@ -1,265 +1,244 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { chooseZone, CLEARANCE, positionInZone } from './mascotSafeZones.js'
+import { homeObstacles, homeBounds, homePoint, chooseHomePath, validWalkingDirection, clearSegment } from './mascotHomeRouting.js'
+import { getMascotRoute } from './mascotActions.js'
+import { createPersonality, completeActivity, petPersonality, planRoutine } from './mascotPersonality.js'
 
-import { useState, useEffect, useRef } from 'react'
+const initial = { side: 'left', x: 0.5, y: 0.8, edgeOffset: null }
+const clamp = value => Math.max(0, Math.min(1, value))
 
-import {
-  getObstacles,
-  isPathClear,
-} from './mascotCollision'
-
-import {
-  findPath,
-  smoothPath,
-} from './mascotPathfinding'
-
-const WALK_SPEED = 45
-
-const TURN_PENALTY = 180
-
-function scoreRoute(start, route) {
-  let totalDistance = 0
-  let turns = 0
-  let previousDirection = null
-  let current = start
-
-  for (const point of route) {
-    const dx =
-      (point.x - current.x) * window.innerWidth / 100
-
-    const dy =
-      (point.y - current.y) * window.innerHeight / 100
-
-    totalDistance += Math.hypot(dx, dy)
-
-    const direction = dx < 0 ? 'left' : 'right'
-
-    if (
-      previousDirection !== null &&
-      direction !== previousDirection
-    ) {
-      turns++
-    }
-
-    previousDirection = direction
-    current = point
-  }
-
-  return totalDistance + turns * TURN_PENALTY
-}
-
-const destinations = []
-
-for (const y of [10, 20, 35, 50, 65, 80, 90]) {
-  for (const x of [8, 22, 38, 50, 62, 78, 92]) {
-    destinations.push({ x, y })
-  }
-}
-
-export default function useMascotMovement(paused) {
-  const [position, setPosition] = useState({
-    x: 94,
-    y: 90,
-  })
-
+export default function useMascotMovement(paused, zones, arenaRef) {
+  const [position, setPosition] = useState(initial)
+  const [action, setAction] = useState('sit')
   const [direction, setDirection] = useState('right')
-  const [action, setAction] = useState('sleep')
-  const hasStarted = useRef(false)
-
-  const positionRef = useRef(position)
-  const previousDestination = useRef(null)
+  const positionRef = useRef(initial)
+  const cancelRef = useRef(null)
+  const walksSinceCross = useRef(0)
+  const lastInput = useRef(0)
+  const lastRestAction = useRef(null)
+  const lastPlayed = useRef({})
+  const personality = useRef(null)
+  if (personality.current === null) personality.current = createPersonality()
 
   useEffect(() => {
-    const reducedMotion = window.matchMedia(
-      '(prefers-reduced-motion: reduce)'
-    ).matches
+    const markActive = () => { lastInput.current = Date.now() }
+    const pet = event => {
+      if (event.target.closest?.('.mascot-character')) personality.current = petPersonality(personality.current)
+    }
+    window.addEventListener('click', pet)
+    markActive()
+    const events = ['pointermove', 'pointerdown', 'keydown', 'scroll', 'touchstart']
+    for (const name of events) window.addEventListener(name, markActive, { passive: true })
+    return () => {
+      for (const name of events) window.removeEventListener(name, markActive)
+      window.removeEventListener('click', pet)
+    }
+  }, [])
 
-    if (paused) {
-      hasStarted.current = true
-      return
+  const update = useCallback(next => {
+    positionRef.current = next
+    setPosition(next)
+  }, [])
+
+  const relocate = useCallback(point => {
+    const next = { side: point.side, x: clamp(point.x), y: clamp(point.y), edgeOffset: null }
+    const zone = chooseZone(zones, next.side)
+    if (zone?.side === 'home') {
+      const safe = homePoint(zone, next)
+      if (!safe) return
+      update(safe)
+    } else update(next)
+    setAction('sit')
+    cancelRef.current?.()
+  }, [update, zones])
+
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-reduced-motion: reduce)')
+    let timer = 0
+    let frame = 0
+    let stopped = false
+    const cancel = () => {
+      window.clearTimeout(timer)
+      window.cancelAnimationFrame(frame)
     }
 
-    if (reducedMotion) return
-
-    const initialActionTimer = setTimeout(() => {
-      setAction(hasStarted.current ? 'idle' : 'sleep')
-    }, 0)
-
-    let frameId
-    let restTimer
-
-    function rest(delay = 5000 + Math.random() * 6000) {
-      const random = Math.random()
-
-      let restingAction = 'idle'
-      let restingDuration = delay
-
-      if (random < 0.15) {
-        restingAction = 'sleep'
-        restingDuration = 10000 + Math.random() * 10000
-      } else if (random < 0.65) {
-        restingAction = 'sit'
-        restingDuration = 7000 + Math.random() * 5000
-      }
-
-      setAction(restingAction)
-
-      restTimer = setTimeout(walk, restingDuration)
-    }
-
-    function walk() {
-      const start = { ...positionRef.current }
-      const obstacles = getObstacles()
-
-      const candidates = destinations.filter(point => {
-        const distance = Math.hypot(
-          (point.x - start.x) * window.innerWidth / 100,
-          (point.y - start.y) * window.innerHeight / 100
-        )
-
-        return (
-          distance >= 100 &&
-          point !== previousDestination.current
-        )
-      })
-        .map(point => ({
-          point,
-          priority:
-            Math.random() + Math.abs(point.y - start.y) / 100,
-        }))
-        .sort((a, b) => b.priority - a.priority)
-        .map(item => item.point)
-
-      let route = null
-      let destination = null
-      let bestScore = Infinity
-      let validRoutes = 0
-      for (const candidate of candidates.slice(0, 12)) {
-        const rawRoute = findPath(
-          start,
-          candidate,
-          obstacles
-        )
-
-        if (!rawRoute || rawRoute.length === 0) {
-          continue
-        }
-
-        const smoothedRoute = smoothPath(
-          start,
-          rawRoute,
-          obstacles
-        )
-
-        const score = scoreRoute(start, smoothedRoute)
-
-        if (score < bestScore) {
-          bestScore = score
-          route = smoothedRoute
-          destination = candidate
-        }
-
-        validRoutes++
-
-        if (validRoutes >= 4) {
-          break
-        }
-      }
-
-      if (!route || route.length === 0) {
-        rest(2500)
+    function settle() {
+      const previous = positionRef.current
+      const zone = chooseZone(zones, previous.side)
+      if (zone?.side === 'home') {
+        const safe = homePoint(zone, previous)
+        if (safe && (previous.side !== 'home' || previous.edgeOffset !== null || Math.abs(safe.x-previous.x)>1e-6 || Math.abs(safe.y-previous.y)>1e-6)) update(safe)
         return
       }
-      previousDestination.current = destination
-      let waypointIndex = 0
-
-      setAction('walk')
-
-      function moveToNextWaypoint() {
-        if (waypointIndex >= route.length) {
-          rest()
-          return
-        }
-
-        const from = { ...positionRef.current }
-        const target = route[waypointIndex]
-
-        const dx = target.x - from.x
-        const dy = target.y - from.y
-
-        const distance = Math.hypot(
-          dx * window.innerWidth / 100,
-          dy * window.innerHeight / 100
-        )
-
-        const duration =
-          Math.max(distance / WALK_SPEED * 1000, 1)
-
-        setDirection(dx < 0 ? 'left' : 'right')
-
-        let startTime = null
-        let lastCollisionCheck = 0
-
-        function animate(timestamp) {
-          if (startTime === null) {
-            startTime = timestamp
-          }
-
-          if (timestamp - lastCollisionCheck > 250) {
-            lastCollisionCheck = timestamp
-
-            if (!isPathClear(
-              positionRef.current,
-              target,
-              getObstacles()
-            )) {
-              rest(1000)
-              return
-            }
-          }
-
-          const progress = Math.min(
-            (timestamp - startTime) / duration,
-            1
-          )
-
-          const nextPosition = {
-            x: from.x + dx * progress,
-            y: from.y + dy * progress,
-          }
-
-          positionRef.current = nextPosition
-          setPosition(nextPosition)
-
-          if (progress < 1) {
-            frameId = requestAnimationFrame(animate)
-          } else {
-            waypointIndex++
-            moveToNextWaypoint()
-          }
-        }
-
-        frameId = requestAnimationFrame(animate)
+      if (previous.edgeOffset !== null || (zone && zone.side !== previous.side)) {
+        update({ ...previous, side: zone?.side ?? previous.side, edgeOffset: null })
       }
-
-      moveToNextWaypoint()
     }
 
-    restTimer = setTimeout(() => {
-      hasStarted.current = true
-      setAction('idle')
+    function rest() {
+      if (stopped || paused || document.hidden) return
+      settle()
+      if (media.matches) {
+        setAction('sit')
+        return
+      }
+      const now = Date.now()
+      const routine = planRoutine({
+        state: personality.current,
+        route: getMascotRoute(window.location.hash),
+        inactivityMs: now - lastInput.current,
+        previousAction: lastRestAction.current,
+        lastPlayed: lastPlayed.current,
+        now,
+      })
+      personality.current = routine.state
+      lastRestAction.current = routine.primary
+      function playStep(index) {
+        if (stopped || paused || document.hidden || media.matches) return
+        const step = routine.steps[index]
+        if (!step) { chooseActivity(); return }
+        if (step.action !== 'readBook') lastPlayed.current[step.action] = Date.now()
+        const finishStep = () => {
+          if (stopped || paused || document.hidden || media.matches) return
+          if (step.action === 'readBook') lastPlayed.current[step.action] = Date.now()
+          personality.current = completeActivity(personality.current, step.action)
+          playStep(index + 1)
+        }
+        setAction(step.action)
+        timer = window.setTimeout(finishStep, step.ms)
+      }
+      playStep(0)
+    }
 
-      restTimer = setTimeout(walk, 1000)
-    }, hasStarted.current ? 5000 : 3000)
+    function animate(from, to, duration, done, guard) {
+      let start
+      function tick(now) {
+        if (stopped || document.hidden || media.matches) return
+        if (start === undefined) start = now
+        const t = Math.min(1, (now - start) / Math.max(1, duration))
+        const next = { ...from, x: from.x + (to.x - from.x) * t, y: from.y + (to.y - from.y) * t,
+          edgeOffset: from.edgeOffset === null ? null : from.edgeOffset + (to.edgeOffset - from.edgeOffset) * t }
+        if (guard && !guard(next)) { setAction('sit'); settle(); rest(); return }
+        update(next)
+        if (t < 1) frame = window.requestAnimationFrame(tick)
+        else done()
+      }
+      frame = window.requestAnimationFrame(tick)
+    }
 
+    function crossScreen(zone, other, from) {
+      const startX = positionInZone(zone, from).x
+      const exitX = zone.side === 'left' ? -CLEARANCE : zone.width + CLEARANCE
+      const out = { ...from, edgeOffset: startX }
+      update(out)
+      setDirection(zone.side === 'left' ? 'left' : 'right')
+      setAction('walk')
+      animate(out, { ...out, edgeOffset: exitX }, Math.min(1100, Math.max(350, Math.abs(exitX - startX) / 180 * 1000)), () => {
+        // Both exit and entry are fully outside their clipped lanes. No path crosses the reading area.
+        const entryX = other.side === 'left' ? -CLEARANCE : other.width + CLEARANCE
+        const target = { side: other.side, x: 0.5, y: from.y, edgeOffset: null }
+        const entry = { ...target, edgeOffset: entryX }
+        update(entry)
+        timer = window.setTimeout(() => {
+          const endX = positionInZone(other, target).x
+          setDirection(other.side === 'left' ? 'right' : 'left')
+          const finishEntry = () => {
+            update(target)
+            walksSinceCross.current = 0
+            personality.current = completeActivity(personality.current, 'walk')
+            rest()
+          }
+          if (Math.random() < 0.3) {
+            // Occasionally look around while partly visible at the outer edge.
+            // No change to the 180 ms off-screen pause, nor any central path.
+            const edge = { ...entry, edgeOffset: other.side === 'left' ? 12 : other.width - 12 }
+            animate(entry, edge, 260, () => {
+              setAction('peek')
+              timer = window.setTimeout(() => {
+                if (stopped || paused || document.hidden || media.matches) return
+                setAction('walk')
+                animate(edge, { ...entry, edgeOffset: endX }, 500, finishEntry)
+              }, 450)
+            })
+          } else {
+            animate(entry, { ...entry, edgeOffset: endX }, Math.min(1000, Math.max(350, Math.abs(endX - entryX) / 180 * 1000)), finishEntry)
+          }
+        }, 180)
+      })
+    }
+
+    function chooseActivity() {
+      if (stopped || paused || document.hidden || media.matches) return
+      const from = positionRef.current
+      const zone = chooseZone(zones, from.side)
+      if (zone?.side === 'home') {
+        settle()
+        const start = positionRef.current, a = positionInZone(zone,start), bounds=homeBounds(zone)
+        const path=chooseHomePath(a,bounds,homeObstacles(zone))
+        if(!path){rest();return}
+        function walkSegment(i){
+          if(i>=path.length){personality.current=completeActivity(personality.current,'walk');rest();return}
+          const from=positionRef.current, a=positionInZone(zone,from), b=path[i]
+          if(!validWalkingDirection(a,b)||!clearSegment(a,b,homeObstacles(zone))){rest();return}
+          const target={side:'home',x:(b.x-bounds.left)/Math.max(1,bounds.right-bounds.left),y:(b.y-bounds.top)/Math.max(1,bounds.bottom-bounds.top),edgeOffset:null}
+          setDirection(b.x<a.x?'left':'right');setAction('walk')
+          animate(from,target,Math.hypot(b.x-a.x,b.y-a.y)/80*1000,()=>walkSegment(i+1),next=>clearSegment(positionInZone(zone,positionRef.current),positionInZone(zone,next),homeObstacles(zone)))
+        }
+        walkSegment(0);return
+      }
+      const other = zones.find(item => item.side !== zone?.side)
+      if (zone && other && (walksSinceCross.current >= 2 || (walksSinceCross.current >= 1 && Math.random() < 0.4))) {
+        crossScreen(zone, other, { ...from, side: zone.side })
+        return
+      }
+      const rect = zone ?? arenaRef.current?.getBoundingClientRect()
+      if (!rect) { rest(); return }
+      const target = { ...from, side: zone?.side ?? from.side, edgeOffset: null,
+        x: from.x < 0.5 ? 0.85 : 0.15,
+        y: zone ? (from.y < 0.5 ? 0.85 : 0.15) : from.y }
+      const a = positionInZone(rect, from)
+      let b = positionInZone(rect, target)
+      // Restrict displacement in CSS pixels, not normalized lane coordinates.
+      const dy = Math.max(-Math.abs(b.x-a.x)*1.5, Math.min(Math.abs(b.x-a.x)*1.5,b.y-a.y))
+      target.y = clamp(from.y + dy / Math.max(1,rect.height-2*CLEARANCE-36))
+      b = positionInZone(rect,target)
+      const distance = Math.hypot(b.x - a.x, b.y - a.y)
+      if (distance < 18 || !validWalkingDirection(a,b)) {
+        if (zone && other) crossScreen(zone, other, { ...from, side: zone.side })
+        else rest()
+        return
+      }
+      setDirection(b.x < a.x ? 'left' : b.x > a.x ? 'right' : zone?.side === 'right' ? 'left' : 'right')
+      setAction('walk')
+      animate({ ...from, side: target.side, edgeOffset: null }, target,
+        Math.max(1800, Math.min(6500, distance / 80 * 1000)), () => {
+          if (zone && other) walksSinceCross.current += 1
+          personality.current = completeActivity(personality.current, 'walk')
+          rest()
+        })
+    }
+
+    function resume() {
+      cancel()
+      if (document.hidden) { setAction('sit'); return }
+      timer = window.setTimeout(() => {
+        settle()
+        if (paused || media.matches) setAction('sit')
+        else rest()
+      }, 0)
+    }
+    cancelRef.current = resume
+    resume()
+    media.addEventListener('change', resume)
+    document.addEventListener('visibilitychange', resume)
     return () => {
-      clearTimeout(initialActionTimer)
-      cancelAnimationFrame(frameId)
-      clearTimeout(restTimer)
+      stopped = true
+      cancel()
+      cancelRef.current = null
+      media.removeEventListener('change', resume)
+      document.removeEventListener('visibilitychange', resume)
     }
-  }, [paused])
+  }, [paused, zones, arenaRef, update])
 
-  return {
-    position,
-    direction,
-    action: paused ? 'sit' : action,
-  }
+  return { position, direction, action: paused ? 'sit' : action, relocate }
 }

@@ -1,211 +1,131 @@
-
-.mascot-container {
+/* No desktop grid, rail, body padding or change to the centred page. */
+.mascot-space {
+  box-sizing: border-box;
+  color: #fff0cf;
+  font-family: Georgia, serif;
+  text-align: center;
+  isolation: isolate;
+}
+.mascot-margin {
   position: fixed;
-  bottom: 24px;
-  left: 32px;
   z-index: 100;
-
-  width: 70px;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
+  overflow: hidden;
+  contain: paint;
   pointer-events: none;
 }
-
-/* The kitten */
-
+.mascot-arena {
+  position: relative;
+  overflow: hidden;
+  pointer-events: none;
+}
+.mascot-margin .mascot-arena { width: 100%; height: 100%; }
 .mascot-character {
+  position: absolute;
+  transform: translate(-50%, -50%);
   width: 70px;
   height: 70px;
-
   padding: 0;
   border: none;
   background: transparent;
-
-  cursor: pointer;
-  pointer-events: auto;
-
-  transition: transform 0.3s ease;
-}
-
-.mascot-character img {
-  display: block;
-
-  width: 100%;
-  height: 100%;
-
-  object-fit: contain;
-
+  cursor: grab;
+  touch-action: none;
   user-select: none;
-  -webkit-user-drag: none;
-
-  filter: drop-shadow(0 3px 5px #0005);
+  -webkit-user-select: none;
+  pointer-events: auto;
 }
-
-.mascot-character:hover {
-  transform: scale(1.08);
-}
-
-.mascot-character:active {
-  transform: scale(0.96);
-}
-
-/* Dialogue bubble */
-
+.mascot-character.is-dragging { cursor: grabbing; }
+.mascot-space button:focus-visible { outline: 2px solid #83c9c4; outline-offset: 3px; }
 .mascot-bubble {
-  position: absolute;
-  bottom: 85px;
-  left: 0;
-
-  width: 220px;
-  padding: 18px;
-
-  background: rgba(8, 17, 26, 0.96);
-  color: #fff0cf;
-
+  box-sizing: border-box;
+  padding: 25px 9px 12px;
   border: 1px solid #cdbb9c55;
   border-radius: 12px;
-
-  backdrop-filter: blur(15px);
-
-  box-shadow: 0 8px 30px #0005;
-
-  font-family: Georgia, serif;
+  background: #101b25;
+  color: #fff0cf;
   font-size: 13px;
-  line-height: 1.6;
-
+  line-height: 1.5;
+  overflow-wrap: anywhere;
   pointer-events: auto;
-
-  animation: mascot-appear 0.25s ease-out;
 }
-
-.mascot-bubble p {
-  margin: 8px 0 14px;
+.mascot-margin .mascot-bubble {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  max-width: 260px;
+  margin-inline: auto;
+  max-height: calc(100% - 132px);
+  overflow-y: auto;
 }
-
+.mascot-margin .bubble-top { top: 4px; }
+.mascot-margin .bubble-bottom { bottom: 40px; }
+.mascot-bubble p { margin: 0 0 10px; }
 .mascot-close {
   position: absolute;
-  top: 4px;
-  right: 10px;
-
-  border: none;
+  top: 0;
+  right: 4px;
   background: transparent;
-  color: #cdbb9c;
-
-  font-size: 18px;
-  cursor: pointer;
-}
-
-.mascot-actions {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.mascot-actions button,
-.mascot-restore {
   border: none;
-  background: transparent;
-
   color: #cdbb9c;
-
-  font-family: monospace;
-  font-size: 10px;
-
+  font-size: 20px;
   cursor: pointer;
+  width: 28px;
+  height: 26px;
 }
-
-.mascot-actions button:hover {
-  color: #fff0cf;
-}
-
-.mascot-restore {
-  position: fixed;
-  bottom: 24px;
-  left: 24px;
-  z-index: 100;
-
-  padding: 8px 12px;
-
-  background: #08111a;
+.mascot-thought, .mascot-hide, .mascot-restore {
+  box-sizing: border-box;
   border: 1px solid #cdbb9c55;
   border-radius: 6px;
+  padding: 5px 8px;
+  background: #08111a;
+  color: #cdbb9c;
+  font-family: monospace;
+  font-size: 10px;
+  line-height: 1.4;
+  cursor: pointer;
+  pointer-events: auto;
+  overflow-wrap: anywhere;
 }
-
-/* Dialogue entrance */
-
-@keyframes mascot-appear {
-  from {
-    opacity: 0;
-    transform: translateY(5px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.mascot-thought:hover, .mascot-hide:hover, .mascot-restore:hover { color: #fff0cf; border-color: #cdbb9c; }
+.mascot-margin .mascot-hide, .mascot-margin .mascot-restore {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100% - 12px);
+  width: max-content;
 }
-
-/* Mobile */
-
+/* When there is no safe margin, use an ordinary, non-overlapping in-flow shelf. */
+.mascot-shelf { position: relative; width: 100%; background: #08111a; padding: 0 12px 8px; }
+.mascot-shelf .mascot-arena { height: 152px; }
+.mascot-shelf .mascot-bubble { position: relative; margin: 0 auto 8px; max-width: 340px; }
+.mascot-shelf.is-hidden { padding: 6px 12px; }
 @media (max-width: 700px) {
-  .mascot-container {
-    width: 50px;
-    bottom: 16px;
-    left: 16px;
-  }
-
-  .mascot-character {
-    width: 50px;
-    height: 50px;
-  }
-
-  .mascot-bubble {
-    bottom: 65px;
-    width: 190px;
-  }
+  .mascot-character { width: 50px; height: 50px; }
+  .mascot-shelf .mascot-arena { height: 148px; }
 }
-
-/* Accessibility */
-
 @media (prefers-reduced-motion: reduce) {
-  .mascot-character,
-  .mascot-bubble {
-    animation: none;
-    transition: none;
-  }
+  .mascot-space *, .mascot-space *::before, .mascot-space *::after { animation: none !important; transition: none !important; }
 }
 
-/* Autonomous mascot movement */
-
-.mascot-container {
-  bottom: auto;
-  right: auto;
-
-  transform: translate(-50%, -50%);
+/* M5-A: optional navigation within the existing dialogue bubble. */
+.mascot-link {
+  display: block;
+  margin: 0 0 10px;
+  color: #83c9c4;
+  font-size: 11px;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
+.mascot-link:hover { color: #fff0cf; }
+.mascot-link:focus-visible { outline: 2px solid #83c9c4; outline-offset: 2px; }
 
-/* Keep dialogue within the viewport */
+/* M5-B: returning reader greeting. */
+.mascot-greeting { color: #cdbb9c; }
 
-.mascot-bubble.bubble-right {
-  right: auto;
-  left: 0;
-}
+/* M5-D: full homepage arena; dialogue and controls stay in a compact corner. */
+.mascot-home .mascot-bubble { left: auto; right: 12px; width: min(260px, calc(100% - 24px)); margin: 0; }
+.mascot-home .mascot-hide, .mascot-home .mascot-restore { left: auto; right: 12px; transform: none; }
 
-.mascot-bubble.bubble-below {
-  bottom: auto;
-  top: 85px;
-}
-
-@media (max-width: 700px) {
-  .mascot-container {
-    bottom: auto;
-    right: auto;
-  }
-
-  .mascot-bubble.bubble-below {
-    top: 65px;
-  }
-}
+.mascot-home .mascot-bubble.bubble-left { left: 12px; right: auto; }

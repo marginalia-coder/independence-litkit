@@ -29,7 +29,6 @@ export default function ThemeExplorer() {
   return (
     <div className="theme-explorer">
       <div className="te-toolbar">
-        <p>Explore recurring ideas and prepare for discussion.</p>
         <button type="button" className={`te-spoiler ${!showSpoilers ? 'protected' : ''}`} aria-pressed={!showSpoilers} onClick={toggleSpoilers}>
           {showSpoilers ? <Eye size={17} /> : <EyeOff size={17} />}
           {showSpoilers ? 'Spoilers visible' : 'Spoilers hidden'}
@@ -38,16 +37,14 @@ export default function ThemeExplorer() {
       <div className="te-layout">
         <nav className="te-directory" aria-label="Themes">
           <h2>Explore themes</h2>
-          {themes.map((theme, index) => (
+          {themes.map(theme => (
             <button type="button" key={theme.id} aria-pressed={selected.id === theme.id} onClick={() => setSelectedId(theme.id)}>
-              <span className="te-number">{String(index + 1).padStart(2, '0')}</span>
               {theme.title}
             </button>
           ))}
         </nav>
         <article className="te-paper" aria-labelledby="te-title">
           <header>
-            <p className="te-kicker">Theme {String(themes.indexOf(selected) + 1).padStart(2, '0')}</p>
             <h2 id="te-title">{selected.title}</h2>
             <p>{selected.overview}</p>
           </header>

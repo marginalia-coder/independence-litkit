@@ -2,6 +2,7 @@
 import { ArrowLeft } from 'lucide-react'
 import { useRef, lazy, Suspense } from 'react'
 import AuroraBackground from './AuroraBackground'
+import ProjectCredit from './ProjectCredit'
 import './SectionPage.css'
 import './MidnightInk.css'
 
@@ -36,10 +37,10 @@ export default function SectionPage({ section, onBack }) {
             className="flex items-center gap-2 hover:opacity-60 cursor-pointer"
           >
             <ArrowLeft size={18} />
-            <span className="font-serif text-xl">LitKit</span>
+            <span className="section-brand exhibition-logo metallic-text">LitKit</span>
           </button>
 
-          <span className="text-xs uppercase tracking-widest">
+          <span className="section-brand exhibition-logo metallic-text">
             Independence
           </span>
 
@@ -50,7 +51,7 @@ export default function SectionPage({ section, onBack }) {
 
       <main className="max-w-5xl mx-auto px-6 py-16 litkit-midnight">
 
-        <h1 className="font-serif text-5xl md:text-6xl mb-5">
+        <h1 className="section-title font-serif text-5xl md:text-6xl mb-5">
           {section.title}
         </h1>
 
@@ -103,6 +104,7 @@ export default function SectionPage({ section, onBack }) {
 
       </main>
 
+      <ProjectCredit />
     </div>
   )
 }

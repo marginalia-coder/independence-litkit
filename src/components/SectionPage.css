@@ -31,6 +31,33 @@
   border-color: rgba(255, 240, 207, 0.18);
 }
 
+/* Keep the section header aligned near the viewport edges, not the reading column. */
+.section-page > header > nav {
+  max-width: none;
+  padding-inline: clamp(16px, 2vw, 28px);
+}
+
+/* Match the homepage wordmark: same Georgia face, size, tracking and metallic treatment. */
+.section-page > header {
+  --champagne: #fff0cf;
+  --gold-gradient: linear-gradient(165deg, #fffaf0 5%, #fff0cf 32%, #d7bd94 48%, #fff8e6 55%, #fff0cf 72%, #dfc8a4 100%);
+}
+.section-page > header .section-brand {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(22px, 2.2vw, 30px);
+  letter-spacing: -.04em;
+  text-transform: none;
+}
+.section-page > main > .section-title {
+  font-family: var(--font-serif, Georgia, serif);
+  font-weight: 700;
+}
+@media (max-width: 400px) {
+  .section-page > header .section-brand { font-size: 22px; }
+  .section-page > header nav { gap: 12px; }
+}
+
 /* Reading surface */
 
 .section-page > main {

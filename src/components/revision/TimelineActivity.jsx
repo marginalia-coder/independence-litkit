@@ -10,7 +10,7 @@ function shuffleItems(challenge) {
   }
   return shuffled;
 }
-function TimelineQuestion({ challenge, onComplete, onNext, isLast }) {
+function TimelineQuestion({ challenge, onComplete, onRetry, onNext, isLast }) {
   const [items, setItems] = useState(() => shuffleItems(challenge));
   const [status, setStatus] = useState('pending');
   const completed = status === 'correct' || status === 'revealed';
@@ -30,6 +30,7 @@ function TimelineQuestion({ challenge, onComplete, onNext, isLast }) {
     const correct = items.every((item, index) => item.id === challenge.correctOrder[index]);
     setStatus(correct ? 'correct' : 'incorrect');
     if (correct) onComplete(true);
+    else onRetry?.();
   }
   function revealOrder() {
     if (completed) return;
@@ -67,7 +68,7 @@ function TimelineQuestion({ challenge, onComplete, onNext, isLast }) {
     </article>
   );
 }
-export default function TimelineActivity({ exercises, onAnswer, onSession }) {
+export default function TimelineActivity({ exercises, onAnswer, onSession, onRetry }) {
   const [deck, setDeck] = useState(() => shuffleRevisionExercises(exercises));
   const [challengeIndex, setChallengeIndex] = useState(0);
   const [score, setScore] = useState(0);
@@ -100,6 +101,6 @@ export default function TimelineActivity({ exercises, onAnswer, onSession }) {
   return <div className="revision-timeline">
     <div className="revision-session-status"><span>Challenge {challengeIndex + 1} of {deck.length}</span><span>Score: {score}</span></div>
     <div className="revision-progress-track" role="progressbar" aria-label="Timeline session progress" aria-valuenow={Math.round(progress)} aria-valuemin={0} aria-valuemax={100}><div className="revision-progress-fill" style={{ width: `${progress}%` }} /></div>
-    <TimelineQuestion key={`${session}-${challenge.id}`} challenge={challenge} onComplete={completeChallenge} onNext={nextChallenge} isLast={challengeIndex === deck.length - 1} />
+    <TimelineQuestion key={`${session}-${challenge.id}`} challenge={challenge} onComplete={completeChallenge} onRetry={onRetry} onNext={nextChallenge} isLast={challengeIndex === deck.length - 1} />
   </div>;
 }

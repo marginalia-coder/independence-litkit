@@ -17,8 +17,8 @@
 .ht-disclosure, .ht-entry { border: 1px solid var(--mi-border,#31414f); background: var(--mi-surface,#192531); border-radius: .65rem; min-width: 0; }
 .ht-disclosure summary { cursor: pointer; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; list-style: none; }
 .ht-disclosure summary::-webkit-details-marker { display: none; }
-.ht-disclosure summary::after { content: '+'; color: var(--mi-accent,#83c9c4); font-size: 1.3rem; }
-.ht-disclosure[open] > summary::after { content: '−'; }
+.ht-chevron { flex: none; color: var(--mi-accent,#83c9c4); }
+.ht-disclosure[open] > summary > .ht-chevron { transform: rotate(180deg); }
 .ht-disclosure summary span { display: grid; gap: .3rem; }
 .ht-disclosure summary small { color: var(--mi-muted,#9baebd); font-size: .8rem; }
 .ht-entry { display: grid; gap: .85rem; padding: 1.25rem; overflow-wrap: anywhere; }

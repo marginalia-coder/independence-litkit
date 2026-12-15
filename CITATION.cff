@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you refer to this project, please cite it using the metadata below."
+title: "Independence | LitKit"
+type: software
+authors:
+  - family-names: Shreedhar
+    given-names: Abhigna
+abstract: >-
+  An interactive digital humanities companion to Chitra Banerjee Divakaruni's
+  Independence. It supports reading the novel with the interactive content exploration.
+keywords:
+  - digital humanities
+  - literary studies
+  - Partition literature
+  - digital pedagogy
+  - literary visualisation

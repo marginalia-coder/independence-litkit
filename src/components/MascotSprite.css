@@ -1,55 +1,215 @@
-
+/* M3.5: sprite poses use discrete frame changes; body motion is separately eased. */
 .mascot-sprite {
   display: block;
-
   width: 100%;
   height: 100%;
-
   background-image: var(--sprite-image);
   background-repeat: no-repeat;
   background-size: calc(var(--frame-count) * 100%) 100%;
   background-position: 0 0;
-
   transform: scaleX(var(--facing));
-
   animation-duration: var(--animation-duration);
   animation-timing-function: steps(var(--frame-count));
   animation-iteration-count: infinite;
-
   filter: drop-shadow(0 3px 5px #0005);
-
   pointer-events: none;
   user-select: none;
 }
-
 @keyframes mascot-frames {
-  from {
-    background-position: 0 0;
-  }
+  from { background-position: 0 0; }
+  to { background-position: calc(100% * var(--frame-count) / (var(--frame-count) - 1)) 0; }
+}
+.mascot-sprite.mascot-static { background-size: contain; background-position: center bottom; }
+.mascot-motion, .mascot-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: center bottom;
+  pointer-events: none;
+}
+.mascot-motion.motion-breathe .mascot-art { animation: mascot-breathe 4.7s ease-in-out infinite; }
+.mascot-motion.motion-tilt .mascot-art { animation: mascot-tilt 2.6s ease-in-out 1 both; }
+.mascot-motion.motion-purr .mascot-art { animation: mascot-purr 2.2s ease-in-out 1 both; }
+.mascot-motion.motion-jump .mascot-art { animation: mascot-jump 1.65s ease-in-out 1 both; }
+.mascot-motion.motion-sulk .mascot-art { animation: mascot-sulk 2.4s ease-in-out 1 both; }
+@keyframes mascot-breathe {
+  0%, 100% { transform: scale(1); }
+  46% { transform: scale(1.008, 1.022); }
+}
+@keyframes mascot-tilt {
+  0%, 15%, 100% { transform: rotate(0); }
+  37%, 71% { transform: rotate(3deg); }
+  89% { transform: rotate(-0.7deg); }
+}
+@keyframes mascot-purr {
+  0%, 100% { transform: scale(1); }
+  28%, 73% { transform: scale(1.008, 0.982); }
+  50% { transform: scale(1, 0.995); }
+}
+@keyframes mascot-jump {
+  0%, 12%, 100% { transform: translateY(0) scale(1); }
+  24% { transform: translateY(0) scale(1.035, .91); }
+  42% { transform: translateY(-11px) scale(.98, 1.025); }
+  61% { transform: translateY(0) scale(1.025, .94); }
+  78% { transform: translateY(0) scale(.995, 1.015); }
+  90% { transform: translateY(0) scale(1); }
+}
+@keyframes mascot-sulk {
+  0%, 100% { transform: scale(1) rotate(0); }
+  25%, 70% { transform: scale(1.008, .975) rotate(-2.5deg); }
+}
+.mascot-purr-hearts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: #ef9eb9;
+  font-size: 11px;
+  line-height: 1;
+}
+.mascot-purr-hearts > span {
+  position: absolute;
+  top: 8px;
+  left: 18%;
+  opacity: 0;
+  animation: mascot-heart 1.65s ease-out 1 both;
+}
+.mascot-purr-hearts > span:nth-child(2) { left: 55%; top: 10px; animation-delay: .35s; font-size: 9px; }
+.mascot-purr-hearts > span:nth-child(3) { left: 76%; top: 15px; animation-delay: .6s; font-size: 8px; }
+@keyframes mascot-heart {
+  0% { opacity: 0; transform: translateY(0) scale(.7); }
+  27% { opacity: .9; }
+  100% { opacity: 0; transform: translateY(-9px) scale(1.02); }
+}
 
-  to {
-    background-position:
-      calc(100% * var(--frame-count) / (var(--frame-count) - 1))
-      0;
-  }
+/* sit-refined: 5900 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-sit-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  58.30508% { background-position: 33.333333% 0; }
+  59.32203% { background-position: 66.666667% 0; }
+  61.18644% { background-position: 100.000000% 0; }
+  62.20339% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* blink-refined: 3200 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-blink-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  45.00000% { background-position: 33.333333% 0; }
+  47.03125% { background-position: 66.666667% 0; }
+  50.46875% { background-position: 100.000000% 0; }
+  52.18750% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* stretch-refined: 2800 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-stretch-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  15.00000% { background-position: 33.333333% 0; }
+  29.28571% { background-position: 66.666667% 0; }
+  73.21429% { background-position: 33.333333% 0; }
+  83.92857% { background-position: 100.000000% 0; }
+  100% { background-position: 100.000000% 0; }
+}
+
+/* yawn-refined: 3100 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-yawn-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  14.51613% { background-position: 33.333333% 0; }
+  27.41935% { background-position: 66.666667% 0; }
+  59.67742% { background-position: 100.000000% 0; }
+  78.70968% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* groom-refined: 4800 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-groom-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  9.37500% { background-position: 33.333333% 0; }
+  16.25000% { background-position: 66.666667% 0; }
+  21.66667% { background-position: 33.333333% 0; }
+  25.62500% { background-position: 66.666667% 0; }
+  30.41667% { background-position: 33.333333% 0; }
+  35.41667% { background-position: 100.000000% 0; }
+  52.08333% { background-position: 33.333333% 0; }
+  58.33333% { background-position: 66.666667% 0; }
+  63.54167% { background-position: 33.333333% 0; }
+  69.79167% { background-position: 100.000000% 0; }
+  100% { background-position: 100.000000% 0; }
+}
+
+/* yarn-refined: 5600 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-yarn-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  16.07143% { background-position: 33.333333% 0; }
+  18.75000% { background-position: 66.666667% 0; }
+  21.25000% { background-position: 100.000000% 0; }
+  26.42857% { background-position: 66.666667% 0; }
+  30.00000% { background-position: 33.333333% 0; }
+  33.39286% { background-position: 0.000000% 0; }
+  51.78571% { background-position: 33.333333% 0; }
+  54.64286% { background-position: 66.666667% 0; }
+  57.50000% { background-position: 100.000000% 0; }
+  63.21429% { background-position: 66.666667% 0; }
+  66.25000% { background-position: 33.333333% 0; }
+  69.64286% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* read-book-refined: 6500 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-read-book-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  36.92308% { background-position: 33.333333% 0; }
+  41.53846% { background-position: 66.666667% 0; }
+  45.38462% { background-position: 100.000000% 0; }
+  50.76923% { background-position: 66.666667% 0; }
+  53.84615% { background-position: 33.333333% 0; }
+  56.15385% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* peek-refined: 450 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-peek-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  15.55556% { background-position: 33.333333% 0; }
+  27.77778% { background-position: 66.666667% 0; }
+  43.33333% { background-position: 100.000000% 0; }
+  100% { background-position: 100.000000% 0; }
+}
+
+/* purr-refined: 2200 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-purr-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  6.81818% { background-position: 33.333333% 0; }
+  10.90909% { background-position: 66.666667% 0; }
+  70.45455% { background-position: 100.000000% 0; }
+  75.45455% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* sulk-refined: 2400 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-sulk-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  10.00000% { background-position: 33.333333% 0; }
+  22.08333% { background-position: 66.666667% 0; }
+  52.08333% { background-position: 33.333333% 0; }
+  75.00000% { background-position: 100.000000% 0; }
+  88.33333% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
+}
+
+/* tilt-refined: 2600 ms; each keyframe holds until the next boundary. */
+@keyframes mascot-tilt-refined {
+  0.00000% { background-position: 0.000000% 0; }
+  42.30769% { background-position: 33.333333% 0; }
+  45.76923% { background-position: 66.666667% 0; }
+  50.00000% { background-position: 100.000000% 0; }
+  53.07692% { background-position: 0.000000% 0; }
+  100% { background-position: 0.000000% 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .mascot-sprite {
-    animation: none;
-  }
-}
-
-/* Preserve the proportions of static poses */
-
-.mascot-sprite.mascot-static {
-  background-size: contain;
-  background-position: center bottom;
-}
-
-/* Compensate for the smaller sleeping pose */
-
-.mascot-sprite.mascot-sleep {
-  scale: 1.75;
-  transform-origin: center bottom;
+  .mascot-sprite, .mascot-motion, .mascot-art, .mascot-purr-hearts > span { animation: none !important; }
+  .mascot-sprite:not(.mascot-static) { background-position: 0 0 !important; }
+  .mascot-purr-hearts { display: none; }
 }

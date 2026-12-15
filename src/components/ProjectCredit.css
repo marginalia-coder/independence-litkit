@@ -1,0 +1,26 @@
+/* Shared, unobtrusive project attribution. */
+.litkit-project-credit {
+  box-sizing: border-box;
+  color: #b4a58c;
+  font-family: var(--font-sans, Arial, sans-serif);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  padding: 0 16px 16px;
+}
+
+/* The desktop exhibition is a single fixed-height scene. */
+.exhibition > .litkit-project-credit {
+  position: absolute;
+  inset: auto 0 12px;
+  padding: 0 16px;
+}
+
+/* Keep the mobile exhibition credit in the ordinary document flow. */
+@media (max-width: 700px) {
+  .exhibition > .litkit-project-credit {
+    position: static;
+    padding: 8px 0 0;
+  }
+}

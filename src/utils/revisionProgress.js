@@ -45,42 +45,30 @@ export function readRevisionProgress() {
 
     if (saved?.version !== 2) return initial;
 
+    const count = value => Number.isSafeInteger(value) && value >= 0 ? Math.min(value, Number.MAX_SAFE_INTEGER - 1) : 0;
+    const activity = value => {
+      const totalAnswered = count(value?.totalAnswered);
+      return {
+        sessionsCompleted: count(value?.sessionsCompleted),
+        bestScore: Math.min(100, count(value?.bestScore)),
+        totalAnswered,
+        totalCorrect: Math.min(totalAnswered, count(value?.totalCorrect)),
+      };
+    };
+    const ids = value => Array.isArray(value)
+      ? [...new Set(value.filter(id => typeof id === 'string' && id.trim()))]
+      : [];
     return {
       ...initial,
-      ...saved,
-
-      quizzes: {
-        ...initial.quizzes,
-        ...saved.quizzes,
-      },
-
-      timeline: {
-        ...initial.timeline,
-        ...saved.timeline,
-      },
-
-      characters: {
-        ...initial.characters,
-        ...saved.characters,
-      },
-
+      quizzes: activity(saved.quizzes),
+      timeline: activity(saved.timeline),
+      characters: activity(saved.characters),
       flashcards: {
-        masteredIds: Array.isArray(
-          saved.flashcards?.masteredIds
-        )
-          ? saved.flashcards.masteredIds
-          : [],
-
-        reviewedIds: Array.isArray(
-          saved.flashcards?.reviewedIds
-        )
-          ? saved.flashcards.reviewedIds
-          : [],
+        masteredIds: ids(saved.flashcards?.masteredIds),
+        reviewedIds: ids(saved.flashcards?.reviewedIds),
       },
-
-      completedIds: Array.isArray(saved.completedIds)
-        ? saved.completedIds
-        : [],
+      completedIds: ids(saved.completedIds),
+      lastUpdated: typeof saved.lastUpdated === 'string' && Number.isFinite(Date.parse(saved.lastUpdated)) ? saved.lastUpdated : null,
     };
   } catch {
     return initial;

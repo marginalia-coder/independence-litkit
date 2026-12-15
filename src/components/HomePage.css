@@ -136,7 +136,7 @@
 }
 
 .exhibition-author {
-  margin: 0 0 26px;
+  margin: 26px 0 0;
 
   font-family: var(--font-mono, monospace);
   font-size: clamp(9px, .95vw, 12px);

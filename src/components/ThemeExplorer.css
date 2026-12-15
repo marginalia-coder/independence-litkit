@@ -10,8 +10,7 @@
   font-size: 15px;
   line-height: 1.65;
 }
-.te-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
-.te-toolbar p { color: var(--te-muted); margin: 0; }
+.te-toolbar { display: flex; align-items: center; justify-content: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
 .te-spoiler { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 14px; border: 1px solid var(--mi-warn-border, #99646b); border-radius: 6px; background: var(--mi-warn-bg, #432d32); color: var(--mi-warn-ink, #f0b5b5); font-size: 13px; cursor: pointer; }
 .te-spoiler.protected { border-color: var(--mi-safe-border, #527c63); background: var(--mi-safe-bg, #294237); color: var(--mi-safe-ink, #b9ddc0); }
 .te-layout { display: grid; grid-template-columns: minmax(0, 245px) minmax(0, 1fr); gap: 20px; align-items: start; }
@@ -20,11 +19,9 @@
 .te-directory button { display: flex; gap: 10px; align-items: baseline; width: 100%; text-align: left; padding: 10px; margin: 3px 0; border: 1px solid transparent; border-radius: 5px; background: transparent; color: var(--te-muted); cursor: pointer; font-size: 14px; }
 .te-directory button:hover, .te-directory button[aria-pressed=true] { background: var(--te-active); color: var(--te-ink); }
 .te-directory button[aria-pressed=true] { border-color: var(--te-accent); }
-.te-number, .te-kicker { color: var(--te-accent); font-size: 12px; letter-spacing: .08em; }
 .te-paper { padding: clamp(18px, 3vw, 32px); }
-.te-paper h2 { font-family: var(--font-serif, Georgia, serif); font-size: clamp(28px, 4vw, 39px); line-height: 1.2; margin: 8px 0 16px; }
+.te-paper h2 { font-family: var(--font-serif, Georgia, serif); font-size: clamp(28px, 4vw, 39px); line-height: 1.2; margin: 0 0 16px; }
 .te-paper p { margin: 0; color: var(--te-muted); }
-.te-paper .te-kicker { color: var(--te-accent); text-transform: uppercase; }
 .te-paper section { border-top: 1px solid var(--te-border); padding-top: 20px; margin-top: 24px; }
 .te-paper h3 { font-size: 17px; font-weight: 600; margin: 0 0 12px; }
 .te-paper .te-notice { display: flex; align-items: center; gap: 8px; margin-top: 18px; font-size: 13px; color: var(--mi-safe-ink, #b9ddc0); }

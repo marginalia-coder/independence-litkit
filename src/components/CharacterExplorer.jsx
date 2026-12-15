@@ -28,14 +28,15 @@ export default function CharacterExplorer() {
   const [initialNavigation] = useState(getInitialCharacterNavigation)
   const [mode, setMode] = useState(() => {
     if (initialNavigation.explicit) return 'profiles'
-    const savedMode = sessionStorage.getItem('litkit-character-mode')
+    let savedMode
+    try { savedMode = sessionStorage.getItem('litkit-character-mode') } catch { /* optional storage */ }
 
     return ['profiles', 'network', 'comparison'].includes(savedMode)
       ? savedMode
       : 'profiles'
   })
   useEffect(() => {
-    sessionStorage.setItem('litkit-character-mode', mode)
+    try { sessionStorage.setItem('litkit-character-mode', mode) } catch { /* optional storage */ }
   }, [mode])
   const [showSpoilers, setShowSpoilers] = useState(readShowSpoilers)
   const [category, setCategory] = useState('all')

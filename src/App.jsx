@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 import SectionPage from './components/SectionPage'
 import HomePage from './components/HomePage'
 import Mascot from './components/Mascot'
+import { isSameHashActivation } from './utils/hashNavigation.js'
 
 import {
   BookOpen,
@@ -25,21 +26,21 @@ const sections = [
     number: '02',
     slug: 'characters',
     title: 'Characters',
-    description: 'Discover the people, relationships and conflicts.',
+    description: 'Get to know the people, relationships and conflicts.',
     icon: Users,
   },
   {
     number: '03',
     slug: 'history',
-    title: 'The History',
+    title: 'History',
     description: 'Situate the novel within independence and Partition.',
     icon: Landmark,
   },
   {
     number: '04',
     slug: 'themes',
-    title: 'The Themes',
-    description: 'Uncover recurring ideas, symbols and motifs.',
+    title: 'Themes',
+    description: 'Explore recurring ideas, symbols and motifs.',
     icon: Layers,
   },
   {
@@ -73,6 +74,7 @@ function getSectionFromURL(hash) {
 
 export default function App() {
   const [route, setRoute] = useState(() => window.location.hash)
+  const [navigationEpoch, setNavigationEpoch] = useState(0)
   const activeSection = getSectionFromURL(route)
 
   // Respond to URL changes, including browser
@@ -84,12 +86,21 @@ export default function App() {
       window.scrollTo(0, 0)
     }
 
+    function handleSameHashClick(event) {
+      if (!isSameHashActivation(event, window.location)) return
+      event.preventDefault()
+      setNavigationEpoch(epoch => epoch + 1)
+      window.scrollTo(0, 0)
+    }
+
+    document.addEventListener('click', handleSameHashClick)
     window.addEventListener(
       'hashchange',
       handleHashChange
     )
 
     return () => {
+      document.removeEventListener('click', handleSameHashClick)
       window.removeEventListener(
         'hashchange',
         handleHashChange
@@ -113,7 +124,7 @@ export default function App() {
     <>
       {activeSection ? (
         <SectionPage
-          key={route}
+          key={`${route}:${navigationEpoch}`}
           section={activeSection}
           onBack={navigateHome}
         />
@@ -124,7 +135,7 @@ export default function App() {
         />
       )}
 
-      <Mascot />
+      <Mascot route={route} />
     </>
   )
 }

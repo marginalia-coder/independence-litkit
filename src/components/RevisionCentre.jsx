@@ -10,11 +10,13 @@ import {
   recordRevisionAnswer, recordRevisionSession, recordFlashcardReview,
   toggleFlashcardMastery,
 } from '../utils/revisionProgress.js';
+import FilterDropdown from './FilterDropdown.jsx';
 import QuizActivity from './revision/QuizActivity.jsx';
 import FlashcardActivity from './revision/FlashcardActivity.jsx';
 import TimelineActivity from './revision/TimelineActivity.jsx';
 import CharacterActivity from './revision/CharacterActivity.jsx';
 import ProgressDashboard from './revision/ProgressDashboard.jsx';
+import { requestMascotReaction } from './mascotActions.js';
 import './RevisionCentre.css';
 import './revision/ProgressDashboard.css';
 
@@ -43,7 +45,12 @@ export default function RevisionCentre() {
   const activityKey = `${activity}-${category}-${difficulty}-${showSpoilers}-${resetVersion}`;
   const activityProps = {
     exercises,
-    onAnswer: (id, correct) => setProgress(previous => recordRevisionAnswer(previous, activity, id, correct)),
+    onAnswer: (id, correct) => {
+      setProgress(previous => recordRevisionAnswer(previous, activity, id, correct));
+      // A revealed timeline answer is not a new incorrect attempt.
+      if (correct || activity !== 'timeline') requestMascotReaction(correct ? 'correctAnswer' : 'wrongAnswer');
+    },
+    onRetry: () => requestMascotReaction('wrongAnswer'),
     onSession: (score, total) => setProgress(previous => recordRevisionSession(previous, activity, score, total)),
   };
 
@@ -87,18 +94,12 @@ export default function RevisionCentre() {
           <div><h2 id="revision-activity-title">{activeActivity.label}</h2><p>{activityDescriptions[activity]}</p></div>
         </header>
         <div className="revision-filters">
-          {activity !== 'characters' && <div className="revision-filter">
-            <label htmlFor="revision-category">Category</label>
-            <select id="revision-category" value={category} onChange={event => setCategory(event.target.value)}>
-              {availableCategories.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
-            </select>
-          </div>}
-          <div className="revision-filter">
-            <label htmlFor="revision-difficulty">Difficulty</label>
-            <select id="revision-difficulty" value={difficulty} onChange={event => setDifficulty(event.target.value)}>
-              {revisionDifficulties.map(item => <option key={item.id} value={item.id}>{item.label}</option>)}
-            </select>
-          </div>
+          {activity !== 'characters' && <FilterDropdown className="revision-filter" label="Category"
+            value={category} options={availableCategories.map(item => ({ value: item.id, label: item.label }))}
+            onChange={setCategory} />}
+          <FilterDropdown className="revision-filter" label="Difficulty"
+            value={difficulty} options={revisionDifficulties.map(item => ({ value: item.id, label: item.label }))}
+            onChange={setDifficulty} />
         </div>
         <div className="revision-availability" aria-live="polite">
           <span>{exercises.length} {exercises.length === 1 ? 'exercise' : 'exercises'} available</span>
@@ -113,7 +114,9 @@ export default function RevisionCentre() {
             : activity === 'flashcards' ? <FlashcardActivity key={activityKey} exercises={exercises}
               masteredIds={progress.flashcards.masteredIds}
               onReview={id => setProgress(previous => recordFlashcardReview(previous, id))}
-              onToggleMastery={id => setProgress(previous => toggleFlashcardMastery(previous, id))} />
+              onToggleMastery={id => {
+                setProgress(previous => toggleFlashcardMastery(previous, id));
+              }} />
               : activity === 'timeline' ? <TimelineActivity key={activityKey} {...activityProps} />
                 : <CharacterActivity key={activityKey} {...activityProps} />}
       </section>

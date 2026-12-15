@@ -1,7 +1,7 @@
 
 import { getInitialHistoryNavigation } from '../utils/historyNavigation.js'
 import { useState, lazy, Suspense } from 'react'
-import { CalendarDays, Map as MapIcon, BookOpen, Eye, EyeOff, ArrowUpRight } from 'lucide-react'
+import { CalendarDays, Map as MapIcon, BookOpen, Eye, EyeOff, ArrowUpRight, ChevronDown } from 'lucide-react'
 import { historyTimeline, historyContext, historyGeography, getHistorySource } from '../data/history/index.js'
 import { getAvailablePlotEvents, readShowSpoilers, writeShowSpoilers } from '../utils/plotNavigation.js'
 import { getVisibleCharacters } from '../data/characters/index.js'
@@ -79,7 +79,7 @@ function Timeline({ showSpoilers, targetEntryId }) {
       const entries = historyTimeline.filter(event => event.group === group && (!targetEntryId || event.id === targetEntryId))
       if (!entries.length) return null
       return <details className="ht-disclosure" key={group} open={targetEntryId || index === 0 ? true : undefined}>
-        <summary><span><strong>{group}</strong><small>{entries.length} historical entries</small></span></summary>
+        <summary><span><strong>{group}</strong><small>{entries.length} historical entries</small></span><ChevronDown size={18} className="ht-chevron" aria-hidden="true" /></summary>
         <div className="ht-timeline">{entries.map(entry => <Entry key={entry.id} entry={entry} showSpoilers={showSpoilers} timeline />)}</div>
       </details>
     })}
@@ -96,7 +96,7 @@ function Context({ showSpoilers, targetEntryId }) {
     <label className="ht-search-label" htmlFor="ht-search">Search historical concepts</label>
     <input id="ht-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search historical concepts…" />
     <p className="ht-kicker" aria-live="polite">{visible.length} of {historyContext.length} topics</p>
-    {visible.map(entry => <details className="ht-disclosure" key={entry.id} open={targetEntryId ? true : undefined}><summary><span><small>{entry.subtitle}</small><strong>{entry.title}</strong></span></summary><Entry entry={entry} showSpoilers={showSpoilers} /></details>)}
+    {visible.map(entry => <details className="ht-disclosure" key={entry.id} open={targetEntryId ? true : undefined}><summary><span><small>{entry.subtitle}</small><strong>{entry.title}</strong></span><ChevronDown size={18} className="ht-chevron" aria-hidden="true" /></summary><Entry entry={entry} showSpoilers={showSpoilers} /></details>)}
     {!visible.length && <p className="ht-muted">No matching topics. Try another search.</p>}
   </section>
 }

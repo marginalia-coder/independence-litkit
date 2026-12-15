@@ -1,6 +1,7 @@
 
 import { useRef, useState } from 'react'
 import AuroraBackground from './AuroraBackground'
+import ProjectCredit from './ProjectCredit'
 import './HomePage.css'
 
 const fragments = [
@@ -132,13 +133,13 @@ export default function HomePage({
 
       <div className="exhibition-stage">
         <div className="exhibition-title">
-          <p className="exhibition-author">
-            Chitra Banerjee Divakaruni
-          </p>
-
           <h1 className="metallic-text hero-metal">
             Independence
           </h1>
+
+          <p className="exhibition-author">
+            Chitra Banerjee Divakaruni
+          </p>
         </div>
 
         <nav
@@ -172,6 +173,8 @@ export default function HomePage({
           ))}
         </nav>
       </div>
+
+      <ProjectCredit />
     </main>
   )
 }
