@@ -56,6 +56,19 @@ export function findHomePath(start,target,b,obstacles) {
   }
   return null
 }
+// Reject short back-and-forth runs: each reversal mirrors the kitten sprite.
+// A single-direction route needs no extra restriction.
+export function smoothFacingPath(start,path){
+  const runs=[];let previous=start
+  for(const point of path){
+    const dx=point.x-previous.x, direction=Math.sign(dx)
+    const last=runs[runs.length-1]
+    if(last?.direction===direction)last.distance+=Math.abs(dx)
+    else runs.push({direction,distance:Math.abs(dx)})
+    previous=point
+  }
+  return runs.length<=1 || runs.every(run=>run.distance>=65)
+}
 export function chooseHomePath(start,b,obstacles,random=Math.random){
   for(let i=0;i<32;i++){
     // Bias towards the middle of the stage, but allow the full width.
@@ -66,7 +79,7 @@ export function chooseHomePath(start,b,obstacles,random=Math.random){
     if(path){ // simplify only if the resulting edge remains safe and nonvertical
       const result=[];let a=start,j=0
       while(j<path.length){let k=path.length-1;while(k>j&&!(validWalkingDirection(a,path[k])&&clearSegment(a,path[k],obstacles)))k--;a=path[k];result.push(a);j=k+1}
-      return result
+      if(smoothFacingPath(start,result))return result
     }
   }
   return null
