@@ -2,6 +2,8 @@
 
 **An interactive digital humanities companion to Chitra Banerjee Divakaruni’s *Independence*.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218688.svg)](https://doi.org/10.5281/zenodo.25218688)
+
 A project by **Abhigna Shreedhar** · English-language digital literary resource
 
 ## Overview
@@ -172,6 +174,7 @@ LitKit is an independent companion to *Independence*. Rights in the novel, third
 
 ## Citation
 
-Please credit the project creator when referring to LitKit. A provisional machine-readable citation is provided in [citation.cff](citation.cff).
+If you reference Independence | LitKit in academic work, please cite:
+Shreedhar, A. (2026). *Independence | LitKit* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25218688
 
-Shreedhar, Abhigna. *Independence | LitKit*. Digital humanities project.
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).

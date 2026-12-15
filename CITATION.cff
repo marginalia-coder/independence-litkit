@@ -5,6 +5,11 @@ type: software
 authors:
   - family-names: Shreedhar
     given-names: Abhigna
+version: "1.0.0"
+doi: "10.5281/zenodo.25218688"
+date-released: "2026-12-15"
+repository-code: "https://github.com/marginalia-coder/independence-litkit"
+url: "https://marginalia-coder.github.io/independence-litkit/"
 abstract: >-
   An interactive digital humanities companion to Chitra Banerjee Divakaruni's
   Independence. It supports reading the novel with the interactive content exploration.
