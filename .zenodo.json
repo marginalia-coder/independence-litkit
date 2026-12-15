@@ -1,0 +1,28 @@
+{
+  "title": "Independence | LitKit",
+  "creators": [
+    {
+      "name": "Shreedhar, Abhigna"
+    }
+  ],
+  "description": "<p>Independence | LitKit is an interactive Digital Humanities companion to Chitra Banerjee Divakaruni’s <em>Independence</em>. It brings together narrative exploration, character analysis, historical contextualisation, thematic interpretation and self-directed revision through six interconnected modules.</p><p>The resource includes 189 narrative events, 66 character and entity profiles, 142 relationship edges, eight interpretive themes and 225 revision exercises. It features interactive visualisations, historical maps, source references, spoiler controls and an animated literary companion.</p><p>All rights reserved for original contributions to the extent held by the creator. Third-party materials retain their respective rights and licence terms. See the repository LICENSE and ACKNOWLEDGEMENTS.md files.</p>",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open",
+  "keywords": [
+    "Digital Humanities",
+    "Literary Analysis",
+    "Digital Pedagogy",
+    "Indian Partition",
+    "Historical Fiction",
+    "Chitra Banerjee Divakaruni"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://marginalia-coder.github.io/independence-litkit/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
