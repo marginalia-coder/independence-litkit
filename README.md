@@ -178,3 +178,9 @@ If you reference Independence | LitKit in academic work, please cite:
 Shreedhar, A. (2026). *Independence | LitKit* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25218688
 
 Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).
+
+## Web analytics
+
+LitKit uses Cloudflare Web Analytics to collect aggregate website traffic and performance statistics. The analytics service does not use tracking cookies or fingerprinting to identify individual visitors. Revision progress, preferences and literary companion memory remain stored locally in the reader's browser.
+
+Further information is available in [Cloudflare's Privacy Policy](https://www.cloudflare.com/privacypolicy/).
